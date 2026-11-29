@@ -1,5 +1,27 @@
 [
   {
+    "title": "Threads｜Muse 整理 Threads 收藏看板：案例、連接與隱私界線",
+    "date": "2026-11-29",
+    "source": "Threads",
+    "author": "chuchuevie",
+    "type": "article",
+    "topics": [
+      "AI Agent",
+      "Meta Muse"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.threads.com/share/BAdmDVV7ti",
+      "https://www.threads.com/@chuchuevie/post/DgT0TSCmc2k"
+    ],
+    "excerpt": "作者分享用 Muse 整理 Threads 收藏的個人看板，包含搜尋、分類和完成隱藏；這是個人案例，連接方式、權限與效果尚未實測。",
+    "slug": "2026-11-29-threads-muse-saved-dashboard",
+    "html": "articles/2026-11-29-threads-muse-saved-dashboard.html",
+    "markdown": "articles/2026/11/2026-11-29-threads-muse-saved-dashboard.md"
+  },
+  {
     "title": "Facebook｜Gemini API CLI：讓既有 Agent 使用多模態 API，費用與 Skill 查核",
     "date": "2026-11-28",
     "source": "Facebook",
