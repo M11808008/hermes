@@ -1,0 +1,69 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Threads｜11 支免金鑰 API：天氣、匯率、地圖與開放資料條款</title><link rel="stylesheet" href="../assets/style.css"></head><body><div class="wrap"><div class="layout"><article class="article"><h1>Threads｜11 支免金鑰 API：天氣、匯率、地圖與開放資料條款</h1><h1>一句話摘要</h1>
+<p>chia.hsun301 整理 11 支免申請金鑰的國外資料 API；免金鑰不等於不限量、可商用或免標示來源。</p>
+<h1>來源與查核範圍</h1>
+<p>作者主帖與四則本人續文：</p>
+<p><a href="https://www.threads.com/@chia.hsun301/post/DgUroHQk04l" target="_blank" rel="noopener">https://www.threads.com/@chia.hsun301/post/DgUroHQk04l</a></p>
+<p><a href="https://www.threads.com/@chia.hsun301/post/DgUro__k8Vs" target="_blank" rel="noopener">https://www.threads.com/@chia.hsun301/post/DgUro__k8Vs</a></p>
+<p><a href="https://www.threads.com/@chia.hsun301/post/DgUrpexE1FX" target="_blank" rel="noopener">https://www.threads.com/@chia.hsun301/post/DgUrpexE1FX</a></p>
+<p><a href="https://www.threads.com/@chia.hsun301/post/DgUrp-ykwrg" target="_blank" rel="noopener">https://www.threads.com/@chia.hsun301/post/DgUrp-ykwrg</a></p>
+<p><a href="https://www.threads.com/@chia.hsun301/post/DgUrqbfk7cI" target="_blank" rel="noopener">https://www.threads.com/@chia.hsun301/post/DgUrqbfk7cI</a></p>
+<p>以下保留作者 2026-11-29 的整理和個別實測聲稱，不代表本次重跑 API。官方條款查核同日；資料和規則可能變動。限制、授權、商用和可用區域須依具體 API、版本、資料集及當前文件核對。</p>
+<h1>11 支 API 與使用限制</h1>
+<ul>
+<li>Open-Meteo：天氣預報。官方免費 API 僅限非商業用途，每日少於 10,000 次、每小時 5,000 次、每分鐘 600 次；資料 CC BY 4.0。商業專案不要以免金鑰推定可免費使用。 <a href="https://open-meteo.com/en/terms" target="_blank" rel="noopener">https://open-meteo.com/en/terms</a></li>
+</ul>
+<ul>
+<li>Sunrise-Sunset：日出日落、曙暮光等。官方 v2 文件稱免金鑰、提供當地時區，要求展示可見的網站連結；使用量有合理限制。商業使用的明確條款本次未確認。 <a href="https://sunrise-sunset.org/api" target="_blank" rel="noopener">https://sunrise-sunset.org/api</a></li>
+</ul>
+<ul>
+<li>Frankfurter：匯率參考資料。官方首頁稱 v2 不需要 API key，來源包括 112 家央行及官方來源，並非即時交易報價。作者稱 v2 有台幣、可商用且無每日上限；本次未獨立重跑台幣查詢，具體限流與商用條款使用前再核對。 <a href="https://frankfurter.dev/" target="_blank" rel="noopener">https://frankfurter.dev/</a></li>
+</ul>
+<ul>
+<li>Nager.Date：各國國定假日。官方條款允許私人或非營利專案，商業用途要求有效贊助，亦禁止用假日資料經營自己的假日入口網站。作者稱台灣查詢回 204；本次未重跑，不能泛化為永遠無資料。 <a href="https://nagerholidays.com/legal/termsofservice" target="_blank" rel="noopener">https://nagerholidays.com/legal/termsofservice</a></li>
+</ul>
+<ul>
+<li>Nominatim：地址轉經緯度。OSMF 公共伺服器政策要求全應用最多每秒 1 次，提供可識別的 Referer 或 User-Agent 並標註來源；禁止客戶端自動完成。該政策是公共伺服器規則，不自動適用自架服務；亦有對通用搜尋、批次使用和 vibe-coding 平台的限制，請讀完整政策。 <a href="https://operations.osmfoundation.org/policies/nominatim/" target="_blank" rel="noopener">https://operations.osmfoundation.org/policies/nominatim/</a></li>
+</ul>
+<ul>
+<li>Wikipedia 摘要：主題簡介。作者稱文字 CC BY-SA 4.0，商用需署名與遵守相同方式分享；實際內容、圖片與 API 服務可能有不同條款。本次維基媒體條款頁回 403，未能獨立核對授權和限流細節。 <a href="https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use" target="_blank" rel="noopener">https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use</a></li>
+</ul>
+<ul>
+<li>Wikimedia Pageviews：比較條目瀏覽量。作者稱統計資料 CC0；本次文件回 403，授權及請求速率未獨立確認。瀏覽量只反映特定條目的瀏覽，不等於完整搜尋熱度。 <a href="https://wikitech.wikimedia.org/wiki/Analytics/AQS/Pageviews" target="_blank" rel="noopener">https://wikitech.wikimedia.org/wiki/Analytics/AQS/Pageviews</a></li>
+</ul>
+<ul>
+<li>Wikidata：結構化知識，例如公司成立時間、官網。作者稱資料 CC0，匿名請求一次只送一個；本次官方資料存取頁回 403，具體端點、授權及限流未核實。 <a href="https://www.wikidata.org/wiki/Wikidata:Data_access" target="_blank" rel="noopener">https://www.wikidata.org/wiki/Wikidata:Data_access</a></li>
+</ul>
+<ul>
+<li>Open Library：書籍、作者與出版年。官方 API 頁面提供書目 API；作者稱未識別每秒 1 次、帶 email 每秒 3 次，且不供高流量商業服務作後端；本次未逐條核實其限流和商用條件。 <a href="https://openlibrary.org/developers/api" target="_blank" rel="noopener">https://openlibrary.org/developers/api</a></li>
+</ul>
+<ul>
+<li>Open Food Facts：食品條碼、成分與營養資料。官方文件稱資料可供任何目的重用，且提醒使用者提供的資料不保證正確完整；授權有署名等義務。作者稱商品查詢每 IP 每分鐘 15 次、搜尋 10 次；本次未逐項核對數字。 <a href="https://openfoodfacts.github.io/openfoodfacts-server/api/" target="_blank" rel="noopener">https://openfoodfacts.github.io/openfoodfacts-server/api/</a></li>
+</ul>
+<ul>
+<li>World Bank：人口、GDP 等指標。作者稱多數資料集 CC BY 4.0，查不到台灣且未查到限流數字；本次官方 API 說明頁遇 TLS 憑證名稱錯誤，這些主張未獨立確認，請逐資料集查授權及適用範圍。 <a href="https://datahelpdesk.worldbank.org/knowledgebase/articles/889392-about-the-indicators-api-documentation" target="_blank" rel="noopener">https://datahelpdesk.worldbank.org/knowledgebase/articles/889392-about-the-indicators-api-documentation</a></li>
+</ul>
+<h1>實作提示</h1>
+<p>先核對資料時區、更新頻率、來源授權與限流；依端點要求帶可識別的 User-Agent，處理 429、快取與退避。前端不應放秘密金鑰；瀏覽器也不能任意自訂 User-Agent，若服務要求識別，應設計符合服務政策的後端。資料不等於適用所有商業場景；正式使用前重新看官方文件。</p>
+<h1>作者提供的提示詞</h1>
+<p>你是幫非工程師做小工具的工程師</p>
+<p>我想做：【這個小工具要做什麼】</p>
+<p>要用的 API：【API 名稱】，官方文件：【文件網址】</p>
+<p>請照這個順序：</p>
+<p>1 先讀官方文件和使用條款，列出會用到的網址、參數、回傳欄位，文件裡沒有的欄位不准自己編</p>
+<p>2 寫出次數限制、要不要標出處、能不能商用，文件沒寫就寫「文件沒寫」</p>
+<p>3 時間一律換成台灣時間</p>
+<p>4 做成一個 HTML 頁面，要金鑰的放後端，不寫進前端，規定要帶識別的照規定帶</p>
+<p>5 頁面底下放資料出處</p>
+<p>不確定的寫不確定</p>
+<h1>原帖圖卡</h1>
+<p>以下為 @chia.hsun301 原帖公開壓縮版本，10 張逐張檢視未見敏感帳密；圖片重用授權未確認，公開可見不等於自由重用。圖卡的數字與實測章是作者當時聲稱，應以目前官方條款為準。</p>
+<figure><img src="../assets/source-images/2026-11-29-threads-free-apis/01.jpg" alt="圖卡 01" loading="lazy" referrerpolicy="no-referrer"><figcaption>圖卡 01</figcaption></figure>
+<figure><img src="../assets/source-images/2026-11-29-threads-free-apis/02.jpg" alt="圖卡 02" loading="lazy" referrerpolicy="no-referrer"><figcaption>圖卡 02</figcaption></figure>
+<figure><img src="../assets/source-images/2026-11-29-threads-free-apis/03.jpg" alt="圖卡 03" loading="lazy" referrerpolicy="no-referrer"><figcaption>圖卡 03</figcaption></figure>
+<figure><img src="../assets/source-images/2026-11-29-threads-free-apis/04.jpg" alt="圖卡 04" loading="lazy" referrerpolicy="no-referrer"><figcaption>圖卡 04</figcaption></figure>
+<figure><img src="../assets/source-images/2026-11-29-threads-free-apis/05.jpg" alt="圖卡 05" loading="lazy" referrerpolicy="no-referrer"><figcaption>圖卡 05</figcaption></figure>
+<figure><img src="../assets/source-images/2026-11-29-threads-free-apis/06.jpg" alt="圖卡 06" loading="lazy" referrerpolicy="no-referrer"><figcaption>圖卡 06</figcaption></figure>
+<figure><img src="../assets/source-images/2026-11-29-threads-free-apis/07.jpg" alt="圖卡 07" loading="lazy" referrerpolicy="no-referrer"><figcaption>圖卡 07</figcaption></figure>
+<figure><img src="../assets/source-images/2026-11-29-threads-free-apis/08.jpg" alt="圖卡 08" loading="lazy" referrerpolicy="no-referrer"><figcaption>圖卡 08</figcaption></figure>
+<figure><img src="../assets/source-images/2026-11-29-threads-free-apis/09.jpg" alt="圖卡 09" loading="lazy" referrerpolicy="no-referrer"><figcaption>圖卡 09</figcaption></figure>
+<figure><img src="../assets/source-images/2026-11-29-threads-free-apis/10.jpg" alt="圖卡 10" loading="lazy" referrerpolicy="no-referrer"><figcaption>圖卡 10</figcaption></figure></article><aside class="side"><p><a href="../index.html">← 回首頁</a></p><div class="meta">2026-11-29 · https://www.threads.com/share/BArCB2q7_2 · article</div><h3>標籤</h3><span class="tag">Threads</span><span class="tag">API</span><h3>原始連結</h3><p><a href="https://www.threads.com/share/BArCB2q7_2" target="_blank" rel="noopener">https://www.threads.com/share/BArCB2q7_2</a></p><p><a href="https://www.threads.com/@chia.hsun301/post/DgUroHQk04l" target="_blank" rel="noopener">https://www.threads.com/@chia.hsun301/post/DgUroHQk04l</a></p></aside></div><div class="footer">Luarn-Pin Knowledge Base · Generated by Hermes Agent</div></div></body></html>
