@@ -1421,9 +1421,11 @@
       "https://www.threads.com/@roboa.ai/post/DfRx2oUk-Vv",
       "https://www.threads.com/@roboa.ai/post/DfRx2oUk-Vv",
       "https://youtu.be/c0bBVL5cVsA",
-      "https://docs.frigate.video/frigate/hardware/"
+      "https://docs.frigate.video/frigate/hardware/",
+      "https://www.threads.com/@aiposthub/post/DgVH9EBgZSq",
+      "https://www.aiposthub.com/frigate-nvr-open-source-local-ai-camera-guide-20261129/"
     ],
-    "excerpt": "開源 NVR Frigate 可處理相容的攝影機串流及物件偵測，但「免費軟體」不代表硬體、儲存、電力及維護都免費，也不能保證所有相機或功能均相容。",
+    "excerpt": "開源 NVR Frigate 可處理相容的攝影機串流及物件偵測，但「免費軟體」不代表硬體、儲存、電力及維護都免費，也不能保證所有相機或功能均相容。 另補 AI郵報 2026-11-29 分享與官方文件查核。",
     "slug": "2026-11-03-threads-roboa-frigate-ai-camera",
     "html": "articles/2026-11-03-threads-roboa-frigate-ai-camera.html",
     "markdown": "articles/2026/11/2026-11-03-threads-roboa-frigate-ai-camera.md"
