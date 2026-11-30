@@ -1,5 +1,28 @@
 [
   {
+    "title": "Kindle Paperwhite 改造 Home Assistant 電子紙看板：社群案例與安全界線",
+    "date": "2026-12-01",
+    "source": "Threads",
+    "author": "",
+    "type": "article",
+    "topics": [
+      "Home Assistant",
+      "Kindle",
+      "電子紙",
+      "智慧家庭"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.threads.com/@chimungwu/post/DgWdRUMIIGG"
+    ],
+    "excerpt": "# Kindle Paperwhite 改造 Home Assistant 電子紙看板 ## 案例與可見證據 @chimungwu 表示用 AI 協助將閒置 Kindle Paperwhite 越獄、安裝 KUAL、建立本機服務及自動推送資料，顯示 Home Assistant 居家資訊，每 15 分鐘更新；主文聲稱不",
+    "slug": "2026-12-01-threads-kindle-home-assistant",
+    "html": "articles/2026-12-01-threads-kindle-home-assistant.html",
+    "markdown": "articles/2026/12/2026-12-01-threads-kindle-home-assistant.md"
+  },
+  {
     "title": "德國麥當勞 Big Rösti：旅人食記與點餐畫面",
     "date": "2026-12-01",
     "source": "Threads",
