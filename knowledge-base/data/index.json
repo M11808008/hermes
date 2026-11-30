@@ -1,5 +1,26 @@
 [
   {
+    "title": "星夜油畫：WebGL2 遊戲提示詞與 prompt_case 動畫",
+    "date": "2026-11-30",
+    "source": "https://www.threads.com/share/_pYOqBFfz",
+    "author": "pound0423、prompt_case",
+    "type": "prompt",
+    "topics": [],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.threads.com/@pound0423/post/Df9nDi0CQB-",
+      "https://www.threads.com/@prompt_case/post/DgWdlA5DfGn",
+      "https://www.threads.com/@prompt_case/post/DgWd2IcDgku",
+      "https://starry-night-mocha.vercel.app/"
+    ],
+    "excerpt": "兩則獨立星夜案例：pound0423 的 WebGL2 遊戲提示詞，以及 prompt_case 的動畫作品；實測 renderer 為 webgl2，作者續文未提供提示詞。DgWdlA5DfGn starry-night-mocha WebGPU",
+    "slug": "2026-11-19-threads-pound-starry-night-webgl-prompt",
+    "html": "articles/2026-11-19-threads-pound-starry-night-webgl-prompt.html",
+    "markdown": "articles/2026/11/2026-11-19-threads-pound-starry-night-webgl-prompt.md"
+  },
+  {
     "title": "學校教育帳號能使用 Gemini 4 Neon？個案截圖與官方方案界線",
     "date": "2026-11-30",
     "source": "https://www.threads.com/share/BAUGIrqprv",
