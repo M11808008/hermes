@@ -1,5 +1,30 @@
 [
   {
+    "title": "Reims-Go：Windows 上的 macOS 虛擬機、GPU 加速與授權界線",
+    "date": "2026-12-03",
+    "source": "Facebook",
+    "author": "電腦王阿達",
+    "type": "article",
+    "topics": [
+      "macOS",
+      "Windows",
+      "開源"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.facebook.com/share/p/1D2JWbZRhq/?mibextid=wwXIfr",
+      "https://www.kocpc.com.tw/archives/705273",
+      "https://github.com/Nwflower/Reims-Go",
+      "https://github.com/steelbrain/reims-vgpu"
+    ],
+    "excerpt": "# Reims-Go：Windows 上的 macOS 虛擬機、GPU 加速與授權界線 ## 分享與來源 電腦王阿達 Facebook 貼文 1757725002390193 稱「史上最簡單黑蘋果安裝法」；作者留言實際連到 Rocky 於 2026-12-01 的介紹文章。文章描述其 RTX 3080 被辨識及 mac",
+    "slug": "2026-12-03-facebook-reims-go-macos-vm",
+    "html": "articles/2026-12-03-facebook-reims-go-macos-vm.html",
+    "markdown": "articles/2026/12/2026-12-03-facebook-reims-go-macos-vm.md"
+  },
+  {
     "title": "雨中外送機器人：洛杉磯街頭積水 Reel 與洪水安全",
     "date": "2026-12-03",
     "source": "Facebook",
