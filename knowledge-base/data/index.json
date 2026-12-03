@@ -1,5 +1,29 @@
 [
   {
+    "title": "Claude Code 檢查家用 Wi-Fi 的 Reel｜效能聲稱與路由器安全界線",
+    "date": "2026-12-03",
+    "source": "https://www.facebook.com/share/r/1Dc18EEaMe/?mibextid=wwXIfr",
+    "author": "S 的 AI 研究所",
+    "type": "link-archive",
+    "topics": [
+      "Claude Code",
+      "Wi-Fi",
+      "資訊安全"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.facebook.com/61556094572479/videos/%E6%88%91%E5%8F%AB-claude-%E5%B9%AB%E6%88%91%E6%AA%A2%E6%9F%A5%E5%AE%B6%E8%A3%A1%E7%9A%84-wi-fi%E7%B5%90%E6%9E%9C%E7%B6%B2%E9%80%9F%E7%9B%B4%E6%8E%A5%E7%BF%BB%E5%80%8D%E4%B8%8D%E7%94%A8%E6%87%82%E7%B6%B2%E8%B7%AF%E8%A8%AD%E5%AE%9A%E5%85%A9%E5%8F%A5%E6%8C%87%E4%BB%A4%E5%B0%B1%E5%A4%A0%E4%BA%861%EF%B8%8F%E2%83%A3-%E6%89%93%E9%96%8B-claude-%E9%81%B8code-%E8%BC%B8%E5%85%A5%E9%80%A3%E7%B7%9A%E5%88%B0%E6%88%91%E7%9A%84%E8%B7%AF%E7%94%B1%E5%99%A8%E6%89%BE%E5%87%BA%E6%89%80%E6%9C%89%E6%8B%96/1161552556570028/",
+      "https://www.facebook.com/reel/1161552556570028",
+      "https://code.claude.com/docs/en/security"
+    ],
+    "excerpt": "「S 的 AI 研究所」稱使用 Claude Code 連接路由器，輸入背面密碼後找出拖慢 Wi-Fi 的原因，確認後調整設定，並列出及封鎖不認識的裝置。貼文宣稱網速翻倍；影片抽樣可見示例介面列出下載 148 Mbps 到 302 Mbps、上傳 21 到 45 Mbps，以及延遲 38 到 16",
+    "slug": "2026-12-03-claude-code-wifi-router-reel",
+    "html": "articles/2026-12-03-claude-code-wifi-router-reel.html",
+    "markdown": "articles/2026/12/2026-12-03-claude-code-wifi-router-reel.md"
+  },
+  {
     "title": "聯徵個人信用報告：免費次數、評分與申請管道",
     "date": "2026-12-03",
     "source": "Threads / 金融聯合徵信中心",
