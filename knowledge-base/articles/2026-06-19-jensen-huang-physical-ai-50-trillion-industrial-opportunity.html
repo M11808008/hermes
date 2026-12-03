@@ -71,6 +71,17 @@
 <li><a href="https://github.com/NVIDIA/simready-foundation" target="_blank" rel="noopener">SimReady Foundation（requirements、profiles、validation）</a></li>
 <li><a href="https://www.threads.com/share/_yBZ-KmiY/" target="_blank" rel="noopener">原始 Threads 分享連結</a></li>
 </ul>
+<h2>2026-12-03 補充：Terry L 的 SimReady Assets 四件案例</h2>
+<p><a href="https://www.threads.com/@terryl.in/post/DgeW46VIaYj" target="_blank" rel="noopener">Terry L 的 Threads 原帖</a>（<a href="https://www.threads.com/share/_ta8SZyuU" target="_blank" rel="noopener">使用者分享網址</a>）及<a href="https://www.threads.com/@terryl.in/post/DgeW5pvoUkq" target="_blank" rel="noopener">作者續文</a>指向<a href="https://terryl.in/zh-tw/blog/nvidia-simready-assets" target="_blank" rel="noopener">實測文章</a>。以下是作者的觀察，並非本次安裝或重跑驗證。</p>
+<ul><li>搪瓷杯：11 × 9 × 8 公分，密度 7,800、摩擦係數 0.3、彈性 0.1；蘋果約 7 公分、密度 500、摩擦係數 0.45、彈性 0.4。</li><li>電動堆高機：高 1.96 公尺，車身 158.8 公斤，作者稱有 12 個關節、貨叉升程 1.51 公尺；油壓托板車長 1.6 公尺，作者觀察只有材質參數、沒有剛體設定。</li><li>作者說使用 Blender 內建 USD 匯入四件的外觀、材質及貼圖正常；這不等於模擬物理、關節或所有資產均已驗證。其對遊戲適用性的判斷是個人意見。</li></ul>
+<p>數量和授權口徑（2026-12-03 查核）： Hugging Face NVIDIA 資料集 <a href="https://huggingface.co/datasets/nvidia/simready-assets" target="_blank" rel="noopener">nvidia/simready-assets</a> API 在 commit `99bb6c7c1247ff3a1f63e484996336e9e35b9cf8` 標示 public、gated=false、CC BY 4.0；逐頁列出根目錄共有 2,919 個目錄及 2 個檔案，與作者的 2,919 數字符合，但目錄數不自動證明每一項均為可用模型。CC BY 4.0 容許商用，需依條款保留署名、授權與免責等資訊、連結及修改標示；不同資產或第三方權利仍須核對。</p>
+<p>作者文章的 SimReady Central 截圖顯示 4,810（OEM 61、ISV 4,700、DSX 49），是跨發布者當時畫面，不等於 NVIDIA 資料集 2,919，也不是永久數量保證。不同供應商模型可能使用不同授權。另一個 <a href="https://huggingface.co/datasets/nvidia/simready-central-library" target="_blank" rel="noopener">nvidia/simready-central-library</a> 是貢獻者用途、gated=manual 的不同資料集，其存取狀態不能套到公開的 simready-assets。</p>
+<p>限制： 沒有安裝 Blender、Isaac Sim 或下載／執行模型，四件數值及匯入結果皆為作者報告，不代表本次複現；個別資產、碰撞、剛體、物理引擎相容與授權須逐件確認，模擬效果不等於真實世界保證。原帖輪播首格為影片，未完整觀看或聆聽；後三格為圖卡。作者文章四張正文圖片已檢視，未見明顯個資或憑證。下圖為 Terry L 原文章圖片，公開版本，圖片再利用授權未確認；模型授權不自動涵蓋文章圖片。</p>
+<figure><img src="/hermes/knowledge-base/assets/source-images/2026-12-03-terryl-simready-article-01.webp" alt="文章示意封面，非模擬實測畫面" loading="lazy"><figcaption>文章示意封面，非模擬實測畫面；Terry L 原文章，重用授權未確認</figcaption></figure>
+<figure><img src="/hermes/knowledge-base/assets/source-images/2026-12-03-terryl-simready-article-02.webp" alt="SimReady Central 搜尋介面截圖" loading="lazy"><figcaption>SimReady Central 搜尋介面截圖；Terry L 原文章，重用授權未確認</figcaption></figure>
+<figure><img src="/hermes/knowledge-base/assets/source-images/2026-12-03-terryl-simready-article-03.webp" alt="作者展示的電動堆高機模型" loading="lazy"><figcaption>作者展示的電動堆高機模型；Terry L 原文章，重用授權未確認</figcaption></figure>
+<figure><img src="/hermes/knowledge-base/assets/source-images/2026-12-03-terryl-simready-article-04.webp" alt="作者展示的馬克杯與蘋果模型" loading="lazy"><figcaption>作者展示的馬克杯與蘋果模型；Terry L 原文章，重用授權未確認</figcaption></figure>
+<p></p>
 <h1>風險與限制</h1>
 <ul>
 <li>Facebook Reel 的「1 萬億 / 99 萬億」屬短影音式轉述與誇張化標題；官方 NVIDIA 新聞稿可確認的是 $50 trillion manufacturing and logistics opportunity，而非直接驗證「99 萬億」這個數字。</li>
