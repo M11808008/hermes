@@ -1,5 +1,30 @@
 [
   {
+    "title": "Threads｜ChatGPT 台股研究流水線：資料、回測、排程與券商權限",
+    "date": "2026-12-03",
+    "source": "Threads",
+    "author": "bsettas",
+    "type": "social-post",
+    "topics": [
+      "ChatGPT"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.threads.com/share/_hFEpC_bH",
+      "https://www.threads.com/@bsettas/post/DgcmDUjiaQy",
+      "https://finmind.github.io/",
+      "https://developers.openai.com/api/docs/actions/introduction",
+      "https://sinotrade.github.io/quickstart/",
+      "https://help.openai.com/en/articles/10291617-tasks-in-chatgpt"
+    ],
+    "excerpt": "@bsettas 分享台股資料、回測、Tasks 與券商 API 的研究構想；官方功能界線、風險及未取得提示詞。來源 DgcmDUjiaQy。",
+    "slug": "2026-12-03-threads-chatgpt-taiwan-stock-research",
+    "html": "articles/2026-12-03-threads-chatgpt-taiwan-stock-research.html",
+    "markdown": "articles/2026/12/2026-12-03-threads-chatgpt-taiwan-stock-research.md"
+  },
+  {
     "title": "Facebook｜Deediao Yeh：用 Antigravity 規劃個人知識庫與電子報研習",
     "date": "2026-12-03",
     "source": "Facebook",
