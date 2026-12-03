@@ -5692,9 +5692,12 @@
       "https://www.threads.com/share/BAPqVSGDfb/",
       "https://www.threads.com/@prompt_case/post/Dd4V5AUjbB-",
       "https://openai.com/news/",
-      "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+      "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "https://ai.ettoday.net/news/3282633",
+      "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+      "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot"
     ],
-    "excerpt": "2026-12-03 官方更新：OpenAI 已公布 dots，Plus 正漸進開放；台灣一般支援不代表個人已開通。本文保留 2026-09-30 歷史查核，補充身分、權限、安全與資料處理。",
+    "excerpt": "2026-12-03 更新：OpenAI 已公布 dots，Plus 正漸進開放；ETtoday 五步驟教學補充操作與安全。本文保留 2026-09-30 歷史社群查核，並區分官方資訊、新聞觀點及帳號實際資格。",
     "slug": "2026-09-30-threads-prompt-case-openai-dots-unverified",
     "html": "articles/2026-09-30-threads-prompt-case-openai-dots-unverified.html",
     "markdown": "articles/2026/09/2026-09-30-threads-prompt-case-openai-dots-unverified.md"
