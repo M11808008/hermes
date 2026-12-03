@@ -1249,9 +1249,11 @@
       "https://www.threads.com/@baliboyish/post/Dfz0RHlkh4H",
       "https://github.com/baliboyish/MuseBubbleWin",
       "https://github.com/baliboyish/MuseBubbleWin/releases/tag/v0.7.0",
-      "https://muse.ai/"
+      "https://muse.ai/",
+      "https://www.threads.com/@zheng.zhongyou/post/DgfOWGVIyKl",
+      "https://github.com/JackalZheng/deskbridge-windows"
     ],
-    "excerpt": "MuseBubbleWin 是獨立社群開發的 Windows WebView2 懸浮視窗，並非 Muse 官方程式；開源授權不等於服務免費或程式安全已獲驗證。",
+    "excerpt": "MuseBubbleWin 是獨立社群開發的 Windows WebView2 懸浮視窗，並非 Muse 官方程式；開源授權不等於服務免費或程式安全已獲驗證。 補充 DeskBridge 與 Tailscale 遠端控制、安全及作者貼文 DgfOWGVIyKl。",
     "slug": "2026-11-17-threads-baliboyish-musebubblewin-windows",
     "html": "articles/2026-11-17-threads-baliboyish-musebubblewin-windows.html",
     "markdown": "articles/2026/11/2026-11-17-threads-baliboyish-musebubblewin-windows.md"
