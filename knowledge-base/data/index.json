@@ -21602,13 +21602,14 @@
     "links": [
       "https://www.threads.com/@ekcheungai/post/DZ6gkialDRO",
       "https://developers.openai.com/codex/app/browser",
-      "https://www.threads.com/@ekcheungai/post/DZ6gkialDRO",
-      "https://developers.openai.com/codex/app/browser",
       "https://developers.openai.com/codex/app/computer-use",
       "https://developers.openai.com/codex/app",
-      "https://docs.excalidraw.com/docs/@excalidraw/excalidraw/api/utils/export"
+      "https://docs.excalidraw.com/docs/@excalidraw/excalidraw/api/utils/export",
+      "https://www.threads.com/share/BBYkL95Qha",
+      "https://www.threads.com/@ethansavemoneydairy/post/DgcoBmmocd2",
+      "https://learn.chatgpt.com/zh-Hant/guides/svg-3d-design"
     ],
-    "excerpt": "這則 Threads 值得收錄的重點不是「Codex 也能生圖」而已，而是它把 Codex 從 coding agent 推向「可操作瀏覽器與視覺草稿的創意工作台」：人用 Excalidraw 快速表達構圖，Codex 負責理解、生成、批量化與後製，形成比單次生圖更可控的內容生產流程。",
+    "excerpt": "這則 Threads 值得收錄的重點不是「Codex 也能生圖」而已，而是它把 Codex 從 coding agent 推向「可操作瀏覽器與視覺草稿的創意工作台」：人用 Excalidraw 快速表達構圖，Codex 負責理解、生成、批量化與後製，形成比單次生圖更可控的內容生產流程。 補充 SVG & 3D Design 與 GPT-6.2 Astra 案例，來源 DgcoBmmocd2。",
     "slug": "2026-06-24-codex-browser-excalidraw-image-workflow",
     "html": "articles/2026-06-24-codex-browser-excalidraw-image-workflow.html",
     "markdown": "articles/2026/06/2026-06-24-codex-browser-excalidraw-image-workflow.md"
