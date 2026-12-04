@@ -1,5 +1,33 @@
 [
   {
+    "title": "Threads｜Antigravity 企劃教學：多代理、Skill 與郵件授權界線",
+    "date": "2026-12-04",
+    "source": "Threads",
+    "author": "pan_0709",
+    "type": "social-post",
+    "topics": [
+      "AI Agent",
+      "Antigravity"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.threads.com/share/BAK3dnLgBa",
+      "https://www.threads.com/@pan_0709/post/DghDcC3H_dh",
+      "https://www.threads.com/@pan_0709/post/DghEXwbn5fr",
+      "https://www.youtube.com/watch?v=MjEnOMkOZKs",
+      "https://antigravity.google/docs/skills/",
+      "https://antigravity.google/docs/permissions/",
+      "https://antigravity.google/pricing",
+      "https://developers.google.com/workspace/gmail/api/auth/scopes"
+    ],
+    "excerpt": "pan_0709 的 25 分鐘 Antigravity 教學，示範企劃、文件、海報、雲端與郵件，以及多代理、排程、MCP 和 skill；來源 DghDcC3H_dh。",
+    "slug": "2026-12-04-threads-pan-antigravity-tutorial",
+    "html": "articles/2026-12-04-threads-pan-antigravity-tutorial.html",
+    "markdown": "articles/2026/12/2026-12-04-threads-pan-antigravity-tutorial.md"
+  },
+  {
     "title": "Colab 與 Hunyuan3D 2.1：社群 3D 角色製作案例及授權界線",
     "date": "2026-12-04",
     "source": "Threads",
