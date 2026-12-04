@@ -1,5 +1,28 @@
 [
   {
+    "title": "Colab 與 Hunyuan3D 2.1：社群 3D 角色製作案例及授權界線",
+    "date": "2026-12-04",
+    "source": "Threads",
+    "author": "kinmensun",
+    "type": "tool-note",
+    "topics": [
+      "3D 生成",
+      "Google Colab",
+      "AI 工具"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.threads.com/@35795959915/post/DghZ9l3Edxp",
+      "https://www.threads.com/@kinmensun/post/DghZ9l3Edxp"
+    ],
+    "excerpt": "作者以 Colab、Hunyuan3D 2.1 製作角色的個案，整理 GPU 限制、模型授權與隱私界線。",
+    "slug": "2026-12-04-threads-kinmensun-colab-hunyuan3d",
+    "html": "articles/2026-12-04-threads-kinmensun-colab-hunyuan3d.html",
+    "markdown": "articles/2026-12-04-threads-kinmensun-colab-hunyuan3d.md"
+  },
+  {
     "title": "Threads｜ChatGPT 台股研究流水線：資料、回測、排程與券商權限",
     "date": "2026-12-03",
     "source": "Threads",
