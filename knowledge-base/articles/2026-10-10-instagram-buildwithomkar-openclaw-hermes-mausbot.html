@@ -52,6 +52,18 @@
 <li><a href="https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan" target="_blank" rel="noopener">https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan</a> （本次 403）</li>
 </ul>
 <p>本條沿用原先已保存的官方產品示意圖，不將 Threads 圖當作開源素材；該貼文圖片權利未確認，且登入遮罩使畫面未能完整檢視。來源紀錄：`source-archive/2026-11-04-threads-asgard-openmausbot.json`。</p>
+<h2>2026-12-04 補充｜otto.scope：OpenMausBot 三萬星與隔離界線</h2>
+<p><a href="https://www.threads.com/@otto.scope/post/DghjCz7jZ2X" target="_blank" rel="noopener">原帖</a>稱三週前約 1.7 萬星、如今約 3 萬星及增長 75%，並稱 bot 在虛擬機工作；<a href="https://www.threads.com/@otto.scope/post/DghjEWVDVGv" target="_blank" rel="noopener">作者本人續文</a>連到 <a href="https://github.com/milind-soni/OpenMausBot" target="_blank" rel="noopener">milind-soni/OpenMausBot</a>。四捨五入的數字不能核實精確增長率；相關串文的舊貼不是本帖續文。</p>
+<figure><img src="../assets/source-images/2026-12-04-threads-otto-openmausbot.jpg" alt="otto.scope 的 OpenMausBot 圖卡：標題與隔離說法須參考下文更正" loading="lazy" referrerpolicy="no-referrer"><figcaption>來源：otto.scope Threads 主帖，公開壓縮版；重用授權未確認</figcaption></figure>
+<p>圖卡為作者的產品介紹，含專案維護者公開頭像；未見帳號憑證或私人對話。圖中「虛擬機」「安全」與資料不外流等說法不能當作安全保證，依下列固定版本文件釐清。圖片由 otto.scope 製作，重用授權未確認。</p>
+<ul>
+<li>GitHub API 於 2026-12-04 21:57（UTC+8）顯示 30,488 stars，數字持續變動；固定查核 main commit `7e8bea17fd21e2403a859b1a252515ef9bcbd3ac`，提交時間 2026-12-04 13:47:34 UTC。這是文件／程式碼靜態查核，不代表發文時數字已精確驗證。</li>
+<li>名稱「Local VM」不代表桌面容器本身是獨立 VM：該版本<a href="https://github.com/milind-soni/OpenMausBot/blob/7e8bea17fd21e2403a859b1a252515ef9bcbd3ac/apps/docs/content/docs/computers/local-vm.mdx" target="_blank" rel="noopener">文件</a>明稱 Docker 或 Podman 容器化 Linux 桌面；部分平台的容器 runtime 可能另運行於 VM。workspace 和瀏覽器設定檔為持久掛載，網路也可能可達主機服務。Linux Docker Engine 或 root 執行 Podman 時，文件指出容器 root 對應主機 root，並描述 no-new-privileges 等限制；舊容器及設定不同須分開評估。容器、掛載與網路均非絕對隔離保證。</li>
+<li>同版 <a href="https://github.com/milind-soni/OpenMausBot/blob/7e8bea17fd21e2403a859b1a252515ef9bcbd3ac/README.md" target="_blank" rel="noopener">README</a>描述本機服務、雲端桌面、支援系統上的自願主機控制及 Composio。核准卡適用支援的供應商與權限模式；Just do it、排程及連接器操作不能一律推定逐步人工批准。檢查實際 OAuth scope、檔案／shell 權限及高風險操作。</li>
+<li>本機紀錄不等於資料不出機：選用雲端模型時上下文送供應商；雲端桌面、Composio OAuth 及外部服務也有各自資料流。文件稱桌面封裝版在支援處使用 OS 加密，而 CLI 等配置不同，不能一概稱全程加密。最小授權、獨立備份、人工審查與撤銷權限仍重要。</li>
+<li><a href="https://github.com/milind-soni/OpenMausBot/blob/7e8bea17fd21e2403a859b1a252515ef9bcbd3ac/LICENSE" target="_blank" rel="noopener">根 LICENSE</a>為 Apache 2.0；<a href="https://github.com/milind-soni/OpenMausBot/blob/7e8bea17fd21e2403a859b1a252515ef9bcbd3ac/LICENSING.md" target="_blank" rel="noopener">LICENSING</a>列明 `enterprise/` 另為 source-available 授權，企業功能生產使用需授權，第三方元件及商標另有條款。開源不等於模型 API、既有訂閱、雲端桌面或連接服務免費；訂閱資格、自動化條款、額度與實際費用須向各供應商核對。</li>
+</ul>
+<p>本次只查公開貼文與固定版文件，沒有安裝、登入、連接帳號、執行或實測產品；仍可能有未載入的續文或媒體。來源紀錄：`source-archive/2026-12-04-threads-otto-openmausbot.json`。</p>
 <h2>原始與查核連結</h2>
 <ul>
 <li>Instagram Reel：<a href="https://www.instagram.com/reel/DeUoo5qNMIW/" target="_blank" rel="noopener">https://www.instagram.com/reel/DeUoo5qNMIW/</a></li>
