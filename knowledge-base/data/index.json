@@ -592,9 +592,10 @@
     "importance": "medium",
     "status": "archived",
     "links": [
-      "https://www.instagram.com/reel/DgPM1kqDFqj/"
+      "https://www.instagram.com/reel/DgPM1kqDFqj/",
+      "https://www.instagram.com/reel/DgcPIxkCQc6/"
     ],
-    "excerpt": "@mohcinale 展示以 Python 處理預錄公路影片，追蹤車輛並估測速度；畫面中的數字是否準確尚未驗證。 ![原影片頁面封面：道路車輛方框及速度標籤](../assets/source-images/instagram-mohcinale-DgPM1kqDFqj-cover.jpg \"Instagram @mohcinale 原影片頁面封面\") 圖片是原影片頁面封面，不代表已檢視完整影片；著作權屬原權利人，公開轉載授權未確認。封面內看不到可辨識的人臉或車牌。",
+    "excerpt": "@mohcinale 展示以 Python 處理預錄公路影片，追蹤車輛並估測速度；畫面中的數字是否準確尚未驗證。 ![原影片頁面封面：道路車輛方框及速度標籤](../assets/source-images/instagram-mohcinale-DgPM1kqDFqj-cover.jpg \"Instagram @mohcinale 原影片頁面封面\") 圖片是原影片頁面封面，不代表已檢視完整影片；著作權屬原權利人，公開轉載授權未確認。封面內看不到可辨識的人臉或車牌。 後續城市道路測速 Reel DgcPIxkCQc6：程式碼畫面與車輛偵測，速度準確度未驗證。",
     "slug": "2026-11-28-instagram-mohcinale-vehicle-speed-estimation",
     "html": "articles/2026-11-28-instagram-mohcinale-vehicle-speed-estimation.html",
     "markdown": "articles/2026/11/2026-11-28-instagram-mohcinale-vehicle-speed-estimation.md"
