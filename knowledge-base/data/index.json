@@ -1,5 +1,33 @@
 [
   {
+    "title": "Threads｜ChatGPT Wrapped 年度回顧提示詞：記憶、影片與隱私界線",
+    "date": "2026-12-06",
+    "source": "Threads",
+    "author": "ryan.thatfoodie",
+    "type": "article",
+    "topics": [
+      "ChatGPT"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.threads.com/share/BAKp9fyB4_",
+      "https://www.threads.com/@ryan.thatfoodie/post/DgjQyLvEvvj",
+      "https://www.threads.com/@ryan.thatfoodie/post/DgjQ0IRkhsr",
+      "https://www.threads.com/@ryan.thatfoodie/post/DgjQ0L2kg8H",
+      "https://www.threads.com/@ryan.thatfoodie/post/DgjQ0HmEsiw",
+      "https://www.threads.com/@ryan.thatfoodie/post/DgjQ0NAkrsl",
+      "https://help.openai.com/en/articles/8590148-memory-in-chatgpt",
+      "https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt",
+      "https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt"
+    ],
+    "excerpt": "# 來源與界線 @ryan.thatfoodie 分享個人年度回顧動畫構想；分享網址解析到第一段提示詞續文 DgjQ0IRkhsr，主文為 DgjQyLvEvvj。作者指示結合可用記憶、動態排版與合成配樂產生 60 秒直式 MP4。這是作者的提示詞和期望，並非保證任何 ChatGPT 帳號能完整讀取全年對話或生成合乎規",
+    "slug": "2026-12-06-threads-ryan-chatgpt-wrapped",
+    "html": "articles/2026-12-06-threads-ryan-chatgpt-wrapped.html",
+    "markdown": "articles/2026/12/2026-12-06-threads-ryan-chatgpt-wrapped.md"
+  },
+  {
     "title": "Threads｜Claude Black Hole Theme：以黑洞呈現 Code 工作狀態",
     "date": "2026-12-05",
     "source": "Threads",
