@@ -1,5 +1,32 @@
 [
   {
+    "title": "Threads｜Claude Black Hole Theme：以黑洞呈現 Code 工作狀態",
+    "date": "2026-12-05",
+    "source": "Threads",
+    "author": "mrbruceking",
+    "type": "social-post",
+    "topics": [
+      "AI Agent",
+      "Claude"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.threads.com/share/BAXcD9EPNH",
+      "https://www.threads.com/@mrbruceking/post/Dgji7QNCfGv",
+      "https://www.threads.com/@mrbruceking/post/DgjjI2BCQ3d",
+      "https://github.com/MrBruceKing/claude-black-hole-theme",
+      "https://mrbruceking.github.io/claude-black-hole-theme/web/",
+      "https://github.com/MrBruceKing/claude-black-hole-theme/tree/78f776156e698faaf4e1c6a20419a9dbc6dd41cf",
+      "https://github.com/MrBruceKing/claude-black-hole-theme/releases/tag/v1.3.4"
+    ],
+    "excerpt": "來源 Dgji7QNCfGv：作者分享非官方 Claude Code 黑洞主題，以視覺與聲音表達工作、等待確認和子代理狀態；網頁展示與桌面實際外掛是不同東西。 ![專案 GitHub 連結預覽：黑洞與 Black Hole Theme 字樣](../assets/source-images/claude-black-hole-preview.png) 圖：專案 GitHub 連結預覽上游圖，非 Threads 上傳原圖；作者 MrBruceKing，重用授權未確認。",
+    "slug": "2026-12-05-threads-claude-black-hole-theme",
+    "html": "articles/2026-12-05-threads-claude-black-hole-theme.html",
+    "markdown": "articles/2026/12/2026-12-05-threads-claude-black-hole-theme.md"
+  },
+  {
     "title": "流浪者職人炒飯｜餐車炒飯的選擇障礙 Reel",
     "date": "2026-12-05",
     "source": "Facebook",
