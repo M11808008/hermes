@@ -10,6 +10,16 @@
 <figure><img src="../assets/source-images/instagram-graduate-ml-attention-transformer-04s.png" alt="Reel 約第 4 秒：token 與數值向量" loading="lazy" referrerpolicy="no-referrer"><figcaption>畫面擷取，約第 4 秒</figcaption></figure>
 <figure><img src="../assets/source-images/instagram-graduate-ml-attention-transformer-21s.png" alt="Reel 約第 21 秒：注意力分數與 value 的圖解" loading="lazy" referrerpolicy="no-referrer"><figcaption>畫面擷取，約第 21 秒</figcaption></figure>
 <figure><img src="../assets/source-images/instagram-graduate-ml-attention-transformer-42s.png" alt="Reel 約第 42 秒：Transformer block 堆疊" loading="lazy" referrerpolicy="no-referrer"><figcaption>畫面擷取，約第 42 秒</figcaption></figure>
+<h2>2026-12-07 補充：Phạm Tấn Hạnh 的 Facebook Reel</h2>
+<p>另一支同主題、不同作者的公開 Reel「How Attention Mechanism Works in Transformer Architecture」由 Phạm Tấn Hạnh 發布；它不是上方 Instagram 影片的作者續文。分享網址解析為 <a href="https://www.facebook.com/reel/1063311113419579" target="_blank" rel="noopener">https://www.facebook.com/reel/1063311113419579</a> 。免登入頁面載入的播放器顯示長 44.93 秒；本次只在瀏覽器抽看約 5、22、38 秒及一個 Q/K/V 畫面，並非逐幀觀看。</p>
+<ul>
+<li>約 5 秒：畫面將「I love machine learn ing」分成五格，並以每格數字向量示意 embedding。</li>
+<li>約 22 秒：畫面標示 Context、各位置的 v、百分比與 c = Σⱼ aⱼvⱼ，示意以權重加總 value。</li>
+<li>約 38 秒：畫面寫 Language model、predict the next token，以及 learning 71%、vision 11%；這些是畫面上的示例，不能當成實際模型效能或通用預測機率。</li>
+<li>另一個抽看畫面以 Q · K · V 和 key 圖示說明；僅憑抽樣不能判定全片所有細節或其實際後端。</li>
+</ul>
+<p>以下一般原理另依 <a href="https://arxiv.org/html/1706.03762" target="_blank" rel="noopener">Vaswani 等人 2017 年原始論文</a> 第 3 節核對，不代表影片逐字稿或特定模型實作：scaled dot-product attention 將 Q 與 K 比較並除以 √d_k，以 softmax 形成權重，再加權 V；多頭投影、前饋網路、殘差、位置資訊及適當遮罩各有作用。原始論文的 encoder-decoder Transformer 不等於所有現代語言模型架構。</p>
+<p>觀看方式：開啟 <a href="https://www.facebook.com/reel/1063311113419579" target="_blank" rel="noopener">Facebook 原始 Reel</a>，關閉登入提示即可在本次環境觀看已公開載入的影片；可用性因平台與地區而異。不登入、不保證其他人可同樣觀看。音訊未聆聽、無校訂逐字稿；抽樣不是全片敏感資訊審核，因此未保存或公開新影片畫面或音訊。影片素材重用授權未確認。完整 canonical 與查核限制記錄於本機來源 JSON：`source-archive/2026-12-07-facebook-attention-transformer-1063311113419579.json`。</p>
 <h2>用一句話理解 Self-Attention</h2>
 <p>假設模型正在處理句中的某個位置。它會產生一個 query，並拿它和每個位置的 key 比較；較相關的位置得到較高分數。把分數除以根號下的 key 維度後，會對所有位置做 softmax，得到總和為 1 的注意力權重；最後用這些權重對所有 value 做加權和，形成該位置吸收了全句脈絡的新表示。</p>
 <p>原始 Transformer 論文的縮放點積注意力可以寫成：</p>
