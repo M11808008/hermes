@@ -31,6 +31,15 @@
 </ul>
 <figure><img src="../assets/source-images/mind-the-math-1793225291904898-50s.png" alt="Mind the Math 影片約第 50 秒的 loss 與 model weights 示意曲線" loading="lazy" referrerpolicy="no-referrer"><figcaption>Mind the Math Reel 約 50 秒，裁切公開壓縮畫面；數值為示意，重用授權未確認</figcaption></figure>
 <p>影片未完整檢視，未公開音訊；單張影格已裁去社群介面並單獨檢查，重用授權未確認。抽看不是全片敏感資訊審核。原始分享網址：<a href="https://www.facebook.com/share/r/1Svckvctx7/?mibextid=wwXIfr" target="_blank" rel="noopener">https://www.facebook.com/share/r/1Svckvctx7/?mibextid=wwXIfr</a> 。來源細節見本機 `source-archive/2026-12-07-facebook-mind-the-math-1793225291904898.json`。</p>
+<h2>2026-12-07 補充：Vision Transformer 如何處理圖像</h2>
+<p>Phạm Tấn Hạnh 的另一支公開 Reel「How Attention Mechanism Works on Images | Vision Transformer」與前面的文字注意力影片是不同作品。原始分享網址：<a href="https://www.facebook.com/share/v/1aEDVUE6uZ/?mibextid=wwXIfr" target="_blank" rel="noopener">https://www.facebook.com/share/v/1aEDVUE6uZ/?mibextid=wwXIfr</a> ，解析為 <a href="https://www.facebook.com/reel/2559297571242659" target="_blank" rel="noopener">https://www.facebook.com/reel/2559297571242659</a> 。免登入播放器顯示約 96 秒；本次只抽看約 5、35、70 秒，未完整觀看，未聆聽音訊，也沒有校訂逐字稿。</p>
+<ul>
+<li>約 5 秒：畫面問「How does GPT read an image?」，顯示分格的句子和像素機器人圖像。</li>
+<li>約 35 秒：畫面標示「Vision Transformer (ViT-Base)」，呈現像素機器人。</li>
+<li>約 70 秒：畫面顯示「The CLS token」及「16 patches + 1 CLS = 17 tokens」。這是影片的示例，並非所有圖像或 ViT 都固定 17 個 token。</li>
+</ul>
+<p>以下是依 <a href="https://arxiv.org/abs/2010.11929" target="_blank" rel="noopener">Dosovitskiy 等人的 ViT 原論文</a> 補充的一般原理，不是影片旁白逐字稿，也不能證明這支動畫的實際後端：將影像切成固定大小的 patch，展平並線性投影成向量，加上位置嵌入及可學習的分類 token，再交由 Transformer encoder；分類時使用輸出的分類 token 表徵。多頭 self-attention 使各 patch 表徵可依權重整合其他位置資訊。原論文研究影像分類與大規模預訓練，不能由此推定所有 GPT 視覺系統均採用相同架構，注意力權重也不必然等於完整解釋。</p>
+<p>原論文 2020 年首次提交，2021 年修訂；其大型資料預訓練與轉移實驗的結果不保證所有資料規模或視覺任務都有相同效果。畫面中的 16 patches 是數量，而論文標題的 16×16 指 patch 像素尺寸，兩者不能混為一談。新影片僅抽樣且未完成全片敏感資訊審查，本次不鏡像影片影格；素材重用授權未確認。完整來源和限制記於本機來源紀錄 `source-archive/2026-12-07-facebook-vit-2559297571242659.json`。</p>
 <h2>用一句話理解 Self-Attention</h2>
 <p>假設模型正在處理句中的某個位置。它會產生一個 query，並拿它和每個位置的 key 比較；較相關的位置得到較高分數。把分數除以根號下的 key 維度後，會對所有位置做 softmax，得到總和為 1 的注意力權重；最後用這些權重對所有 value 做加權和，形成該位置吸收了全句脈絡的新表示。</p>
 <p>原始 Transformer 論文的縮放點積注意力可以寫成：</p>

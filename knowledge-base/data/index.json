@@ -5022,9 +5022,13 @@
       "https://www.facebook.com/share/r/1Svckvctx7/?mibextid=wwXIfr",
       "https://www.facebook.com/reel/1793225291904898",
       "https://arxiv.org/abs/2005.14165",
-      "https://arxiv.org/html/2203.02155"
+      "https://arxiv.org/html/2203.02155",
+      "https://www.facebook.com/share/v/1aEDVUE6uZ/?mibextid=wwXIfr",
+      "https://www.facebook.com/reel/2559297571242659",
+      "https://www.facebook.com/tanhanh.pham.9/videos/how-attention-mechanism-works-on-images-vision-transformer/2559297571242659/",
+      "https://arxiv.org/abs/2010.11929"
     ],
-    "excerpt": "這支影片以一句梗句把注意力機制視覺化：每個詞不再只看鄰近詞，而是依問題中的位置，衡量序列裡其他詞與自己的關聯，再把重要資訊加權帶回來。這是理解 Transformer 的好入口，但一張圖中的點積分數不等於完整模型：真正的 Transformer 還包含 softmax 正規化、多頭注意力、殘差連接、前饋網路與位置資訊。 另補充 Phạm Tấn Hạnh 的 Facebook Reel 1063311113419579。 另補 Mind the Math 交叉熵與預訓練 Reel 1793225291904898。",
+    "excerpt": "這支影片以一句梗句把注意力機制視覺化：每個詞不再只看鄰近詞，而是依問題中的位置，衡量序列裡其他詞與自己的關聯，再把重要資訊加權帶回來。這是理解 Transformer 的好入口，但一張圖中的點積分數不等於完整模型：真正的 Transformer 還包含 softmax 正規化、多頭注意力、殘差連接、前饋網路與位置資訊。 另補充 Phạm Tấn Hạnh 的 Facebook Reel 1063311113419579。 另補 Mind the Math 交叉熵與預訓練 Reel 1793225291904898。 補充 Phạm Tấn Hạnh 的 Vision Transformer 圖像注意力 Reel 2559297571242659 與 ViT 原論文。",
     "slug": "2026-10-09-instagram-graduate-ml-attention-transformer-explainer",
     "html": "articles/2026-10-09-instagram-graduate-ml-attention-transformer-explainer.html",
     "markdown": "articles/2026/10/2026-10-09-instagram-graduate-ml-attention-transformer-explainer.md"
