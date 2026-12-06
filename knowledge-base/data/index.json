@@ -21267,9 +21267,18 @@
       "https://www.koc.com.tw/archives/647214",
       "https://developer.apple.com/videos/play/wwdc2026/232/",
       "https://ml-explore.github.io/mlx/",
-      "https://github.com/ml-explore/mlx-lm"
+      "https://github.com/ml-explore/mlx-lm",
+      "https://www.threads.com/share/_kMoDs_KE",
+      "https://www.threads.com/@aiposthub/post/Dgm_Y2ykdm0",
+      "https://www.aiposthub.com/ollama-apple-silicon-mlx-engine-nvidia-nvfp4-quantization-20261206/",
+      "https://ollama.com/blog/mlx",
+      "https://github.com/ollama/ollama/releases/tag/v0.40.0",
+      "https://github.com/ollama/ollama/releases/tag/v0.40.21",
+      "https://github.com/ollama/ollama/blob/v0.40.21/manifest/manifest.go",
+      "https://docs.ollama.com/import",
+      "https://developer.nvidia.com/blog/introducing-nvfp4-for-efficient-and-accurate-low-precision-inference/"
     ],
-    "excerpt": "Apple 正式把「本地端 AI Agent 開發工作流」推到 Mac 開發者面前：用 MLX LM Server 提供 OpenAI 相容 API，讓 Xcode、OpenCode 或自訂 Agent 直接連本機模型，完成寫程式、建置、修錯與迭代。",
+    "excerpt": "Apple 正式把「本地端 AI Agent 開發工作流」推到 Mac 開發者面前：用 MLX LM Server 提供 OpenAI 相容 API，讓 Xcode、OpenCode 或自訂 Agent 直接連本機模型，完成寫程式、建置、修錯與迭代。 補充 Ollama MLX、NVFP4 和 GGUF 的版本、基準與匯入查核。",
     "slug": "2026-06-26-koc-apple-mlx-local-agentic-ai-mac",
     "html": "articles/2026-06-26-koc-apple-mlx-local-agentic-ai-mac.html",
     "markdown": "articles/2026/06/2026-06-26-koc-apple-mlx-local-agentic-ai-mac.md"
