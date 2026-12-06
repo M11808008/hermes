@@ -20,6 +20,16 @@
 </ul>
 <p>以下一般原理另依 <a href="https://arxiv.org/html/1706.03762" target="_blank" rel="noopener">Vaswani 等人 2017 年原始論文</a> 第 3 節核對，不代表影片逐字稿或特定模型實作：scaled dot-product attention 將 Q 與 K 比較並除以 √d_k，以 softmax 形成權重，再加權 V；多頭投影、前饋網路、殘差、位置資訊及適當遮罩各有作用。原始論文的 encoder-decoder Transformer 不等於所有現代語言模型架構。</p>
 <p>觀看方式：開啟 <a href="https://www.facebook.com/reel/1063311113419579" target="_blank" rel="noopener">Facebook 原始 Reel</a>，關閉登入提示即可在本次環境觀看已公開載入的影片；可用性因平台與地區而異。不登入、不保證其他人可同樣觀看。音訊未聆聽、無校訂逐字稿；抽樣不是全片敏感資訊審核，因此未保存或公開新影片畫面或音訊。影片素材重用授權未確認。完整 canonical 與查核限制記錄於本機來源 JSON：`source-archive/2026-12-07-facebook-attention-transformer-1063311113419579.json`。</p>
+<h2>2026-12-07 補充：Mind the Math 的預訓練交叉熵</h2>
+<p><a href="https://www.facebook.com/reel/1793225291904898" target="_blank" rel="noopener">Mind the Math Reel 1793225291904898</a> 是另一位作者獨立作品，不是上述影片的續文。公開播放器長 59.83 秒；免登入抽看約 5 秒的「read tons of text」、30 秒的許多小機率相乘示意及 50 秒的 loss 對 model weights 曲線；數值是動畫示例，不是實測模型。只抽樣而非完整觀看；音訊未聆聽，也沒有人工校訂逐字稿。</p>
+<p>貼文說明下一 token 的機率分配、條件機率鏈、取對數、逐 token 平均及負號，稱為 cross-entropy。以下是依 <a href="https://arxiv.org/abs/2005.14165" target="_blank" rel="noopener">GPT-3 原始論文</a> 與 <a href="https://arxiv.org/html/2203.02155" target="_blank" rel="noopener">InstructGPT 論文</a> 補充的數學，不是影片逐字稿：</p>
+<ul>
+<li>對序列 x₁…xₙ，標準自迴歸預訓練的序列機率為 ∏ₜ pθ(xₜ | x_&lt;t)，其中 x_&lt;t 指第 t 位之前的上下文；實際可見範圍受上下文視窗和遮罩限制。</li>
+<li>平均負對數概似 L = −(1/N) Σₜ log pθ(xₜ | x_&lt;t)。以實際下一 token 為 one-hot 目標時，這正是該位置的交叉熵；最小化與最大化其對數概似等價。取 log 把乘積轉成加總，有助數值穩定。</li>
+<li>除以有效 token 數消除「總和隨 token 數增加」的直接尺度，並不保證不同長度或內容的句子平均損失相同；困難度、語言、tokenizer、上下文及資料分布都可能影響比較。</li>
+<li>預訓練不代表所有訓練階段：InstructGPT 的例子另有監督微調、偏好模型及人類回饋強化學習；不能推論所有 GPT／Claude 的每個階段只使用同一個交叉熵目標。</li>
+</ul>
+<p>影片未完整檢視，未公開新影格或音訊；重用授權未確認。抽看不是全片敏感資訊審核。原始分享網址：<a href="https://www.facebook.com/share/r/1Svckvctx7/?mibextid=wwXIfr" target="_blank" rel="noopener">https://www.facebook.com/share/r/1Svckvctx7/?mibextid=wwXIfr</a> 。來源細節見本機 `source-archive/2026-12-07-facebook-mind-the-math-1793225291904898.json`。</p>
 <h2>用一句話理解 Self-Attention</h2>
 <p>假設模型正在處理句中的某個位置。它會產生一個 query，並拿它和每個位置的 key 比較；較相關的位置得到較高分數。把分數除以根號下的 key 維度後，會對所有位置做 softmax，得到總和為 1 的注意力權重；最後用這些權重對所有 value 做加權和，形成該位置吸收了全句脈絡的新表示。</p>
 <p>原始 Transformer 論文的縮放點積注意力可以寫成：</p>
