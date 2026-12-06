@@ -1,5 +1,29 @@
 [
   {
+    "title": "Stanford CS329Z：AI Agent 工程課程、影片與簡報查核",
+    "date": "2026-12-06",
+    "source": "Threads / Stanford",
+    "author": "adamchang40",
+    "type": "course",
+    "topics": [
+      "AI Agent",
+      "課程"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.threads.com/share/BA1kf5ItgN",
+      "https://www.threads.com/@adamchang40/post/Dgmfqlukrpu",
+      "https://cs329z.stanford.edu/",
+      "https://cs329z.stanford.edu/logistics.html"
+    ],
+    "excerpt": "Stanford 2026 秋季 CS329Z 涵蓋 RAG、工具、記憶、多代理、評估及安全；公開課表列出 19 個影片及 17 份簡報，取得學分或證書並非公開觀看的保證。 Dgmfqlukrpu",
+    "slug": "2026-12-06-threads-stanford-cs329z-agent-course",
+    "html": "articles/2026-12-06-threads-stanford-cs329z-agent-course.html",
+    "markdown": "articles/2026/12/2026-12-06-threads-stanford-cs329z-agent-course.md"
+  },
+  {
     "title": "台北青杉燒肉｜炭燒牛舌午間套餐食記",
     "date": "2026-12-06",
     "source": "Facebook Reel",
