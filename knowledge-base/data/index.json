@@ -5053,9 +5053,14 @@
       "https://www.instagram.com/neuron.machinelearning/reel/DeRNXXMoH--/",
       "https://www.instagram.com/reel/DeRNXXMoH--/?dlrf=MTU3NG5hZW9obmtrcw==",
       "https://www.instagram.com/neuron.machinelearning/reel/DeRNXXMoH--/",
-      "https://www.tensorflow.org/api_docs/python/tf/keras/layers/Dense"
+      "https://www.tensorflow.org/api_docs/python/tf/keras/layers/Dense",
+      "https://www.facebook.com/share/r/1ALKsDiYwp/?mibextid=wwXIfr",
+      "https://www.facebook.com/reel/1113036724675446",
+      "https://www.facebook.com/tanhanh.pham.9/videos/how-does-a-neural-network-learn-explained-visually/1113036724675446/",
+      "https://developers.google.com/machine-learning/crash-course/neural-networks/backpropagation",
+      "https://docs.pytorch.org/tutorials/beginner/basics/optimization_tutorial.html"
     ],
-    "excerpt": "這支 45 秒 Reel 用天氣條件示範神經元最核心的數學：把每個輸入乘以對應權重、全部加總後加上偏差。這是理解深度學習的正確起點；不過影片中的 `RIDE` 是教學性的決策標籤，真實模型是否輸出機率、分數或分類，還取決於後續 activation、任務設計與訓練資料。",
+    "excerpt": "這支 45 秒 Reel 用天氣條件示範神經元最核心的數學：把每個輸入乘以對應權重、全部加總後加上偏差。這是理解深度學習的正確起點；不過影片中的 `RIDE` 是教學性的決策標籤，真實模型是否輸出機率、分數或分類，還取決於後續 activation、任務設計與訓練資料。 補充 Phạm Tấn Hạnh 的神經網路訓練示意：前向、損失、反向傳播及更新（Reel 1113036724675446）。",
     "slug": "2026-10-09-instagram-neuron-machinelearning-single-neuron-from-scratch",
     "html": "articles/2026-10-09-instagram-neuron-machinelearning-single-neuron-from-scratch.html",
     "markdown": "articles/2026/10/2026-10-09-instagram-neuron-machinelearning-single-neuron-from-scratch.md"
