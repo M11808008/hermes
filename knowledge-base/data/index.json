@@ -1,5 +1,31 @@
 [
   {
+    "title": "Threads｜Kiva AI 數字人影片：產品身分、價格與人像隱私查核",
+    "date": "2026-12-07",
+    "source": "Threads / Apple App Store / Kiva",
+    "author": "your_ai_buddy_",
+    "type": "social-post",
+    "topics": [
+      "AI 影片",
+      "隱私"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.threads.com/share/BAVD7gf3EQ",
+      "https://www.threads.com/@your_ai_buddy_/post/Dgm6Ss1jg1T",
+      "https://www.threads.com/@your_ai_buddy_/post/Dgm9xUIkSui",
+      "https://drive.google.com/file/d/1YlQTmGCgMc6zilrF0iAVwXzegZeP8W_D/view?usp=drivesdk",
+      "https://itunes.apple.com/lookup?id=6761752130&country=tw",
+      "https://rc.kiva-app.com/web/h5template/1972a78a-e433-4e3b-95bb-b8f5ae7f20da-language=en/dist/index.html"
+    ],
+    "excerpt": "Dgm6Ss1jg1T：作者示範 Kiva 數字人與多語商品短片；相符的台灣 App Store 商品免費下載，但生成額度和內購價格未核實，人像及聲音會涉及第三方雲端處理。",
+    "slug": "2026-12-07-threads-kiva-ai-avatar",
+    "html": "articles/2026-12-07-threads-kiva-ai-avatar.html",
+    "markdown": "articles/2026/12/2026-12-07-threads-kiva-ai-avatar.md"
+  },
+  {
     "title": "Stanford CS329Z：AI Agent 工程課程、影片與簡報查核",
     "date": "2026-12-06",
     "source": "Threads / Stanford",
