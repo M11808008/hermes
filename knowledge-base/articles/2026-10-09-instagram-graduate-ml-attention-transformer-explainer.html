@@ -29,7 +29,8 @@
 <li>除以有效 token 數消除「總和隨 token 數增加」的直接尺度，並不保證不同長度或內容的句子平均損失相同；困難度、語言、tokenizer、上下文及資料分布都可能影響比較。</li>
 <li>預訓練不代表所有訓練階段：InstructGPT 的例子另有監督微調、偏好模型及人類回饋強化學習；不能推論所有 GPT／Claude 的每個階段只使用同一個交叉熵目標。</li>
 </ul>
-<p>影片未完整檢視，未公開新影格或音訊；重用授權未確認。抽看不是全片敏感資訊審核。原始分享網址：<a href="https://www.facebook.com/share/r/1Svckvctx7/?mibextid=wwXIfr" target="_blank" rel="noopener">https://www.facebook.com/share/r/1Svckvctx7/?mibextid=wwXIfr</a> 。來源細節見本機 `source-archive/2026-12-07-facebook-mind-the-math-1793225291904898.json`。</p>
+<figure><img src="../assets/source-images/mind-the-math-1793225291904898-50s.png" alt="Mind the Math 影片約第 50 秒的 loss 與 model weights 示意曲線" loading="lazy" referrerpolicy="no-referrer"><figcaption>Mind the Math Reel 約 50 秒，裁切公開壓縮畫面；數值為示意，重用授權未確認</figcaption></figure>
+<p>影片未完整檢視，未公開音訊；單張影格已裁去社群介面並單獨檢查，重用授權未確認。抽看不是全片敏感資訊審核。原始分享網址：<a href="https://www.facebook.com/share/r/1Svckvctx7/?mibextid=wwXIfr" target="_blank" rel="noopener">https://www.facebook.com/share/r/1Svckvctx7/?mibextid=wwXIfr</a> 。來源細節見本機 `source-archive/2026-12-07-facebook-mind-the-math-1793225291904898.json`。</p>
 <h2>用一句話理解 Self-Attention</h2>
 <p>假設模型正在處理句中的某個位置。它會產生一個 query，並拿它和每個位置的 key 比較；較相關的位置得到較高分數。把分數除以根號下的 key 維度後，會對所有位置做 softmax，得到總和為 1 的注意力權重；最後用這些權重對所有 value 做加權和，形成該位置吸收了全句脈絡的新表示。</p>
 <p>原始 Transformer 論文的縮放點積注意力可以寫成：</p>
