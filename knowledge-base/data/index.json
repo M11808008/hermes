@@ -1,5 +1,32 @@
 [
   {
+    "title": "Threads｜AI 虛擬辦公室：像素場景、工作狀態與資料邊界",
+    "date": "2026-12-08",
+    "source": "Threads / Winnie EdTech Lab / Anthropic",
+    "author": "winniechiuuu",
+    "type": "social-post",
+    "topics": [
+      "AI Agent",
+      "Claude",
+      "隱私"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.threads.com/share/BAYMMm5vCg",
+      "https://www.threads.com/@winniechiuuu/post/DgpgZvskzHn",
+      "https://www.threads.com/@winniechiuuu/post/DgpggNPE8xW",
+      "https://office.winnie.tw/guide.html",
+      "https://code.claude.com/docs/en/security",
+      "https://code.claude.com/docs/en/data-usage"
+    ],
+    "excerpt": "DgpgZvskzHn：作者分享以像素畫呈現 Claude Code／Codex 工作狀態的 AI 虛擬辦公室；本機展示不代表模型資料不上雲。",
+    "slug": "2026-12-08-threads-winnie-ai-virtual-office",
+    "html": "articles/2026-12-08-threads-winnie-ai-virtual-office.html",
+    "markdown": "articles/2026/12/2026-12-08-threads-winnie-ai-virtual-office.md"
+  },
+  {
     "title": "微軟 Generative AI for Beginners：21 堂生成式 AI 課與繁中翻譯",
     "date": "2026-12-07",
     "source": "Facebook / Microsoft GitHub",
