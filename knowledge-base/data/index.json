@@ -1,5 +1,31 @@
 [
   {
+    "title": "Muse 影片技能與技能目錄：三個 GitHub 專案查核",
+    "date": "2026-12-08",
+    "source": "Threads",
+    "author": "josec.6",
+    "type": "social-post",
+    "topics": [
+      "Meta Muse",
+      "AI Agent",
+      "AI Video"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.threads.com/share/BADD_p3-ep",
+      "https://www.threads.com/@josec.6/post/Dgq2AdnDFjO/media",
+      "https://github.com/masonmosen/muse-video-prompt-skill",
+      "https://github.com/LuoJiangYong/muse-video-skill",
+      "https://github.com/aicodedecode/awesome-muse-skills"
+    ],
+    "excerpt": "三個 Muse 影片工作流與技能目錄：README、授權與數量差異查核；不安裝、不執行。Dgq2AdnDFjO",
+    "slug": "2026-12-08-threads-josec-muse-video-skills",
+    "html": "articles/2026-12-08-threads-josec-muse-video-skills.html",
+    "markdown": "articles/2026/12/2026-12-08-threads-josec-muse-video-skills.md"
+  },
+  {
     "title": "LINE 網站活動紀錄與帳號連動｜Threads 五張圖查核",
     "date": "2026-12-08",
     "source": "Threads",
