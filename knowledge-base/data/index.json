@@ -1,5 +1,31 @@
 [
   {
+    "title": "Lemo-Opuscar：Claude Code 程式動畫工作流與授權查核",
+    "date": "2026-12-09",
+    "source": "Facebook Reel",
+    "author": "AIharrylee",
+    "type": "social-post",
+    "topics": [
+      "Claude",
+      "AI Video",
+      "AI Agent"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.facebook.com/share/r/1MT57jgGZm/",
+      "https://www.facebook.com/61573543006712/videos/1208-claude-code-lemo-opuscar-%E4%B8%80%E9%94%AE%E5%81%9A%E8%A7%A3%E8%AF%B4%E7%89%87%E7%BB%88%E7%A8%BF-17mp4/2259729437941688/",
+      "https://www.facebook.com/reel/2259729437941688",
+      "https://github.com/lemomo-ai/lemo-opuscar",
+      "https://code.claude.com/docs/en/skills"
+    ],
+    "excerpt": "AIharrylee Reel 介紹 66 種動畫風格；獨立找到同名官方倉庫現列 99 種，核對版本及授權。2259729437941688",
+    "slug": "2026-12-09-facebook-aiharrylee-lemo-opuscar",
+    "html": "articles/2026-12-09-facebook-aiharrylee-lemo-opuscar.html",
+    "markdown": "articles/2026/12/2026-12-09-facebook-aiharrylee-lemo-opuscar.md"
+  },
+  {
     "title": "Muse 影片技能與技能目錄：三個 GitHub 專案查核",
     "date": "2026-12-08",
     "source": "Threads",
