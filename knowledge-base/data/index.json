@@ -1,5 +1,30 @@
 [
   {
+    "title": "LINE 網站活動紀錄與帳號連動｜Threads 五張圖查核",
+    "date": "2026-12-08",
+    "source": "Threads",
+    "author": "sunclony",
+    "type": "social-post",
+    "topics": [
+      "LINE",
+      "隱私設定"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.threads.com/share/BAhb4xCk_t",
+      "https://www.threads.com/@sunclony/post/Dgqwrm0ANmL",
+      "https://privacy.lycorp.co.jp/zh-TW/setting/",
+      "https://terms.line.me/line_rules_optimize?lang=zh-Hant",
+      "https://www.lycorp.co.jp/zh-TW/company/privacypolicy/"
+    ],
+    "excerpt": "作者五張圖指向網站瀏覽紀錄與 LINE 帳號連動的獨立選擇，不是關閉所有資料蒐集的總開關。Dgqwrm0ANmL",
+    "slug": "2026-12-08-line-browser-activity-privacy-threads",
+    "html": "articles/2026-12-08-line-browser-activity-privacy-threads.html",
+    "markdown": "articles/2026/12/2026-12-08-line-browser-activity-privacy-threads.md"
+  },
+  {
     "title": "Threads｜AI 虛擬辦公室：像素場景、工作狀態與資料邊界",
     "date": "2026-12-08",
     "source": "Threads / Winnie EdTech Lab / Anthropic",
