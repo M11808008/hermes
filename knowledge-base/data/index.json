@@ -1,5 +1,32 @@
 [
   {
+    "title": "Google AI 隱私七處設定：Facebook 圖文與官方說明查核",
+    "date": "2026-12-09",
+    "source": "Facebook",
+    "author": "陳盟升",
+    "type": "social-post",
+    "topics": [
+      "Gemini",
+      "Google",
+      "Privacy"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.facebook.com/share/1DvNBCwyPw/?mibextid=wwXIfr",
+      "https://www.facebook.com/photo.php?fbid=1699033028524859",
+      "https://www.youtube.com/watch?v=TlNiTEpCQvc",
+      "https://support.google.com/mail/answer/15604322?hl=en",
+      "https://support.google.com/mail/answer/145919?hl=en",
+      "https://support.google.com/gemini/answer/13594961?hl=en"
+    ],
+    "excerpt": "Gmail、Gemini 與搜尋隱私七項查核：訓練、留存、人工審核及廣告不可混為一談。1699033028524859",
+    "slug": "2026-12-09-facebook-google-ai-privacy-controls",
+    "html": "articles/2026-12-09-facebook-google-ai-privacy-controls.html",
+    "markdown": "articles/2026/12/2026-12-09-facebook-google-ai-privacy-controls.md"
+  },
+  {
     "title": "MINI FIGURE 搪膠玩偶收藏卡：完整提示詞與構圖提醒",
     "date": "2026-12-09",
     "source": "Threads",
