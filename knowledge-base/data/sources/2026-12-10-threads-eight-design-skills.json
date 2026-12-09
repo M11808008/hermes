@@ -1,0 +1,76 @@
+{
+  "original_url": "https://www.threads.com/share/BAzWlPjBhQ",
+  "resolved_url": "https://www.threads.com/@evazhuang989/post/DguijFUmFrX",
+  "canonical_url": "https://www.threads.com/@evazhuang989/post/DguijFUmFrX",
+  "author": "evazhuang989",
+  "retrieved_at": "2026-12-10T02:40:35.357629+08:00",
+  "main_visible_text": "Muse + 8个开源 Skills，一个人也能搭建自己的 AI 设计工作室！🤯🔥\n从高级交互网页、品牌 Logo，到商业海报、PPT、视频制作，这套设计工具箱基本都覆盖了！\n01 Huashu Design → 告别一眼 AI 味的设计，生成网页、App 原型、PPT和小红书图文。\ngithub.com/alcha……\n02 Scroll Craft → 制作苹果官网风格的滚动交互动画。\ngithub.com/nateh……\n03 Scrolltide → 提供9套真实滚动网站源码，直接参考并二次开发。\ngithub.com/scrol……\n04 Landing Page Design → 打造有商业质感的产品官网和落地页。\ngithub.com/elaya……\n05 Logo Design → 内置1400+真实 Logo 案例，生成专业 SVG 品牌标志。\ngithub.com/kaank……",
+  "reply_url": "https://www.threads.com/@evazhuang989/post/DguijHGGDK7",
+  "reply_visible_text": "06 Muse Video Prompt → 专门优化 Muse 视频生成提示词、分镜与画面衔接。\ngithub.com/mason……\n07 Theme Factory → Anthropic 官方技能，自动搭配高级配色、字体和视觉主题。\ngithub.com/anthr……\n08 Canvas Design → Anthropic 官方技能，制作海报、封面、宣传图。\ngithub.com/anthr……\n全部免费获取，不会安装的朋友\n直接把整篇帖子丢给 Muse，让它自己安装配置即可！",
+  "actual_decoded_href_fragments": [
+    "http://github.com/alchaincyf/hua",
+    "http://github.com/nateherkai/scr",
+    "http://github.com/scrolltide/ai-",
+    "http://github.com/elayadesign/ai",
+    "http://github.com/kaankiziltug/l",
+    "http://github.com/masonmosen/mus",
+    "http://github.com/anthropics/ski",
+    "http://github.com/anthropics/ski"
+  ],
+  "candidate_repositories": [
+    {
+      "name": "Huashu Design",
+      "url": "https://github.com/alchaincyf/huashu-design",
+      "commit": "a57cad3f11bbe0e6e32fc2900675c3cab9b1634a",
+      "note": "多種設計產物；根 LICENSE 為 MIT，效果與時間為專案宣稱。"
+    },
+    {
+      "name": "Scroll Craft",
+      "url": "https://github.com/nateherkai/scroll-craft",
+      "commit": "75d81f74e83692add18cd7a8a8e078b8a887a579",
+      "note": "捲動互動網站設計工作流；根 LICENSE MIT。"
+    },
+    {
+      "name": "Scrolltide",
+      "url": "https://github.com/scrolltide/ai-studio-skill",
+      "commit": "c8f31ea93ee21ffc1531f7acdcc9a76d9775f062",
+      "note": "技能與九套案例分別授權：技能 MIT；案例及其下載素材保留權利，可用於自身及客戶網站，但不得作為範本、提示詞、主題、套件或素材庫再散布、轉授權或轉售。"
+    },
+    {
+      "name": "Landing Page Design",
+      "url": "https://github.com/elayadesign/ai-design-skills",
+      "commit": "456d9e0d3e2d84c748bb143c6ca3d90c45e16213",
+      "note": "landing-page-design 包含需求、結構、文案與視覺系統；根 LICENSE MIT。"
+    },
+    {
+      "name": "Logo Design",
+      "url": "https://github.com/kaankiziltug/logo-design-skill",
+      "commit": "9e92d677c1c4b971c13f492d62d81a3de7d27442",
+      "note": "README 自述 1,400+ 真實 SVG 標誌供研究，非本次清點；不應複製，數量不代表取得商標或重用權。根程式 LICENSE MIT 不自動授權第三方標誌。"
+    },
+    {
+      "name": "Muse Video Prompt",
+      "url": "https://github.com/masonmosen/muse-video-prompt-skill",
+      "commit": "e184502501b0c2599117d5b6d1540797922c9792",
+      "note": "影片提示詞與分鏡工作流；MIT。README 記錄截至 2026-12-01 上游地區限制及 403，是該專案所述個案，當前資格未知。"
+    },
+    {
+      "name": "Theme Factory",
+      "url": "https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/theme-factory",
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "note": "Anthropic 技能文件列十套預設色彩字型主題；此技能 LICENSE.txt 為 Apache 2.0。"
+    },
+    {
+      "name": "Canvas Design",
+      "url": "https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/canvas-design",
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "note": "Anthropic 技能文件描述原創靜態 PNG／PDF 設計；此技能 LICENSE.txt 為 Apache 2.0。"
+    }
+  ],
+  "limitations": [
+    "候選以作者名稱及內容推定，並非原帖實際完整 href；無法證明作者指向同一版本。",
+    "主帖及作者續文已載入的媒體僅見外連預覽、頭像，未辨識到獨立上傳圖卡；其他未載入媒體與留言不能排除。故未宣稱逐張檢視原帖圖卡。",
+    "未安裝、執行、登入或測試技能；README 宣稱非本次實測。"
+  ],
+  "publication": "已產生隔離 worktree；公開驗證狀態另記。"
+}
