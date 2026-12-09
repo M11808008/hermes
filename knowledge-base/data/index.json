@@ -7710,6 +7710,9 @@
     "importance": "high",
     "status": "archived",
     "links": [
+      "https://www.threads.com/share/BAXtxjO3Nj",
+      "https://www.threads.com/@yangmicky/post/DguKCY4E5NN",
+      "https://www.threads.com/@yangmicky/post/DguKFACk_w2",
       "https://www.threads.com/share/_xsxsV3pQ",
       "https://www.threads.com/@childkuo/post/Dgq3oO0mGjL",
       "https://daniel578120.substack.com/p/meta",
@@ -7766,7 +7769,7 @@
       "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
       "https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/"
     ],
-    "excerpt": "2026-12-08 補充：childkuo 的 Muse on CarPlay 畫面與語音功能、地區和行車安全界線。 2026-12-08 補充：歐盟 Muse 付款核准與 ASEA 廣告推論的證據界線。 2026-12-05 補充：外勞芭 Muse Charm Threads 海巡、自製 Gadget SDK 與權限界線。 2026-11-30 補充：Isaac 的 Muse 管理 Facebook 廣告貼文、連接權限與投放預算查核。 2026-11-28 補充：pinkoala_xu 個人電影空間與 Muse Spaces 官方功能。 2026-11-27 補充：Muse 家寬與 Claude Opus 5.5 個案、網路選項和登入費用條款查核。 2026-11-13 補充：pcedison 的 Muse 免費資源追蹤 Dashboard 與完整中文提示詞；區分公開方案搜尋、私人用量授權與兩日排程未實測。 Meta Muse 的真正產品不是「另一個聊天介面」，而是把一台專屬、持續存在的雲端電腦交給 agent，讓它替使用者處理購物、退訂閱、寄信、比價與長時間瀏覽任務；這也讓 AI 產品第一次必須直接面對「每多一位使用者，就多一份基礎設施帳單」的商業現實。",
+    "excerpt": "2026-12-10 補充：yangmicky Muse Space 11 個側欄、生活頁面、交辦模板及隱私。 DguKCY4E5NN 2026-12-08 補充：childkuo 的 Muse on CarPlay 畫面與語音功能、地區和行車安全界線。 2026-12-08 補充：歐盟 Muse 付款核准與 ASEA 廣告推論的證據界線。 2026-12-05 補充：外勞芭 Muse Charm Threads 海巡、自製 Gadget SDK 與權限界線。 2026-11-30 補充：Isaac 的 Muse 管理 Facebook 廣告貼文、連接權限與投放預算查核。 2026-11-28 補充：pinkoala_xu 個人電影空間與 Muse Spaces 官方功能。 2026-11-27 補充：Muse 家寬與 Claude Opus 5.5 個案、網路選項和登入費用條款查核。 2026-11-13 補充：pcedison 的 Muse 免費資源追蹤 Dashboard 與完整中文提示詞；區分公開方案搜尋、私人用量授權與兩日排程未實測。 Meta Muse 的真正產品不是「另一個聊天介面」，而是把一台專屬、持續存在的雲端電腦交給 agent，讓它替使用者處理購物、退訂閱、寄信、比價與長時間瀏覽任務；這也讓 AI 產品第一次必須直接面對「每多一位使用者，就多一份基礎設施帳單」的商業現實。",
     "slug": "2026-09-13-substack-meta-muse-agent-cloud-computer",
     "html": "articles/2026-09-13-substack-meta-muse-agent-cloud-computer.html",
     "markdown": "articles/2026/09/2026-09-13-substack-meta-muse-agent-cloud-computer.md"
