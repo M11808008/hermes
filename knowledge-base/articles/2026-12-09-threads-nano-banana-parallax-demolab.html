@@ -1,0 +1,28 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Threads｜Nano Banana 3 與 Google DemoLab：2.5D 滾動視差網站</title><link rel="stylesheet" href="../assets/style.css"></head><body><div class="wrap"><div class="layout"><article class="article"><h1>Threads｜Nano Banana 3 與 Google DemoLab：2.5D 滾動視差網站</h1><h1>一句話摘要</h1>
+<p>waynemvrs 分享 Nano Banana 3 和 Google Gemini DemoLab 的 nano-banana-parallax Skill，以透明分層圖像搭配滾動視差，製作多層次敘事網站。貼文 ID：DgtkhTdgfVx。</p>
+<h1>貼文與素材界線</h1>
+<p>原帖公開預覽稱 Nano Banana 3 推出，Google 公布 Skill 可串 API 生成圖片並製作多層網站；作者續文連到 Google Gemini DemoLab，並提及案例 edoperiod.com。登入牆使全文和影音內容無法完整核對，不能把預覽當作完整逐字稿，也不能證明案例實際使用了哪種工作流程或模型。</p>
+<p>下圖是原帖公開的 640 × 360 影片預覽縮圖，畫面呈現 LUNAHIBI、東京鐵塔和日式屋頂；僅檢視這張縮圖，沒有觀看完整影片或聽取音訊，無法確認其他畫面。署名來源為 waynemvrs／Threads，圖片重用授權未確認；縮圖不是獨立實測或原影片的完整替代。</p>
+<figure><img src="../assets/source-images/2026-12-09-waynemvrs-parallax-preview.jpg" alt="Threads 原帖影片預覽縮圖：LUNAHIBI 與東京鐵塔" loading="lazy" referrerpolicy="no-referrer"><figcaption>Threads 原帖影片預覽縮圖：LUNAHIBI 與東京鐵塔</figcaption></figure>
+<h1>官方查核：工具做什麼</h1>
+<p>2026-12-09 查核 Google 官方模型與 DemoLab 固定版本 482f4ef68d6faf4daca4443aca7a63d073f8f21d。Gemini API 官方稱 Nano Banana 3 的模型 ID 為 gemini-nano-banana-3，支援原生 alpha 透明度與圖層分解。Skill README 說明用它設計 4K、多平面、隨滾動變化的 2.5D 網站；具體工作流包含構圖規劃、圖片生成、Node.js 與 sharp 的 RGBA 處理，以及 Playwright 影像對比檢查。視差效果依賴網站實作，不等於模型單獨一鍵交付完整網站。</p>
+<p>上游 README 的品質、測試及模型能力陳述屬上游描述；本次只讀公開文件，沒有安裝 Skill、登入、呼叫 API、執行程式或獨立評測網站。貼文所說「今天凌晨」與生圖「大進步」未以獨立時間線或基準測試證實。</p>
+<h1>授權、費用與隱私</h1>
+<p>上游程式庫與此 Skill 標示 Apache-2.0；再散布應遵守授權文件、保留相關聲明與修改標示。程式碼授權不等於模型、照片、商標、貼文影片或生成內容皆可任意使用。</p>
+<p>2026-12-09 官方標準方案列 Nano Banana 3 免費額度不提供；付費輸入每百萬 token 1.50 美元，輸出文字／思考 7.50 美元、圖像 30 美元；圖片輸出約 1K 每張 0.0336、2K 0.0504、4K 0.113、8K 0.3402 美元。這是官方列示的圖片輸出等價估算，不含輸入及其他可能費用；計價、資格及上限以使用前官方頁面為準。</p>
+<p>圖片與提示詞會送往雲端 API，不是全流程離線。Google 條款區分免費服務可能用提交內容與回覆改善產品、以及付費服務不以提示詞及回覆改善產品但可能為安全目的有限期間記錄；使用前先核對現行條款、資料保存及地區適用規定，避免上傳敏感或未獲授權素材，妥善保管 API 金鑰。</p>
+<h1>實務提醒</h1>
+<ul>
+<li>先確認圖片、人物肖像及品牌權利，並以預算上限控管測試次數。</li>
+<li>仔細審閱第三方 Skill 與腳本後再決定是否安裝；本次文件查閱不構成安全稽核。</li>
+<li>預留行動裝置版面、文字對比、鍵盤操作與減少動態效果選項，再以實機檢查。</li>
+</ul>
+<h1>來源</h1>
+<p>原始分享：<a href="https://www.threads.com/share/BAToS7W4U4" target="_blank" rel="noopener">https://www.threads.com/share/BAToS7W4U4</a></p>
+<p>原帖：<a href="https://www.threads.com/@waynemvrs/post/DgtkhTdgfVx" target="_blank" rel="noopener">https://www.threads.com/@waynemvrs/post/DgtkhTdgfVx</a></p>
+<p>作者續文：<a href="https://www.threads.com/@waynemvrs/post/DgtlioiE_0k" target="_blank" rel="noopener">https://www.threads.com/@waynemvrs/post/DgtlioiE_0k</a></p>
+<p>固定版 README：<a href="https://github.com/google-gemini/demolab/blob/482f4ef68d6faf4daca4443aca7a63d073f8f21d/README.md" target="_blank" rel="noopener">https://github.com/google-gemini/demolab/blob/482f4ef68d6faf4daca4443aca7a63d073f8f21d/README.md</a></p>
+<p>固定版授權：<a href="https://github.com/google-gemini/demolab/blob/482f4ef68d6faf4daca4443aca7a63d073f8f21d/LICENSE" target="_blank" rel="noopener">https://github.com/google-gemini/demolab/blob/482f4ef68d6faf4daca4443aca7a63d073f8f21d/LICENSE</a></p>
+<p>官方模型：<a href="https://ai.google.dev/gemini-api/docs/image-generation" target="_blank" rel="noopener">https://ai.google.dev/gemini-api/docs/image-generation</a></p>
+<p>官方價格：<a href="https://ai.google.dev/gemini-api/docs/pricing" target="_blank" rel="noopener">https://ai.google.dev/gemini-api/docs/pricing</a></p>
+<p>官方條款：<a href="https://ai.google.dev/gemini-api/terms" target="_blank" rel="noopener">https://ai.google.dev/gemini-api/terms</a></p></article><aside class="side"><p><a href="../index.html">← 回首頁</a></p><div class="meta">2026-12-09 · Threads · social-post</div><h3>標籤</h3><span class="tag">Gemini</span><span class="tag">Google</span><span class="tag">Web Design</span><h3>原始連結</h3><p><a href="https://www.threads.com/share/BAToS7W4U4" target="_blank" rel="noopener">https://www.threads.com/share/BAToS7W4U4</a></p><p><a href="https://www.threads.com/@waynemvrs/post/DgtkhTdgfVx" target="_blank" rel="noopener">https://www.threads.com/@waynemvrs/post/DgtkhTdgfVx</a></p><p><a href="https://www.threads.com/@waynemvrs/post/DgtlioiE_0k" target="_blank" rel="noopener">https://www.threads.com/@waynemvrs/post/DgtlioiE_0k</a></p><p><a href="https://github.com/google-gemini/demolab" target="_blank" rel="noopener">https://github.com/google-gemini/demolab</a></p><p><a href="https://github.com/google-gemini/demolab/blob/482f4ef68d6faf4daca4443aca7a63d073f8f21d/skills/nano-banana-parallax/SKILL.md" target="_blank" rel="noopener">https://github.com/google-gemini/demolab/blob/482f4ef68d6faf4daca4443aca7a63d073f8f21d/skills/nano-banana-parallax/SKILL.md</a></p><p><a href="https://ai.google.dev/gemini-api/docs/image-generation" target="_blank" rel="noopener">https://ai.google.dev/gemini-api/docs/image-generation</a></p><p><a href="https://ai.google.dev/gemini-api/docs/pricing" target="_blank" rel="noopener">https://ai.google.dev/gemini-api/docs/pricing</a></p><p><a href="https://ai.google.dev/gemini-api/terms" target="_blank" rel="noopener">https://ai.google.dev/gemini-api/terms</a></p></aside></div><div class="footer">Luarn-Pin Knowledge Base · Generated by Hermes Agent</div></div></body></html>

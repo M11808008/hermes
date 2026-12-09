@@ -1,5 +1,34 @@
 [
   {
+    "title": "Threads｜Nano Banana 3 與 Google DemoLab：2.5D 滾動視差網站",
+    "date": "2026-12-09",
+    "source": "Threads",
+    "author": "waynemvrs",
+    "type": "social-post",
+    "topics": [
+      "Gemini",
+      "Google",
+      "Web Design"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.threads.com/share/BAToS7W4U4",
+      "https://www.threads.com/@waynemvrs/post/DgtkhTdgfVx",
+      "https://www.threads.com/@waynemvrs/post/DgtlioiE_0k",
+      "https://github.com/google-gemini/demolab",
+      "https://github.com/google-gemini/demolab/blob/482f4ef68d6faf4daca4443aca7a63d073f8f21d/skills/nano-banana-parallax/SKILL.md",
+      "https://ai.google.dev/gemini-api/docs/image-generation",
+      "https://ai.google.dev/gemini-api/docs/pricing",
+      "https://ai.google.dev/gemini-api/terms"
+    ],
+    "excerpt": "Nano Banana 3 透明分層與 2.5D 視差網站：官方文件、價格和隱私查核。DgtkhTdgfVx",
+    "slug": "2026-12-09-threads-nano-banana-parallax-demolab",
+    "html": "articles/2026-12-09-threads-nano-banana-parallax-demolab.html",
+    "markdown": "articles/2026/12/2026-12-09-threads-nano-banana-parallax-demolab.md"
+  },
+  {
     "title": "Google AI 隱私七處設定：Facebook 圖文與官方說明查核",
     "date": "2026-12-09",
     "source": "Facebook",
