@@ -1011,9 +1011,16 @@
       "https://substack.com/@chuchuevie/note/p-227838736",
       "https://www.threads.com/share/BAa7p5A_aI",
       "https://www.threads.com/@aa80706/post/Dgh7-3iDm8b",
-      "https://github.com/chuchuevie/muse-workbenches/tree/6e5a23411054d54f0528db8ef8ab1ac9f2809304"
+      "https://github.com/chuchuevie/muse-workbenches/tree/6e5a23411054d54f0528db8ef8ab1ac9f2809304",
+      "https://www.threads.com/share/BAX21_eJWL",
+      "https://www.threads.com/@jason.w.0052/post/Dgt6Bbakm5G",
+      "https://www.threads.com/@jason.w.0052/post/Dgt6RC2DtM5",
+      "https://www.threads.com/@jason.w.0052/post/Dgt6WmYjiOe",
+      "https://muse.ai/blog/how-we-designed-muse",
+      "https://muse.ai/blog/security-and-safety-for-ai-agents-our-approach-with-muse",
+      "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/"
     ],
-    "excerpt": "作者分享用 Muse 整理 Threads 收藏的個人看板，包含搜尋、分類和完成隱藏；這是個人案例，連接方式、權限與效果尚未實測。 更新作者四個空間：Personal OS、自媒體排期、求職 tracker 與 Threads；先前貼文禁止商用；GitHub 版本標示 CC BY 4.0，來源授權需區分。 另收錄 aa80706 的 Muse LINE Bot 待辦與提醒個案、Webhook 驗簽及台灣費率查核。",
+    "excerpt": "作者分享用 Muse 整理 Threads 收藏的個人看板，包含搜尋、分類和完成隱藏；這是個人案例，連接方式、權限與效果尚未實測。 更新作者四個空間：Personal OS、自媒體排期、求職 tracker 與 Threads；先前貼文禁止商用；GitHub 版本標示 CC BY 4.0，來源授權需區分。 另收錄 aa80706 的 Muse LINE Bot 待辦與提醒個案、Webhook 驗簽及台灣費率查核。 另補 Jason 的 Threads／IG 每日日報與原提示詞、資料權限及資格限制。",
     "slug": "2026-11-29-threads-muse-saved-dashboard",
     "html": "articles/2026-11-29-threads-muse-saved-dashboard.html",
     "markdown": "articles/2026/11/2026-11-29-threads-muse-saved-dashboard.md"
