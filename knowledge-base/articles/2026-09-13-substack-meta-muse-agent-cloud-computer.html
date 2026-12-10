@@ -1,4 +1,15 @@
 <!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Substack｜Meta Muse：把一台持續運作的雲端電腦交給 AI Agent</title><link rel="stylesheet" href="../assets/style.css"></head><body><div class="wrap"><div class="layout"><article class="article"><h1>Substack｜Meta Muse：把一台持續運作的雲端電腦交給 AI Agent</h1>
+<h2>2026-12-10 補充：Tailscale、Chrome、Flow CLI 與投資提醒（初步查核）</h2>
+<p><a href="https://www.threads.com/share/BAY9gScwxX">原始分享</a> 解析為 <a href="https://www.threads.com/@kokomi1103.life/post/DgxBW5_j3vV">@kokomi1103.life 的貼文</a>。作者自述以 Tailscale／SSH 操作家中 PC、以瀏覽器插件控制 Chrome、以 CLI 使用 Google Flow 生圖與影片，並排程掃信、社群及監控市場價格和資金費率，訊號觸發時通知。這些均是作者個案，不代表本次實測、所有帳號均支援或穩定可靠；貼文未指出具體 CLI 或插件名稱、版本、連線實作或行情來源。</p>
+<ul>
+<li><strong>SSH 與網路</strong>：<a href="https://tailscale.com/docs/features/tailscale-ssh">Tailscale SSH 官方文件</a> 指出網路授權和 SSH 授權是不同規則，目的裝置需啟用；Tailscale SSH 目的端目前限 Linux 與特定 macOS 開源 CLI，不支援 Windows 目的端。這不排除在 Tailscale 網路上使用一般 SSH 連 Windows，不能推定作者所用方式。核准網路身分不會限制遠端帳號已擁有的檔案和執行權限；多使用者來源機器、代理或未受信任程式也須留意文件列出的本機用戶限制。使用專用低權限帳號、限縮來源與目標、撤銷及獨立備份。Muse 對此案例的原生支援與實際連線尚未核實。</li>
+<li><strong>Chrome</strong>：<a href="https://support.google.com/chrome_webstore/answer/2664769?hl=en">Google 擴充功能說明</a> 區分擴充功能權限與網站資料讀寫權限。先核實發行者、擴充權限與網站範圍；獨立瀏覽器設定檔，不給銀行或重要帳號存取權，對提交、付款和上傳人工確認。未辨識作者插件，不可斷定其官方性或權限。</li>
+<li><strong>Flow CLI</strong>：作者未提供 CLI 名稱及來源。<a href="https://aistudio.google.com/docs/cli">Google Gemini API 官方 CLI</a> 文件描述圖像及影片生成命令，這是 Gemini API 工具，不等於已證實 Google Flow 自身有官方 CLI，也不能證明作者使用了它。不同第三方工具可能採不同認證、服務條款及計費，未查明前不安裝、不交出金鑰。</li>
+<li><strong>排程和通知</strong>：<a href="https://muse.ai/blog/how-we-designed-muse">Muse 官方設計文章</a> 描述背景任務、依排程及事件追蹤，以及部分重要操作需核准；這不能證明本例的行情管道或每次準時送達，更非所有操作都逐次核准。核對來源時戳、時區、重試、去重、失敗告警、通知管道和人工復原；缺值及過期資料不可當成零訊號。</li>
+<li><strong>財務安全與推薦</strong>：市場監測不等於交易授權；使用合成資料或唯讀行情，避免提供券商密碼、交易／提領金鑰、驗證碼，保留人工確認。作者在主文提供邀請碼 JG4N9W，稱加入後 48 小時內在設定兌換；這是作者的活動描述，活動官方條款、有效期限、資格、雙方獎勵和剩餘名額尚未核實，不代註冊或兌換。</li>
+</ul>
+<p>查核範圍：瀏覽器可讀主文，相關串文為推薦區而非作者續文；未完整盤點所有留言。主文未辨識獨立上傳圖，所見頭像及推薦區預覽不作主圖。未登入、安裝、執行案例工具、連接設備、建立排程或投資交易；上述官方文件亦非個案安全審計。</p>
+
 <h2>2026-12-10 補充｜Clement Tang 的 Muse 101：能力、資格與隱私查核</h2>
 <p>Clement Tang 的公開個人貼文（不是社團）整理記憶導入、連接器、密碼、Mac、Chrome、Space、Meta API、動態消息與專屬信箱，稱持續更新。其設定畫面、操作成功、數量上限、帳號使用經驗均為作者觀察，不能推廣至所有版本或帳戶。分享：<a href="https://www.facebook.com/share/p/1AKUdfWQSM/?mibextid=wwXIfr">https://www.facebook.com/share/p/1AKUdfWQSM/?mibextid=wwXIfr</a>；固定辨識網址：<a href="https://www.facebook.com/story.php?story_fbid=10242159003205288&amp;id=1044908171">https://www.facebook.com/story.php?story_fbid=10242159003205288&amp;id=1044908171</a> 。</p>
 <p>記憶與訓練：作者描述以 Muse 匯入記憶所提供的提示詞，向其他聊天服務索取摘要再貼回；本次未找到適用各服務與版本的官方匯入操作說明，不保證自動完整搬移、原記憶或行為無損。先人工刪除密碼、第三人個資與不必要內容。Muse 非歐盟版隱私政策（2026-11-16 生效）稱初用時模型改善開關開啟；關閉後互動不用於未來模型改善，變更也適用先前互動，不等於撤回已完成訓練或刪除紀錄。歐洲適用另一政策。解除連接後既有資料可能留在記憶和對話；刪除訊息與要求忘記亦是不同動作，後者官方稱盡力而非保證。<a href="https://muse.ai/privacy">https://muse.ai/privacy</a></p>

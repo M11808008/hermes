@@ -1,0 +1,11 @@
+{
+  "original_url": "https://www.threads.com/share/BAY9gScwxX",
+  "resolved_url": "https://www.threads.com/@kokomi1103.life/post/DgxBW5_j3vV",
+  "author": "kokomi1103.life",
+  "checked_utc": "2026-12-10T15:15:16Z",
+  "evidence": "分享連結導向固定貼文；未登入時瀏覽器標題可讀完整主文，作者自述 Tailscale／SSH 操作家中 PC、Chrome 插件、Google Flow CLI、排程掃信與社群、監控市場價格及資金費率；邀請碼與 48 小時條件為作者宣傳。",
+  "limitations": ["瀏覽器內容受登入遮罩限制；未完整查核留言及未載入媒體", "主文未指明插件或 CLI 名稱、版本、實際 SSH 連線方案與行情來源", "作者自述不等於實測、官方支援或投資建議", "未登入、安裝工具、連接裝置、排程、註冊、兌換或交易"],
+  "media": "未保存或公開圖片；登入遮罩下無法排除未載入素材。",
+  "context_sources": ["https://tailscale.com/docs/features/tailscale-ssh", "https://support.google.com/chrome_webstore/answer/2664769?hl=en", "https://aistudio.google.com/docs/cli", "https://muse.ai/blog/how-we-designed-muse"],
+  "verification_note": "本次獨立重讀 Threads 頁面標題及導向；官方文件所述細節沿用既有文章查核，未於此次重新逐項驗證。"
+}
