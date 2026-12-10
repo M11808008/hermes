@@ -1,0 +1,25 @@
+{
+  "original_url": "https://www.threads.com/share/_u0QXvBg5",
+  "canonical_url": "https://www.threads.com/@cai.chengkai/post/DgxG9Rcs6fu",
+  "author": "凱文大叔 @cai.chengkai",
+  "checked": "2026-12-11",
+  "visible_metadata_text": "免費就能讓 Muse 用你的聲音配音，我把步驟錄成 30 秒教學了\n第一步在 Muse 接上 Fish Audio，貼上你在官網申請的 API Key\n第二步上傳一段錄好的聲音，建立你的聲音模型\n第三步把聲音 ID 交給 Muse，之後的影片旁白都用你的聲音唸\n模型用免費的 s3-pro-free 就夠了",
+  "official_sources": [
+    "https://docs.fish.audio/features/voice-cloning",
+    "https://docs.fish.audio/developer-guide/models-pricing/models/s3-pro",
+    "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits",
+    "https://fish.audio/pricing/",
+    "https://fish.audio/privacy/",
+    "https://fish.audio/terms/"
+  ],
+  "related_existing": [
+    "2026-09-06-facebook-s-ai-lab-claude-fish-audio-voice-clone",
+    "2026-07-29-threads-daizicheng8-fish-audio-s21-pro-voice-api"
+  ],
+  "limitations": [
+    "公開 metadata，登入牆阻擋；影片未完整觀看聆聽，留言未確認",
+    "未登入、安裝、取得金鑰或實測",
+    "圖片及影片未保存或公開",
+    "免費方案不代表整體永久免費；資料訓練用途與刪除期限未確認"
+  ]
+}
