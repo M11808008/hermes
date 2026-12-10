@@ -1,0 +1,26 @@
+{
+  "original_url": "https://www.facebook.com/share/p/1AKUdfWQSM/?mibextid=wwXIfr",
+  "resolved_url": "https://www.facebook.com/story.php?story_fbid=10242159003205288&id=1044908171",
+  "author": "Clement Tang",
+  "checked": "2026-12-10",
+  "summary": "公開個人貼文的 Muse 101 清單；只保存安全摘要，個別帳號與查詢情境略去。",
+  "sources": [
+    "https://muse.ai/privacy",
+    "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
+    "https://about.fb.com/news/2026/11/introducing-spaces-customize-muse-app/",
+    "https://chromewebstore.google.com/detail/muse-from-meta/jnakhhjmpmoohbjgfccbccfoifnmbdjd"
+  ],
+  "media": {
+    "identified": "Muse 官網自動連結預覽，非獨立上傳圖",
+    "reviewed": "上游 1200x630 預覽圖已檢視",
+    "saved": 0,
+    "published": 0,
+    "reason": "沿用既有專題素材，不鏡像外連預覽；授權未確認，其他未載入素材未知"
+  },
+  "limitations": [
+    "未登入、連接、安裝、更改設定或實測",
+    "記憶導入、1Password 現行資格、Mac 逐項權限、Tailscale、API、信箱與推薦資格尚未完整核實",
+    "可能有未載入續文或媒體"
+  ],
+  "publication": "推送後待讀回驗證"
+}
