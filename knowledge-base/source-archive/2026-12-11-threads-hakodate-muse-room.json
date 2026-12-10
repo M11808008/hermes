@@ -1,0 +1,32 @@
+{
+  "original_url": "https://www.threads.com/share/BAbW66TNr_",
+  "resolved_url": "https://www.threads.com/@hakodate.aunt/post/DgxWjwEEvdT",
+  "canonical_url": "https://www.threads.com/@hakodate.aunt/post/DgxWjwEEvdT",
+  "parent": "https://www.threads.com/@hakodate.aunt/post/Dgw4_V5kkHu",
+  "author": "hakodate.aunt",
+  "checked": "2026-12-11",
+  "source_full_text_file": "/Users/luarn/.hermes/user-notes/knowledge-base/articles/2026/09/2026-09-13-substack-meta-muse-agent-cloud-computer.md",
+  "prompt": "請幫我做一個名為「〇〇的房間」的 Space，介面語言用繁體中文。\n・不要做成即時 3D。\n改成每個場景各畫一張高品質的 3D 渲染風場景圖，用淡入淡出（crossfade）切換。\n質感要柔和，看得出毛絨、木紋、陶器的質地。\n・只在圖片上疊加很小的動態，例如熱飲的蒸氣、燈光的暈染，不要讓整個畫面動起來。\n・天氣要即時版：地點：〇〇。每次打開時抓取最新天氣，不要寫死成快照。\n（以下按自己想要的風格做指示）\n・房間風格：無印北歐風。\n・房間裡要有：木頭層架、圓桌、椅子、上面放著水壺的柴爐、觀葉植物、\n・白色格子窗、圓形黃色地毯，圓桌正上方一盞橘色吊燈。\n・主角就是你現在的頭像造型，不要擅自改成人類或其他角色。名字叫〇〇。\n・衣服隨季節變化，冬天穿針織毛衣。\n・場景有這 8 種：下午茶時間、看書、寫文章、聽音樂、彈鋼琴、追劇、暖爐旁邊、午睡。\n每隔幾小時依時段自動切換，也要有一個「換個樣子」按鈕可以手動切。",
+  "parent_text": "我也還不知道MUSE到底怎麼用最好？\n但已經取好名字跟把房間佈置好😆",
+  "further_reply": {
+    "url": "https://www.threads.com/@hakodate.aunt/post/DgxWkD1Ep67",
+    "text": "但我也不知道為何彈鋼琴時突然變大眼睛😂"
+  },
+  "official_sources": [
+    "https://about.fb.com/news/2026/11/introducing-spaces-customize-muse-app/"
+  ],
+  "media": {
+    "main_image_identified": 1,
+    "reviewed": 1,
+    "saved": 0,
+    "published": 0,
+    "reason": "自訂名稱及城市，重用權利未確認；保守不公開",
+    "continuation_video": "未完整觀看聆聽或安全審查"
+  },
+  "limitations": [
+    "未登入或建立空間",
+    "提示詞是要求而非功能驗證",
+    "可能有未載入續文"
+  ],
+  "publication": "推送前，待驗證"
+}
