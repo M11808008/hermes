@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-10",
+  "original_url": "https://www.threads.com/share/BBVwF2C0-t",
+  "resolved_url": "https://www.threads.com/@youchanrong/post/DgxEN78j3Xz",
+  "canonical_url": "https://www.threads.com/@youchanrong/post/DgxEN78j3Xz",
+  "parent_url": "https://www.threads.com/@youchanrong/post/DgxEMYLjwla",
+  "author": "youchanrong",
+  "continuation_urls": [
+    "https://www.threads.com/@youchanrong/post/DgxEN78j3Xz",
+    "https://www.threads.com/@youchanrong/post/DgxEP8bj4n-",
+    "https://www.threads.com/@youchanrong/post/DgxEUmhjynw",
+    "https://www.threads.com/@youchanrong/post/DgxEWzGj6gr",
+    "https://www.threads.com/@youchanrong/post/DgxEcPoj--v",
+    "https://www.threads.com/@youchanrong/post/DgxEfc9j9di",
+    "https://www.threads.com/@youchanrong/post/DgxEiJ1jzz0"
+  ],
+  "safe_summaries": [
+    "針對特定個人公開內容推測弱點並攻擊：有針對性騷擾風險，不提供操作。",
+    "以公開內容推測親密關係或行蹤：片段時間線不證明不忠，避免監控與散播指控。",
+    "用車輛照片生成銷售文案及影片，並聲稱可發佈：商品狀況應據實揭露，公開或交易須本人確認。",
+    "整理本人歷年 Facebook 貼文：資料存取範圍與完整性未核實，應注意第三人資訊。",
+    "以他人公開貼文製作施壓式標註：尊重他人意願，不協助騷擾。",
+    "連接 Gmail 整理訂閱及每月追蹤：可能暴露財務及郵件資料，最小授權並核對結果。",
+    "根據 Threads 洞察與截圖生成流量建議：捏造方法或數據會誤導；來源、統計期間與證據應可核對。"
+  ],
+  "official_sources": [
+    "https://muse.ai/",
+    "https://transparency.meta.com/policies/community-standards/bullying-harassment/"
+  ],
+  "limitations": [
+    "為安全不保存攻擊性操作原文；不推論作者意圖。",
+    "七則作者續文為目前主文媒體頁載入之內容；不排除未載入回覆。",
+    "主文及續文未見獨立上傳素材，頭像與推薦素材不計。",
+    "未登入或實測。"
+  ]
+}
