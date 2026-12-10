@@ -1,0 +1,42 @@
+{
+  "source_url": "https://www.threads.com/@myuchihi/post/DgxFsA5EyDL",
+  "original_share_url": "https://www.threads.com/share/BARkKLfbHV",
+  "author": "myuchihi",
+  "observed_date": "2026-12-10",
+  "visible_post": "成田快速出境通關\n有搭長榮商務艙的\n可以直接走這個快速通關\n走進去後不一樣的安檢\n可以快很多\n婆婆👵提醒\n星空聯盟的都能走哦",
+  "author_replies": [
+    {
+      "url": "https://www.threads.com/@myuchihi/post/DgxGaCekwRB",
+      "text": "抱歉！誤植\n星空才對"
+    },
+    {
+      "url": "https://www.threads.com/@myuchihi/post/DgxHKsxE8RZ",
+      "text": "謝謝提醒\n已修改"
+    }
+  ],
+  "media": {
+    "identified": 1,
+    "original_dimensions": "3072x4096",
+    "original_publication": "not published: identifiable persons",
+    "crop": "2026-12-10-narita-gold-track-crop.jpg",
+    "crop_dimensions": "1160x260",
+    "crop_bytes": 54558,
+    "crop_sha256": "928c09527d646b18f277b4c408cc589e831836e5c5d5491a997ef7747347e720",
+    "crop_method": "sips --cropToHeightWidth 260 1160 --cropOffset 1440 1000",
+    "rights": "重用授權未確認",
+    "origin": "公開貼文照片局部裁切，先前代理完成檢視；未保存可重取之完整 CDN 網址"
+  },
+  "limitations": [
+    "其他未載入素材與留言可能存在",
+    "長榮正文與星盟頁面存取受拒，僅參考搜尋摘要",
+    "未登入或預訂"
+  ],
+  "official_sources": [
+    "https://www.narita-airport.jp/en/airportguide/inter-dep/",
+    "https://www.ana.co.jp/ja/jp/amc/premium/service/priority-flight/detail/",
+    "https://www.evaair.com/en-tw/infinity-mileagelands/about-infinity-mileagelands/tiers-and-privileges/membership-benefit/gold-card/",
+    "https://www.staralliance.com/en/gold-track",
+    "https://www.ana.co.jp/ja/jp/guide/prepare/airport-guide/international/nrt/"
+  ],
+  "publication": "提交前準備，公開驗證待完成"
+}
