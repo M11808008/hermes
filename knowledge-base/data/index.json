@@ -11286,11 +11286,18 @@
     "status": "archived",
     "links": [
       "https://github.com/Hao0321/claude-skill-social-post",
-      "https://github.com/Hao0321/claude-skill-social-post",
       "https://raw.githubusercontent.com/Hao0321/claude-skill-social-post/main/social-post/SKILL.md",
-      "https://raw.githubusercontent.com/Hao0321/claude-skill-social-post/main/social-post/F19_DEPLOYMENT_KIT.md"
+      "https://raw.githubusercontent.com/Hao0321/claude-skill-social-post/main/social-post/F19_DEPLOYMENT_KIT.md",
+      "https://www.threads.com/share/BBOyb68vt8",
+      "https://www.threads.com/@hao0321_studio/post/Dgw_HagE937",
+      "https://www.threads.com/@hao0321_studio/post/DgwR0D6k6jm",
+      "https://www.threads.com/@hao0321_studio/post/Dgw-3FGk4Bg",
+      "https://freetwai.com/go/FBdBlWQEcg",
+      "https://freetwai.com/development/skills/social-post",
+      "https://github.com/Hao0321/claude-skill-social-post/tree/a4832ae06ed82e59d40e8859a086c21ec23512f9",
+      "https://github.com/Hao0321/claude-skill-social-post/blob/a4832ae06ed82e59d40e8859a086c21ec23512f9/LICENSE"
     ],
-    "excerpt": "`claude-skill-social-post` 把社群發文拆成「學語氣、排內容、寫草稿／發布、記錄成效、優化規則」五個 Mode，讓 Claude Code 或 Codex 不只是寫貼文，也能把貼文表現變成可驗證、可累積的社群實驗資料。",
+    "excerpt": "`claude-skill-social-post` 把社群發文拆成「學語氣、排內容、寫草稿／發布、記錄成效、優化規則」五個 Mode，讓 Claude Code 或 Codex 不只是寫貼文，也能把貼文表現變成可驗證、可累積的社群實驗資料。 2026-12-10 增補 Threads 作者續文 Dgw_HagE937、Muse 宣稱與實際授權和隱私安全查核。",
     "slug": "2026-08-12-github-hao0321-claude-skill-social-post",
     "html": "articles/2026-08-12-github-hao0321-claude-skill-social-post.html",
     "markdown": "articles/2026/08/2026-08-12-github-hao0321-claude-skill-social-post.md"
