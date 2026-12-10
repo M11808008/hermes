@@ -1168,6 +1168,16 @@
     "importance": "medium",
     "status": "archived",
     "links": [
+      "https://www.threads.com/share/_-F9-KwhC",
+      "https://www.threads.com/@rt2026mech/post/DgxeQyWmCl7",
+      "https://www.threads.com/@rt2026mech/post/DgxfsOYGLKt",
+      "https://www.threads.com/@rt2026mech/post/DgxhCrBGDaS",
+      "https://github.com/ryantsai/LineBridge/tree/e883c16e0f2fc0c87383a1c7ca03b54a07ccb71a",
+      "https://github.com/ryantsai/LineBridge/blob/e883c16e0f2fc0c87383a1c7ca03b54a07ccb71a/LICENSE",
+      "https://github.com/ryantsai/LineBridge/blob/e883c16e0f2fc0c87383a1c7ca03b54a07ccb71a/package.json",
+      "https://github.com/ryantsai/LineBridge/blob/e883c16e0f2fc0c87383a1c7ca03b54a07ccb71a/server/vault.mjs",
+      "https://developers.line.biz/en/docs/messaging-api/overview/",
+      "https://developers.line.biz/en/docs/messaging-api/verify-webhook-signature/",
       "https://www.threads.com/share/BAdmDVV7ti",
       "https://www.threads.com/@chuchuevie/post/DgT0TSCmc2k",
       "https://www.threads.com/share/BAlCuDhKgQ",
@@ -1196,7 +1206,7 @@
       "https://about.fb.com/news/2026/11/introducing-spaces-customize-muse-app/",
       "https://developers.facebook.com/docs/graph-api/reference/page/insights/"
     ],
-    "excerpt": "作者分享用 Muse 整理 Threads 收藏的個人看板，包含搜尋、分類和完成隱藏；這是個人案例，連接方式、權限與效果尚未實測。 更新作者四個空間：Personal OS、自媒體排期、求職 tracker 與 Threads；先前貼文禁止商用；GitHub 版本標示 CC BY 4.0，來源授權需區分。 另收錄 aa80706 的 Muse LINE Bot 待辦與提醒個案、Webhook 驗簽及台灣費率查核。 另補 Jason 的 Threads／IG 每日日報與原提示詞、資料權限及資格限制。；Frank 的 Meta 帳號管理中心與 FB、IG、Threads 洞察案例。",
+    "excerpt": "作者分享用 Muse 整理 Threads 收藏的個人看板，包含搜尋、分類和完成隱藏；這是個人案例，連接方式、權限與效果尚未實測。 更新作者四個空間：Personal OS、自媒體排期、求職 tracker 與 Threads；先前貼文禁止商用；GitHub 版本標示 CC BY 4.0，來源授權需區分。 另收錄 aa80706 的 Muse LINE Bot 待辦與提醒個案、Webhook 驗簽及台灣費率查核。 另補 Jason 的 Threads／IG 每日日報與原提示詞、資料權限及資格限制。；Frank 的 Meta 帳號管理中心與 FB、IG、Threads 洞察案例。 補充 rt2026mech LineBridge 非官方個人帳號與官方 LINE Bot 差異 DgxeQyWmCl7。",
     "slug": "2026-11-29-threads-muse-saved-dashboard",
     "html": "articles/2026-11-29-threads-muse-saved-dashboard.html",
     "markdown": "articles/2026/11/2026-11-29-threads-muse-saved-dashboard.md"
