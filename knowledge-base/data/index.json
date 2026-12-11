@@ -1,5 +1,30 @@
 [
   {
+    "title": "X｜單張 AI 雨巷照片變互動場景：three.js WebGPU 光影、雨霧技術筆記",
+    "date": "2026-12-12",
+    "source": "https://x.com/KanaWorks_AI/status/2130907191117062567",
+    "author": "KANA｜東京AI映像",
+    "type": "link-archive",
+    "topics": [
+      "Creative Coding"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://x.com/KanaWorks_AI/status/2130907191117062567",
+      "https://x.com/KanaWorks_AI/status/2130677971526836716",
+      "https://api.fxtwitter.com/status/2130907191117062567",
+      "https://platform.claude.com/docs/en/models/overview",
+      "https://ai.google.dev/gemini-api/docs/models/gemini-nano-banana-3",
+      "https://github.com/mrdoob/three.js/releases/tag/r181"
+    ],
+    "excerpt": "KANA 分享單張 AI 雨巷照片的光線差分、three.js WebGPU 重打光與雨霧；作者聲稱與抽樣查核分開。",
+    "slug": "2026-12-12-kana-ai-rain-alley-threejs-webgpu",
+    "html": "articles/2026-12-12-kana-ai-rain-alley-threejs-webgpu.html",
+    "markdown": "source-articles/2026/12/2026-12-12-kana-ai-rain-alley-threejs-webgpu.md"
+  },
+  {
     "title": "Facebook Reel｜Claude × Pollo MCP 製作壁爐白噪音影片：畫面查核與授權限制",
     "date": "2026-12-12",
     "source": "https://www.facebook.com/share/r/1A6eYhByDq/",
