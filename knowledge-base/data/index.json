@@ -1,5 +1,26 @@
 [
   {
+    "title": "阿貴校長的 Muse 校園手冊：130 個案例與安全導入",
+    "date": "2026-12-11",
+    "source": "校園 Muse 使用手冊",
+    "author": "阿貴校長手冊",
+    "type": "article",
+    "topics": [
+      "AI"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://museai.tw/principal.html",
+      "https://muse.ai/"
+    ],
+    "excerpt": "校園版手冊涵蓋 L50、E50、P30；分辨作者個案與示範，先以低敏資料、最小權限及人工確認試行。",
+    "slug": "2026-12-11-principal-muse-campus-handbook",
+    "html": "articles/2026-12-11-principal-muse-campus-handbook.html",
+    "markdown": "source-articles/2026/12/2026-12-11-principal-muse-campus-handbook.md"
+  },
+  {
     "title": "水粵香：師大綜合大樓粵菜食記與店家地址",
     "date": "2026-12-11",
     "source": "Facebook",
