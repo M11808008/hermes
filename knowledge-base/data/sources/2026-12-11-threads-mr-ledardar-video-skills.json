@@ -1,0 +1,22 @@
+{
+  "original_url": "https://www.threads.com/share/BBoLyp-LI3",
+  "resolved_url": "https://www.threads.com/@mr.ledardar/post/DgyphjgDfOS?xmt=AQG00x9iBTAEq1RGb7F9xhh_5HrdISGi4l8gq2Eld9MbUGKQWqtXWGR8j5y_xorQd4qYRHh2&slof=1",
+  "canonical": "https://www.threads.com/@mr.ledardar/post/DgyphjgDfOS",
+  "author_replies": [
+    "https://www.threads.com/@mr.ledardar/post/Dgyph_PDTb8",
+    "https://www.threads.com/@mr.ledardar/post/DgypikrjZDI"
+  ],
+  "source_markdown": "../../articles/2026/12/2026-12-11-threads-mr-ledardar-video-skills.md",
+  "versions": {
+    "masonmosen/muse-video-prompt-skill": "e184502501b0c2599117d5b6d1540797922c9792",
+    "sonlovinbot-team/Muse-animated-short-film": "72561de52eb8e9ee240f5f79d0485e8d584912a8",
+    "LuoJiangYong/muse-video-skill": "5eca3a098a2bd25d989cdd3ffe614380c724b999"
+  },
+  "limitations": [
+    "未安裝、執行或測試；費用資格未核實",
+    "未與 DOM 逐字比對，續文可能未載入完全",
+    "未辨識獨立主帖圖，未保存；不排除未載入素材",
+    "發布狀態請依遠端和公開頁實測，不預填成功"
+  ],
+  "checked_at_utc": "2026-12-11T12:23:29.333867+00:00"
+}
