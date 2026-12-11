@@ -1,5 +1,32 @@
 [
   {
+    "title": "Cook 視覺參考迭代：Claude Code 古希臘城案例",
+    "date": "2026-12-12",
+    "source": "Facebook Reel / GitHub",
+    "author": "AI懶人報 / Leon Lin",
+    "type": "social-archive",
+    "topics": [
+      "Claude Code",
+      "AI Agent",
+      "視覺設計"
+    ],
+    "use": [
+      "參考圖驅動迭代"
+    ],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.facebook.com/share/r/14y3yMeN3K8/",
+      "https://www.facebook.com/61576894761366/videos/%E9%80%99%E5%BA%A7%E5%8F%A4%E5%B8%8C%E8%87%98%E5%9F%8E%E6%98%AF-claude-code-%E8%87%AA%E5%B7%B1%E5%AF%AB%E7%A8%8B%E5%BC%8F%E8%93%8B%E5%87%BA%E4%BE%86%E7%9A%84-%EF%B8%8Ftaste-skill-%E4%BD%9C%E8%80%85-leon-lin-%E6%8A%8A%E9%80%BC-ai-%E4%B8%80%E8%B7%AF%E6%94%B9%E5%88%B0%E5%83%8F%E7%9A%84%E5%81%9A%E6%B3%95%E9%96%8B%E6%BA%90%E6%88%90-cook%E2%91%A0-%E7%9B%AE/1877078416807783/",
+      "https://github.com/Leonxlnx/cook",
+      "https://github.com/Leonxlnx/athenaion"
+    ],
+    "excerpt": "AI懶人報分享 Leon Lin 的 Cook 視覺迭代技能：以參考圖設定目標，反覆渲染、比較、評分及修正；實際效果與成本依任務和工具而異。",
+    "slug": "2026-12-12-facebook-cook-visual-agent-loop",
+    "html": "articles/2026-12-12-facebook-cook-visual-agent-loop.html",
+    "markdown": "source-articles/2026/12/2026-12-12-facebook-cook-visual-agent-loop.md"
+  },
+  {
     "title": "饒河夜市四攤小吃｜Lnez.sharing2.0 的 Reel 抽樣紀錄",
     "date": "2026-12-12",
     "source": "Facebook Reel",

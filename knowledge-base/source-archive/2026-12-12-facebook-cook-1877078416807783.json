@@ -1,0 +1,13 @@
+{
+  "retrieved_at": "2026-12-12T03:29:25+08:00",
+  "original_url": "https://www.facebook.com/share/r/14y3yMeN3K8/",
+  "resolved_url": "https://www.facebook.com/reel/1877078416807783",
+  "canonical_url": "https://www.facebook.com/61576894761366/videos/%E9%80%99%E5%BA%A7%E5%8F%A4%E5%B8%8C%E8%87%98%E5%9F%8E%E6%98%AF-claude-code-%E8%87%AA%E5%B7%B1%E5%AF%AB%E7%A8%8B%E5%BC%8F%E8%93%8B%E5%87%BA%E4%BE%86%E7%9A%84-%EF%B8%8Ftaste-skill-%E4%BD%9C%E8%80%85-leon-lin-%E6%8A%8A%E9%80%BC-ai-%E4%B8%80%E8%B7%AF%E6%94%B9%E5%88%B0%E5%83%8F%E7%9A%84%E5%81%9A%E6%B3%95%E9%96%8B%E6%BA%90%E6%88%90-cook%E2%91%A0-%E7%9B%AE/1877078416807783/",
+  "author": "AI懶人報",
+  "visible_text_source": "og:title, full text as retrieved; rendered body was collapsed",
+  "visible_text": "這座古希臘城，是 Claude Code 自己寫程式蓋出來的 🏛️\n\ntaste-skill 作者 Leon Lin 把「逼 AI 一路改到像」的做法開源成 Cook：\n① 目標用圖給：不寫長描述，直接丟參考圖\n② 門檻寫成數字：99.9% 像，AI 就不會做一半說好了；AI 自評 90、你說只有六七十，之後每輪先扣掉落差\n③ 給它時間：你睡覺，它整晚自己改，每輪傳截圖給你\n\n用法：在 Claude Code 打 /cook，貼上參考圖，問題一次答完就放著。\nrepo 搜尋 Leonxlnx/cook。\n\n畫面來源：Leon Lin（@LexnLin）Athenaion、Shanshui、Alpine Lake；GitHub\n\n追蹤 @ai.lanrenbao 看更多\n\n#ClaudeCode #AI設計 #AI工具 #AgentSkills #AI懶人報",
+  "verification": [{"url":"https://github.com/Leonxlnx/cook/tree/b23cac6fd9439dfddcab61b14808e7bf72549b46", "scope":"README and SKILL.md; author claims, workflow and license label; not executed"}],
+  "media": {"video_duration_seconds":50.665375,"viewing":"登入遮罩阻擋畫面，未完成畫面抽樣及音訊聆聽","images_saved":0,"video_saved":false},
+  "limitations": ["未取得校對逐字稿", "未安裝或測試", "未公開影片或圖片"],
+  "publication": "提交前，公開頁待驗證"
+}
