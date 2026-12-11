@@ -6,8 +6,8 @@
   "publisher": "一人公司研究所",
   "attributed_creator": "B站 阿宁Neo（貼文及影片浮水印所示；未取得原始影片網址）",
   "full_visible_post": "../source-articles/2026-12-12-facebook-muse-bilibili-video.md",
-  "media": {"duration_seconds_approx": 262.23, "visual_samples_seconds": [40,130,220], "sound": "尚未人工聆聽或完成音訊抽查", "transcript": "未取得校訂逐字稿", "mirrored": false, "reason": "只有抽看，未完成全片安全審查；含可辨識講者與第三方畫面"},
+  "media": {"duration_seconds_approx": 262.23, "visual_samples_seconds": [40,130,220], "sound": "ffprobe 驗到 AAC 262.25 秒；120–140 秒以本機 Whisper base 輔助辨識，未人工聆聽及逐字校訂；完整影音和片段已清除", "transcript": "未取得校訂逐字稿", "mirrored": false, "reason": "只有抽看，未完成全片安全審查；含可辨識講者與第三方畫面"},
   "limitations": ["B站搜尋未確定原影片；公開 API 回應 412", "五套提示詞模板與完整教學文件未取得", "個案非本次實測", "官方文件未確認本次具體生成模型、價格或 MCP 能力"],
   "official_sources": ["https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/", "https://muse.ai/"],
-  "publication": "提交前紀錄；公開文章、首頁與索引需推送後獨立讀回驗證"
+  "publication": "首次提交 48c3b87：首次讀回文章與首頁、索引未更新、來源404；後續逐項均 HTTP 200 並含來源 ID，Pages workflow 成功。其後音訊抽查補記需另行驗證公開副本。"
 }
