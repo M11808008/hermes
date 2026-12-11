@@ -1,0 +1,12 @@
+{
+  "original_url": "https://www.facebook.com/share/r/1FQfbGdL6U/",
+  "resolved_url": "https://www.facebook.com/reel/1470593378618995",
+  "canonical_note": "頁面 canonical 為較長的 facebook.com/61582605187126/videos/ 編碼標題網址；未保存其完整原字串，resolved URL 不是 canonical。",
+  "author": "YuNo老師｜讓知識變成你的超能力",
+  "checked_at": "2026-12-11 Asia/Taipei",
+  "visible_text": "完整可見文案見 ../source-articles/2026/12/2026-12-11-yuno-muse-tailscale-supplement.md",
+  "official_sources": ["https://tailscale.com/docs/features/tailscale-ssh"],
+  "media": {"video_seconds": 57.833008, "audio_seconds": 57.835, "video_codec": "h264", "audio_codec": "aac", "sampling": "每5秒抽一格，12格", "listened": false, "full_privacy_review": false, "published": false},
+  "limitations": ["字幕及聲音未完整轉錄或人工聆聽", "未索取作者私訊的完整8步驟", "留言可能未完整載入", "未登入、安裝、連接或操作任何案例設備", "影片主張及實際資料流未獨立驗證"],
+  "publication_note": "本檔保存來源與查核時觀察；公開讀回須另行驗證。"
+}
