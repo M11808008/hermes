@@ -1,5 +1,31 @@
 [
   {
+    "title": "Facebook Reel｜Claude × Pollo MCP 製作壁爐白噪音影片：畫面查核與授權限制",
+    "date": "2026-12-12",
+    "source": "https://www.facebook.com/share/r/1A6eYhByDq/",
+    "author": "vesper7.mov",
+    "type": "link-archive",
+    "topics": [
+      "Facebook",
+      "Claude",
+      "MCP",
+      "AI Video"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.facebook.com/share/r/1A6eYhByDq/",
+      "https://www.facebook.com/reel/1157386030219411",
+      "https://pollo.ai/mcp?tab=claude",
+      "https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp"
+    ],
+    "excerpt": "vesper7.mov 展示 Claude 連接 Pollo MCP 製作壁爐白噪音，查核權限、費用、畫面與授權限制。",
+    "slug": "2026-12-12-facebook-vesper-claude-pollo-fireplace-mcp",
+    "html": "articles/2026-12-12-facebook-vesper-claude-pollo-fireplace-mcp.html",
+    "markdown": "source-articles/2026/12/2026-12-12-facebook-vesper-claude-pollo-fireplace-mcp.md"
+  },
+  {
     "title": "慕尼黑 Hampton 飯店 698 公車備忘：站牌與轉車經驗",
     "date": "2026-12-11",
     "source": "使用者授權公開的旅行備忘 PDF",
