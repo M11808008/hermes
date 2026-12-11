@@ -1,0 +1,13 @@
+{
+  "retrieved_date": "2026-12-12",
+  "user_shared_url": "https://www.facebook.com/share/v/1CXtVdUSdZ/",
+  "resolved_url": "https://www.facebook.com/reel/1186759977627037",
+  "canonical_url": "https://www.facebook.com/61588107756334/videos/untitled-video/1186759977627037/",
+  "publisher": "一人公司研究所",
+  "attributed_creator": "B站 阿宁Neo（貼文及影片浮水印所示；未取得原始影片網址）",
+  "full_visible_post": "../source-articles/2026-12-12-facebook-muse-bilibili-video.md",
+  "media": {"duration_seconds_approx": 262.23, "visual_samples_seconds": [40,130,220], "sound": "尚未人工聆聽或完成音訊抽查", "transcript": "未取得校訂逐字稿", "mirrored": false, "reason": "只有抽看，未完成全片安全審查；含可辨識講者與第三方畫面"},
+  "limitations": ["B站搜尋未確定原影片；公開 API 回應 412", "五套提示詞模板與完整教學文件未取得", "個案非本次實測", "官方文件未確認本次具體生成模型、價格或 MCP 能力"],
+  "official_sources": ["https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/", "https://muse.ai/"],
+  "publication": "提交前紀錄；公開文章、首頁與索引需推送後獨立讀回驗證"
+}
