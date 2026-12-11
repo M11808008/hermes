@@ -49,7 +49,7 @@
       "sha256": "fe88c8e9a289795af0f32424df5bf56f1aac5652c346782b9730ceae9717ca07",
       "local_private_path": "/Users/luarn/muse-ten-review/2.jpg",
       "public_path": "assets/source-images/2026-12-11-prompt-case-muse-design-sites.jpg",
-      "status": "published candidate: image 2"
+      "status": "已公開驗證 HTTP 200 image/jpeg，SHA-256 與本地一致"
     },
     {
       "index": 3,
@@ -71,5 +71,13 @@
     "圖一含員工出勤及可能個人投資脈絡、圖三含客戶工作脈絡，不公開；均私人留證。",
     "圖二為作者展示的 UI 網站資料庫，公開壓縮版，重用授權未確認；265 為截圖所示，非獨立清點。",
     "Meta 官方一般功能不證明每個社群平台具體資料、私訊或帳號資格；不安裝、不登入、不連結或實測。"
-  ]
+  ],
+  "deployment_verification": {
+    "checked_at": "2026-12-11T14:14:23.519610+08:00",
+    "content_commit": "63f67882ef94a54eb972af9e2009df86b5297e4d",
+    "initial": "文章、首頁、JSON 未含標記；圖片 404。",
+    "retry": "文章、首頁、JSON 均含貼文 ID；四張文章圖片均為 HTTP 200 image/jpeg，新圖 SHA-256 符合。",
+    "interactive_search": "未實測",
+    "workflow": "未取得狀態"
+  }
 }
