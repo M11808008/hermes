@@ -1,0 +1,31 @@
+{
+  "original_url": "https://www.facebook.com/share/r/1Dggx44Hah/",
+  "resolved_url": "https://www.facebook.com/reel/1807386557021378",
+  "canonical_url": "https://www.facebook.com/david.ooi.353/videos/claude-%E7%8E%B0%E5%9C%A8%E5%81%9A%E5%8A%A8%E7%94%BB%E5%89%AA%E7%89%87%E9%83%BD%E5%BE%88%E5%BC%BA%E5%8F%AF%E6%98%AF%E5%AE%83%E5%8A%A0%E7%9A%84%E9%9F%B3%E6%95%88%E8%BF%98%E6%98%AF%E5%BE%88%E7%83%82-3-%E4%B8%AA%E5%B7%A5%E5%85%B7%E7%9A%84%E9%93%BE%E6%8E%A5%E5%92%8C%E5%AE%89%E8%A3%85%E6%AD%A5%E9%AA%A4%E7%95%99%E8%A8%80sound%E5%8F%82%E8%80%83-nick-saraev-openverseearshot/1807386557021378/",
+  "author": "David Ooi",
+  "captured_at": "2026-12-12T00:46:22+08:00",
+  "visible_og_description": "Claude 现在做动画、剪片都很强，可是它加的音效还是很烂 🔊\n\n3 个工具的链接和安装步骤：留言「SOUND」📩\n\n参考 Nick Saraev · Openverse、Earshot（github.com/Leonxlnx/earshot）\n#Claude #AI剪辑 #音效",
+  "video": {
+    "duration_s": 27.433008,
+    "audio_duration_s": 27.445011,
+    "sample_interval_s": 2,
+    "audio_analysis": "本機 Whisper base 自動辨識；未人工聆聽或逐字校訂，工具名稱有誤辨",
+    "saved": false,
+    "published": false,
+    "reason": "含人物肖像，未逐幀審查，不公開；完整影音暫存待清除"
+  },
+  "official_sources": [
+    "https://docs.openverse.org/terms_of_service.html",
+    "https://github.com/Leonxlnx/earshot/blob/7a7f7c5c70d4a763a1eca4b3666af7c77e313f97/README.md",
+    "https://github.com/Leonxlnx/earshot/blob/7a7f7c5c70d4a763a1eca4b3666af7c77e313f97/LICENSE"
+  ],
+  "earshot_commit": "7a7f7c5c70d4a763a1eca4b3666af7c77e313f97",
+  "limitations": [
+    "未登入、留言、安裝、執行或測試",
+    "未取得作者提供的三工具連結及安裝教程；ReelSFX 官方身份未確認",
+    "抽樣非逐幀審查，無人工校訂逐字稿"
+  ],
+  "publication": {
+    "status": "提交前，公開讀回尚待驗證"
+  }
+}

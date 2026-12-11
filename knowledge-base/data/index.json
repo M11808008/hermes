@@ -4148,9 +4148,14 @@
     "links": [
       "https://www.threads.com/@kufutw/post/Des1q9Rjj0Q",
       "https://github.com/Leonxlnx/earshot",
-      "https://github.com/Leonxlnx/earshot/blob/main/CHANGELOG.md"
+      "https://github.com/Leonxlnx/earshot/blob/main/CHANGELOG.md",
+      "https://www.facebook.com/share/r/1Dggx44Hah/",
+      "https://www.facebook.com/reel/1807386557021378",
+      "https://docs.openverse.org/terms_of_service.html",
+      "https://github.com/Leonxlnx/earshot/blob/7a7f7c5c70d4a763a1eca4b3666af7c77e313f97/README.md",
+      "https://github.com/Leonxlnx/earshot/blob/7a7f7c5c70d4a763a1eca4b3666af7c77e313f97/LICENSE"
     ],
-    "excerpt": "earshot 想解決「AI agent 能寫出影片或互動作品，卻聽不見自己做出來的聲音」這件事：它將聲音轉成可描述、可比對、可量測的證據，也能以程式生成、檢查並安排影片音效。",
+    "excerpt": "earshot 想解決「AI agent 能寫出影片或互動作品，卻聽不見自己做出來的聲音」這件事：它將聲音轉成可描述、可比對、可量測的證據，也能以程式生成、檢查並安排影片音效。 補充 David Ooi 的 Openverse、ReelSFX 與 Earshot Reel；含授權及影音查核限制。",
     "slug": "2026-10-20-threads-kufutw-earshot-v03-film-sound",
     "html": "articles/2026-10-20-threads-kufutw-earshot-v03-film-sound.html",
     "markdown": "articles/2026-10-20-threads-kufutw-earshot-v03-film-sound.md"
