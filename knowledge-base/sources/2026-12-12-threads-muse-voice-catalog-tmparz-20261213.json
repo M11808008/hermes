@@ -1,0 +1,33 @@
+{
+  "original_url": "https://www.threads.com/share/BAZwnqIx6R",
+  "resolved_url": "https://www.threads.com/@tmparz/post/Dg174gBk6UJ?xmt=AQG04fg5fJOHLGTlShN5DJOSLCTgPh7uzlMMLMEC4Q85NenQfoGtNcfXLnytdLXU5hbWkzOD&slof=1",
+  "canonical": "https://www.threads.com/@tmparz/post/Dg174gBk6UJ",
+  "author": "tmparz",
+  "visible_text": "有兩個TTS(台灣口音) 可以直接用\n1.google 的 Gemini 3.8 Flash TTS ，給API KEY 可以用每日限額\n2.Edge TTS 這個是免費的",
+  "parent": "https://www.threads.com/@luckyday_films/post/Dg1B5H6HCBn",
+  "parent_prompt_url": "https://www.threads.com/@luckyday_films/post/Dg1B5h5HIOU",
+  "related_author_reply": "https://www.threads.com/@tmparz/post/Dg2EZ_2E9pP",
+  "related_author_text": "是不是 我都用它來muse 配音",
+  "checked_at": "2026-12-13T04:32:00+08:00",
+  "official_and_candidate": [
+    {
+      "url": "https://ai.google.dev/gemini-api/docs/speech-generation",
+      "role": "Google speech documentation"
+    },
+    {
+      "url": "https://github.com/rany2/edge-tts",
+      "role": "independently identified candidate, not author link"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-support",
+      "role": "Azure Speech documentation; distinct product"
+    }
+  ],
+  "limitations": [
+    "分享目標為回覆而非主帖；可能有未載入續文",
+    "目標回覆未見獨立原圖；主帖圖片沿用舊有歸檔",
+    "每日額度、費用、口音、商用權和串接均未實測",
+    "未登入、留言、安裝、生成或執行提示詞",
+    "公開驗證待推送後另行執行"
+  ]
+}

@@ -15,6 +15,10 @@ links:
 - https://www.threads.com/@luckyday_films/post/Dg2WNnQkqgJ
 - https://ai.google.dev/gemini-api/docs/speech-generation
 - https://muse.ai/
+- https://www.threads.com/share/BAZwnqIx6R
+- https://www.threads.com/@tmparz/post/Dg174gBk6UJ
+- https://github.com/rany2/edge-tts
+- https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-support
 ---
 # 一句話摘要
 作者分享以提示詞建立可搜尋、分類及試聽的配音目錄，數量、口音、授權與實際功能仍需獨立核實。
@@ -46,6 +50,21 @@ links:
 本次分享短網址 https://www.threads.com/share/BCTEFK1adZ 解析至同一主帖，故增補既有條目，不另建重複文章。作者另在[置頂續文](https://www.threads.com/@luckyday_films/post/Dg2WNnQkqgJ)稱，串接 Gemini 3.8 Flash TTS API 可產生自然台灣口音，免費用戶每日上限十次，並建議先合成一分鐘內台詞再裁切；這是其個人經驗與額度說法，本次未操作、未試聽，個人口音效果及十次上限未核實。
 
 [Google 官方語音生成文件](https://ai.google.dev/gemini-api/docs/speech-generation)列出 Gemini 3.8 Flash TTS（API ID：gemini-3.8-flash-tts）、支援繁體中文以及可依語言、口音等篩選的擴充語音庫；該文件不證明本案例實際採用的後端、個別台灣口音表現或作者所述免費額度。官方 Google 聲音庫的分頁和篩選方式也不能直接等同作者所述 Muse 工具參數。帳號資格、費率、用量及商用條款應以各服務當前規定為準。
+
+## 2026-12-13 補充：tmparz 的台灣口音替代方案
+
+使用者分享網址 https://www.threads.com/share/BAZwnqIx6R 解析至 tmparz 的回覆 https://www.threads.com/@tmparz/post/Dg174gBk6UJ，它是上方 luckyday_films 主帖的回覆，而非同一貼文。其完整可見原文：
+
+> 有兩個TTS(台灣口音) 可以直接用
+> 1.google 的 Gemini 3.8 Flash TTS ，給API KEY 可以用每日限額
+> 2.Edge TTS 這個是免費的
+
+tmparz 另稱自己都用它為 Muse 配音；主帖作者在置頂續文稱串接 Gemini API 後獲得自然台灣口音、免費用戶每天十次，均屬個人經驗，實際口音、特定帳號額度、商用權與串接方式本次未實測。Google 文件所列語音功能不保證台灣口音；實際額度及價格依帳戶、模型與現行官方政策為準。
+
+edge-tts 上游專案 README 說明其 Python／命令列工具使用 Microsoft Edge 的線上文字轉語音服務；不是離線推理。這是自行辨識的候選，原回覆未指定該倉庫或版本，不能確定作者使用相同實作。Microsoft Azure Speech 的語言與聲音文件屬另一產品文件，不能推定 Edge 服務具有相同音色、價格或商用條件。免費與長期可用性、資料處理、權利和服務條款均未核實。保護 API 金鑰，不放在公開網頁或提示詞。
+
+- Edge-tts 上游：https://github.com/rany2/edge-tts
+- Microsoft Azure Speech 語言文件：https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-support
 
 ## 核對與安全提醒
 Muse 官方首頁描述一般雲端電腦與建立工具的能力，不足以證實這則案例中的語音供應商、清單數量、指令、實際成果、商用權或台灣口音；這些仍未核實。不同服務、模型和聲音的授權條件可能不同。使用前確認方案、費用、資料處理及素材權利；複製真人聲音應先取得明確同意。本次未登入、安裝、生成或執行提示詞，作者其他未載入回覆或媒體可能存在。
