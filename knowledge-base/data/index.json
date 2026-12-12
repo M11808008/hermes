@@ -1,5 +1,33 @@
 [
   {
+    "title": "Muse Space 與 Guacamole 遠端桌面：架構案例及安全邊界",
+    "date": "2026-12-12",
+    "source": "Threads",
+    "author": "james007.hsu",
+    "type": "social-post",
+    "topics": [
+      "AI Agent",
+      "Security",
+      "Remote Desktop"
+    ],
+    "use": [
+      "研究"
+    ],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.threads.com/share/BAUVmON15F",
+      "https://www.threads.com/@james007.hsu/post/Dg2TYf7mrsG",
+      "https://guacamole.apache.org/",
+      "https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/",
+      "https://tailscale.com/docs/concepts/what-is-tailscale"
+    ],
+    "excerpt": "作者分享在 Muse 雲端 VM 以 Apache Guacamole 建立瀏覽器遠端桌面、從 Space 嵌入的個案；其實際網路與免驗證保護尚未獨立驗證。",
+    "slug": "muse-guacamole-remote-desktop",
+    "html": "articles/muse-guacamole-remote-desktop.html",
+    "markdown": "articles/2026/12/muse-guacamole-remote-desktop.md"
+  },
+  {
     "title": "Threads｜小米 A27i 2026 螢幕優惠：截圖價格與購買前核對",
     "date": "2026-12-12",
     "source": "Threads",
