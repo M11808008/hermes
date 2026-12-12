@@ -3064,9 +3064,13 @@
       "https://www.threads.com/@pcedison/post/DfHinbDk1NC",
       "https://github.com/facebookincubator/muse-gadget-sdk",
       "https://gadgets.muse.ai/settings/sdk-tokens",
-      "https://gadgets.muse.ai/sdk-terms"
+      "https://gadgets.muse.ai/sdk-terms",
+      "https://www.threads.com/share/BAkIrXPUxS",
+      "https://www.threads.com/@yezzer/post/DgzyfC5gDAR",
+      "https://www.iestyn.net/meta-muse-on-an-old-echo-dot/",
+      "https://gist.github.com/yezzer/6e5f316885c91d441752e4030ddd1cf8"
     ],
-    "excerpt": "這則案例的價值不在於「兩小時做完」，而在於它把雲端個人 Agent 的對話延伸到可按、可看、可聽的自製裝置；真正的工程成本仍落在板子相容性、GPIO、配對、字型、刷寫與可還原的測試流程。",
+    "excerpt": "這則案例的價值不在於「兩小時做完」，而在於它把雲端個人 Agent 的對話延伸到可按、可看、可聽的自製裝置；真正的工程成本仍落在板子相容性、GPIO、配對、字型、刷寫與可還原的測試流程。 後續補充 yezzer 的 Echo Dot 第二代、postmarketOS 與語音個案。",
     "slug": "2026-11-01-threads-pcedison-meta-muse-gadgets-esp32",
     "html": "articles/2026-11-01-threads-pcedison-meta-muse-gadgets-esp32.html",
     "markdown": "articles/2026/11/2026-11-01-threads-pcedison-meta-muse-gadgets-esp32.md"
