@@ -1,5 +1,31 @@
 [
   {
+    "title": "Little City：瀏覽器裡的手繪小鎮",
+    "date": "2026-12-12",
+    "source": "Facebook Reel / 官方網站",
+    "author": "AI郵報 / Derek Yao",
+    "type": "social-archive",
+    "topics": [
+      "Facebook"
+    ],
+    "use": [
+      "瀏覽器創作"
+    ],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.facebook.com/share/r/1CL7n5CHES/?mibextid=wwXIfr",
+      "https://www.facebook.com/aiposthub/videos/%E9%80%99%E5%80%8B%E5%85%8D%E8%B2%BB%E7%B6%B2%E7%AB%99%E8%AE%93%E4%BD%A0%E5%9C%A8%E7%80%8F%E8%A6%BD%E5%99%A8%E8%A3%A1%E8%93%8B%E4%B8%80%E5%BA%A7%E6%89%8B%E7%B9%AA%E5%B0%8F%E9%8E%AE%EF%B8%8F-little-citylittlecityio%E6%94%BE%E5%B9%BE%E5%A1%8A%E7%A9%8D%E6%9C%A8%E5%AE%83%E8%87%AA%E5%B7%B1%E8%AE%8A%E6%88%90%E6%88%BF%E5%AD%90%E5%A1%94%E6%A8%93%E5%92%8C%E7%A2%BC%E9%A0%AD%E6%88%BF%E5%AD%90%E8%93%8B%E5%9C%A8%E9%AB%98%E5%A1%94%E6%97%81%E9%82%8A%E6%9C%83%E8%AE%8A%E6%88%90%E6%95%99%E5%A0%82%E6%B5%B7%E9%82%8A%E7%96%8A%E5%9B%9B%E5%A1%8A/2392539014836243/",
+      "https://littlecity.io/",
+      "https://littlecity.io/about/",
+      "https://github.com/yaoderek/littlecity.io"
+    ],
+    "excerpt": "AI郵報分享 Little City 手繪風小鎮：放置積木形成建築，也能自動生成城鎮；網站與作者自述分開看待。",
+    "slug": "2026-12-12-facebook-little-city-derek-yao",
+    "html": "articles/2026-12-12-facebook-little-city-derek-yao.html",
+    "markdown": "articles/2026-12-12-facebook-little-city-derek-yao.md"
+  },
+  {
     "title": "Cook 視覺參考迭代：Claude Code 古希臘城案例",
     "date": "2026-12-12",
     "source": "Facebook Reel / GitHub",
