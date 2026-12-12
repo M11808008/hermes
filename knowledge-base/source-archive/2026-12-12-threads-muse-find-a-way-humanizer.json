@@ -1,0 +1,27 @@
+{
+  "original_url": "https://www.threads.com/share/BAZz5gq86H",
+  "resolved_url": "https://www.threads.com/@cai.chengkai/post/Dg1chkskg36?xmt=AQG0WvtBqi5A0BXU73WNTFqPGBrm40XO-fZwBC146RGEqiq6ZrGtkjDbUOtOXB0BZR5HwwGw&slof=1",
+  "canonical_url": "https://www.threads.com/@cai.chengkai/post/Dg1chkskg36",
+  "checked_at": "2026-12-12T20:14:18+08:00",
+  "author": "cai.chengkai",
+  "main_text": "剛看到一個給Muse用的技能還不錯, 順手改成台灣專用的\n如果覺得你的Muse太常放棄, 不妨加上這個技能\n把下面這句話傳給 Muse 安裝：\n請安裝這個技能：https://github.com/kevintsai1202/muse-find-a-way\n只把 skills/find-a-way 資料夾裝進你的自訂技能目錄；再把 AGENTS-addon.md 裡的內容加到 AGENTS.md 末尾，加之前先給我看。",
+  "author_replies": [
+    {
+      "url": "https://www.threads.com/@cai.chengkai/post/Dg1dit2EkBX",
+      "text": "另外補個去AI味的技能\nhttps://github.com/kevintsai1202/Humanizer-zh-TW"
+    },
+    {
+      "url": "https://www.threads.com/@cai.chengkai/post/Dg2QhCOks2P",
+      "text": "直接叫muse幫你加, 這只是保險, 不加其實也沒關係"
+    },
+    {
+      "url": "https://www.threads.com/@cai.chengkai/post/Dg2DrCKEsYN",
+      "text": "專治muse懶散的個性,有時無法看或被阻擋的網站就會直接放棄, 可以教他更多方式\n另外搜尋時也提供台灣常用的網站, 讓它能找到更多內容"
+    }
+  ],
+  "limitations": [
+    "主文網址由可見 href 還原；Threads 部分回覆可能未載入。",
+    "無獨立上傳圖；GitHub 預覽圖未鏡像。",
+    "未安裝或執行專案，未測試互動搜尋。"
+  ]
+}
