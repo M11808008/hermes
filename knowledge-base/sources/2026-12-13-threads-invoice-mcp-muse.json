@@ -1,0 +1,21 @@
+{
+  "original_url": "https://www.threads.com/share/BBinz2jJN8",
+  "resolved_url": "https://www.threads.com/@alexander810718/post/Dg2lp1MEkWh",
+  "canonical_url": "https://www.threads.com/@alexander810718/post/Dg2lp1MEkWh",
+  "parent_url": "https://www.threads.com/@alexander810718/post/Dg2liscjKSV",
+  "author": "alexander810718",
+  "retrieved": "2026-12-13 CST",
+  "visible_author_reply": "在 Muse 中使用發票 MCP 提示詞：\n發票存摺 MCP：讓 Muse 唯讀查你已歸戶的電子發票，含中獎、金額、品項。\n1. 發票存摺 App 拿金鑰：個人設定＞隱私與通知＞我的金鑰，效期選 30/90/180 天。金鑰 inv_ 開頭，只顯示一次，別貼聊天室，用 Muse 安全輸入。\n2. 貼給 Muse：\n請幫我設定發票存摺 invoice-mcp 自訂連接器\n來源：http://github.com/mdata-group/invoice-mcp\nStreamable HTTP，Bearer 驗證\n3. 驗證：設好會看到 2 個唯讀工具 get_current_invoice_period、list_invoices。期別 5 碼，如 11512＝115年11-12月。\n設好直接問 Muse 查發票。唯讀、只能查自己的，金鑰過期會 401。",
+  "official_sources": [
+    "https://github.com/mdata-group/invoice-mcp/tree/faa72e4",
+    "https://github.com/mdata-group/invoice-mcp/blob/faa72e4/docs/tools.md",
+    "https://muse.ai/"
+  ],
+  "image": "主帖個人財務看板已於公開媒體檢視器檢視；因消費隱私未下載、未公開。",
+  "limitations": [
+    "可能尚有未載入續文",
+    "未登入或實測",
+    "服務端程式不在倉庫中",
+    "公開部署狀態須另行讀回確認"
+  ]
+}

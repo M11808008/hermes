@@ -1,5 +1,30 @@
 [
   {
+    "title": "Threads｜發票存摺 MCP 與 Muse 消費分析：提示詞、查核與隱私",
+    "date": "2026-12-13",
+    "source": "Threads",
+    "author": "alexander810718",
+    "type": "case-study",
+    "topics": [
+      "AI Agent",
+      "MCP"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.threads.com/share/BBinz2jJN8",
+      "https://www.threads.com/@alexander810718/post/Dg2liscjKSV",
+      "https://www.threads.com/@alexander810718/post/Dg2lp1MEkWh",
+      "https://github.com/mdata-group/invoice-mcp",
+      "https://github.com/mdata-group/invoice-mcp/blob/faa72e4/docs/tools.md"
+    ],
+    "excerpt": "作者分享以 Muse 與發票存摺 MCP 分析發票；核對唯讀、雙月期別、分頁及敏感消費資料外傳風險。Dg2lp1MEkWh",
+    "slug": "2026-12-13-threads-invoice-mcp-muse",
+    "html": "articles/2026-12-13-threads-invoice-mcp-muse.html",
+    "markdown": "source-articles/2026-12-13-threads-invoice-mcp-muse.md"
+  },
+  {
     "title": "Muse Space 與 Guacamole 遠端桌面：架構案例及安全邊界",
     "date": "2026-12-12",
     "source": "Threads",
