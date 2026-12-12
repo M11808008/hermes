@@ -1,4 +1,10 @@
 <!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Substack｜Meta Muse：把一台持續運作的雲端電腦交給 AI Agent</title><link rel="stylesheet" href="../assets/style.css"></head><body><div class="wrap"><div class="layout"><article class="article"><h1>Substack｜Meta Muse：把一台持續運作的雲端電腦交給 AI Agent</h1>
+<h2>2026-12-12 補充｜Muse 串氣象署開放資料的天氣空間</h2>
+<p>作者 <a href="https://www.threads.com/@mjay.atm0611/post/DgytVcmABQp">@mjay.atm0611 的貼文</a> 說，以 Muse 串中央氣象署開放資料，製作依天氣改變並可隨手機傾斜轉動視角的空間；預報、觀測、警特報連線及視覺效果都是作者個案，未獨立實測。</p>
+<p><a href="https://www.threads.com/@mjay.atm0611/post/Dg1OtIJCS5S">作者續文</a> 給出類似需求的短句：「幫我做一個會跟天氣一起變的虛擬空間，串中央氣象署的開放資料」。作者稱接著與 Muse 對話修改，並稱需辦帳號、提供授權碼；這是作者回憶的近似說法，不是完整逐步提示詞或已驗證操作。</p>
+<p><a href="https://opendata.cwa.gov.tw/">中央氣象署資料平臺</a>列有鄉鎮預報、觀測和天氣警特報，<a href="https://opendata.cwa.gov.tw/dist/opendata-swagger.html">API 文件</a>列出資料擷取端點；不證明此案例的連接、資料新鮮度、更新頻率、互動效果或警報可靠性。<a href="https://muse.ai/">Muse 官網</a>介紹雲端電腦和建立工具的能力，不證明此案例已正確串接。</p>
+<p>授權碼是憑證，勿張貼於公開聊天、程式、網址、截圖或公開空間；先核對服務的秘密管理、授權範圍及撤銷方式。不得將特報顯示當作即時安全通知的唯一來源，應以氣象署官方資訊為準。邀請碼與獎勵資格未查核，勿推定有效。</p>
+<p>主帖有兩段影片：僅看第一段首格，未完整觀看、聆聽或安全審查，也未保存或公開；可見回覆不代表全部已載入。未登入、留言、安裝或連接服務。</p>
 <h2>2026-12-11 補充｜YuNo老師：Muse、Tailscale 與家中主機</h2>
 <p>YuNo老師<a href="https://www.facebook.com/share/r/1FQfbGdL6U/">公開分享</a>解析到<a href="https://www.facebook.com/reel/1470593378618995">Reel 1470593378618995</a>。作者表示雲端 Muse 經 Tailscale 與 SSH 金鑰控制家中主機，操作 Claude Code、Codex、讀取資料並用 GPU 生成影音；這是作者個案，不是本次實測或原生整合保證。作者建議不將 SSH 曝露網際網路、使用金鑰而非密碼、設定網路權限與裝置核准、雙因素驗證、劃定檔案邊界、人工確認重要操作並留紀錄。完整八步 SOP 須留言索取，未取得；本次未留言或登入。</p>
 <p><strong>兩種 SSH 不可混同：</strong><a href="https://tailscale.com/docs/features/tailscale-ssh">Tailscale 官方文件</a>（2026-12-11 查核）說明：一般 SSH 經 Tailscale 網路仍由一般 SSH 伺服器及金鑰政策認證；Tailscale SSH 須在目的端啟用，由 Tailscale 接管該端 Tailscale IP 的 22 埠，使用網路身分及節點金鑰認證，並須同時通過網路與 SSH 使用者規則。其目的端限定 Linux 與 macOS 開源 tailscaled CLI；這不排除 Windows 透過 tailnet 使用一般 SSH。貼文不足以確認採用哪一種。預設 SSH 規則可讓使用者存取自己的裝置並含 root；check 模式的重新認證也不等同每個命令都經人工核准。</p>
