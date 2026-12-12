@@ -1,0 +1,15 @@
+{
+  "original_url": "https://www.threads.com/share/BCTEFK1adZ",
+  "canonical": "https://www.threads.com/@luckyday_films/post/Dg1B5H6HCBn",
+  "author_prompt_url": "https://www.threads.com/@luckyday_films/post/Dg1B5h5HIOU",
+  "pinned_reply": "https://www.threads.com/@luckyday_films/post/Dg2WNnQkqgJ",
+  "author_pinned_text": "大會報告，實測讓muse串接 Gemini 3.8 Flash TTS的api是可以直接使用自然台灣口音，只是免費用戶 每日上限十次，可以把一分鐘內的台詞一次錄完再叫muse 裁切片段使用，以上方法感謝 @tmparz 提供",
+  "official": "https://ai.google.dev/gemini-api/docs/speech-generation",
+  "limitations": [
+    "未實測、試聽、登入或安裝",
+    "每日十次與台灣口音為作者聲稱，尚未核實",
+    "原圖沿用先前存檔，重用授權未確認",
+    "可能存在未載入續文"
+  ],
+  "date": "2026-12-13"
+}

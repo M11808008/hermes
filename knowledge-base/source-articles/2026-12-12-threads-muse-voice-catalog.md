@@ -11,6 +11,9 @@ topics:
 links:
 - https://www.threads.com/@luckyday_films/post/Dg1B5H6HCBn
 - https://www.threads.com/@luckyday_films/post/Dg1B5h5HIOU
+- https://www.threads.com/share/BCTEFK1adZ
+- https://www.threads.com/@luckyday_films/post/Dg2WNnQkqgJ
+- https://ai.google.dev/gemini-api/docs/speech-generation
 - https://muse.ai/
 ---
 # 一句話摘要
@@ -38,6 +41,11 @@ links:
 ![作者展示的中文聲音介面](../assets/source-images/2026-12-12-muse-voice-catalog-02.jpg)
 
 ![作者展示的完整目錄部分分類](../assets/source-images/2026-12-12-muse-voice-catalog-03.jpg)
+
+## 2026-12-13 補充：作者續測與官方文件
+本次分享短網址 https://www.threads.com/share/BCTEFK1adZ 解析至同一主帖，故增補既有條目，不另建重複文章。作者另在[置頂續文](https://www.threads.com/@luckyday_films/post/Dg2WNnQkqgJ)稱，串接 Gemini 3.8 Flash TTS API 可產生自然台灣口音，免費用戶每日上限十次，並建議先合成一分鐘內台詞再裁切；這是其個人經驗與額度說法，本次未操作、未試聽，個人口音效果及十次上限未核實。
+
+[Google 官方語音生成文件](https://ai.google.dev/gemini-api/docs/speech-generation)列出 Gemini 3.8 Flash TTS（API ID：gemini-3.8-flash-tts）、支援繁體中文以及可依語言、口音等篩選的擴充語音庫；該文件不證明本案例實際採用的後端、個別台灣口音表現或作者所述免費額度。官方 Google 聲音庫的分頁和篩選方式也不能直接等同作者所述 Muse 工具參數。帳號資格、費率、用量及商用條款應以各服務當前規定為準。
 
 ## 核對與安全提醒
 Muse 官方首頁描述一般雲端電腦與建立工具的能力，不足以證實這則案例中的語音供應商、清單數量、指令、實際成果、商用權或台灣口音；這些仍未核實。不同服務、模型和聲音的授權條件可能不同。使用前確認方案、費用、資料處理及素材權利；複製真人聲音應先取得明確同意。本次未登入、安裝、生成或執行提示詞，作者其他未載入回覆或媒體可能存在。
