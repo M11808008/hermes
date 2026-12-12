@@ -5,8 +5,35 @@
   "canonical_url": "https://www.threads.com/@hank.huang0516/post/Dg2LCV0Ef-M",
   "author": "hank.huang0516",
   "source_markdown": "articles/2026/12/2026-12-12-threads-muse-slack-multiagent.md",
-  "author_replies": ["https://www.threads.com/@hank.huang0516/post/Dg2MP3XkQXb", "https://www.threads.com/@hank.huang0516/post/Dg2PEWCEYXe"],
-  "official_sources": ["https://muse.ai/terms", "https://docs.slack.dev/authentication/tokens/", "https://docs.slack.dev/apis/events-api/"],
-  "media": {"identified": 2, "inspected": 2, "persisted": 0, "published": 0, "reason": "Slack workspace messages, account identifiers, work context and GitHub approval history; not safely appropriate to mirror. First image partly concealed within original screenshot."},
-  "limitations": ["Visible replies need not include all replies", "No independent prompt found", "Weekly quota reset and amount not independently confirmed", "No login, installation, account creation, service connection, posting, or product test", "Public deployment verification pending at time of source record creation"]
+  "author_replies": [
+    "https://www.threads.com/@hank.huang0516/post/Dg2MP3XkQXb",
+    "https://www.threads.com/@hank.huang0516/post/Dg2PEWCEYXe"
+  ],
+  "official_sources": [
+    "https://muse.ai/terms",
+    "https://docs.slack.dev/authentication/tokens/",
+    "https://docs.slack.dev/apis/events-api/"
+  ],
+  "media": {
+    "identified": 2,
+    "inspected": 2,
+    "persisted": 0,
+    "published": 0,
+    "reason": "Slack workspace messages, account identifiers, work context and GitHub approval history; not safely appropriate to mirror. First image partly concealed within original screenshot."
+  },
+  "limitations": [
+    "Visible replies need not include all replies",
+    "No independent prompt found",
+    "Weekly quota reset and amount not independently confirmed",
+    "No login, installation, account creation, service connection, posting, or product test"
+  ],
+  "verification": {
+    "observed_at": "2026-12-12T20:23:06+08:00",
+    "content_commit": "b06ebb4a0ac53862d5ef6af3e190e8d07568c40a",
+    "initial": "article 404; home and index 200 but new marker absent",
+    "subsequent": "article, homepage, index 200 with new marker",
+    "pages_workflow": "completed success",
+    "interactive_search": "not tested",
+    "images": "none publicly mirrored"
+  }
 }
