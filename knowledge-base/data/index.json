@@ -1,5 +1,29 @@
 [
   {
+    "title": "GPT-6.3 Astra 運動影片特效案例：社群主張與官方模態查核",
+    "date": "2026-12-13",
+    "source": "Threads",
+    "author": "prompt_case",
+    "type": "article",
+    "topics": [
+      "AI",
+      "Threads"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.threads.com/share/BAe4E4guPh",
+      "https://www.threads.com/@prompt_case/post/Dg2eR8GJQ1-",
+      "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
+      "https://developers.openai.com/api/docs/guides/tools-video-understanding"
+    ],
+    "excerpt": "作者展示運動影片特效；官方模型輸出文字，個案生成工具與追蹤精度未核實。",
+    "slug": "2026-12-13-threads-prompt-case-gpt-63-astra-sports-video",
+    "html": "articles/2026-12-13-threads-prompt-case-gpt-63-astra-sports-video.html",
+    "markdown": "source-articles/2026-12-13-threads-prompt-case-gpt-63-astra-sports-video.md"
+  },
+  {
     "title": "Threads｜Muse 圖片與影片 100 組提示詞",
     "date": "2026-12-13",
     "source": "Threads",

@@ -1,0 +1,13 @@
+{
+  "original_url": "https://www.threads.com/share/BAe4E4guPh",
+  "resolved_url": "https://www.threads.com/@prompt_case/post/Dg2eR8GJQ1-",
+  "canonical_url": "https://www.threads.com/@prompt_case/post/Dg2eR8GJQ1-",
+  "media_view_url": "https://www.threads.com/@prompt_case/post/Dg2eR8GJQ1-/media",
+  "author": "prompt_case",
+  "observed_date": "2026-12-13",
+  "visible_post": "GPT-6.3 Astra 的原生多模態能力真的超變態。\n我直接把運動影片丟進模型，簡單一句叫它幫忙加上打擊感強烈的視覺特效。它不只看懂畫面，還能精準追蹤運動員動作與球路軌跡，成品效果相當精彩，這樣看比賽真的超爽！",
+  "media": [{"type":"video", "duration_seconds":27.113375,"inspection":"僅檢視一個網球場靜止畫面", "saved":false,"published":false},{"type":"video","duration_seconds":36.116042,"inspection":"僅檢視一個足球場靜止畫面", "saved":false,"published":false}],
+  "official_sources": ["https://developers.openai.com/api/docs/models/gpt-6.3-astra", "https://developers.openai.com/api/docs/guides/tools-video-understanding"],
+  "limitations": ["未完整觀看影片或聆聽音訊；未完成全片隱私肖像審查。", "無完整提示詞、生成紀錄、具體工具及後端，個案與追蹤精度未實測。", "推薦串文與他人留言非作者續文；不排除未載入回覆。", "影片及轉播素材權利未確認；未鏡像。"],
+  "deployment": "待驗證"
+}
