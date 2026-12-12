@@ -1,5 +1,28 @@
 [
   {
+    "title": "Threads｜Muse 圖片與影片 100 組提示詞",
+    "date": "2026-12-13",
+    "source": "Threads",
+    "author": "chris_ai_explorer",
+    "type": "reference",
+    "topics": [
+      "AI Agent",
+      "Prompt Engineering"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.threads.com/share/BAX_DiAa35",
+      "https://www.threads.com/@chris_ai_explorer/post/Dgze3DalEad",
+      "https://www.threads.com/@chris_ai_explorer/post/DgzflZ8lIHQ"
+    ],
+    "excerpt": "Muse 圖片 50 組與影片 50 組，完整擷取提示詞；圖片第 47 組比例方向矛盾。",
+    "slug": "2026-12-13-threads-muse-100-prompts",
+    "html": "articles/2026-12-13-threads-muse-100-prompts.html",
+    "markdown": "source-articles/2026-12-13-threads-muse-100-prompts.md"
+  },
+  {
     "title": "Threads｜發票存摺 MCP 與 Muse 消費分析：提示詞、查核與隱私",
     "date": "2026-12-13",
     "source": "Threads",
