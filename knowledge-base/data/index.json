@@ -1,5 +1,29 @@
 [
   {
+    "title": "Threads｜Muse 多代理 Slack 協作與多帳號額度風險",
+    "date": "2026-12-12",
+    "source": "Threads",
+    "author": "hank.huang0516",
+    "type": "case-study",
+    "topics": [
+      "AI Agent"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.threads.com/share/BAabwPPPYI",
+      "https://www.threads.com/@hank.huang0516/post/Dg2LCV0Ef-M",
+      "https://muse.ai/terms",
+      "https://docs.slack.dev/authentication/tokens/",
+      "https://docs.slack.dev/apis/events-api/"
+    ],
+    "excerpt": "多代理 Slack 工作交接與多帳號額度主張：官方條款禁止大量或自動建立帳號，並非無限用量保證。",
+    "slug": "2026-12-12-threads-muse-slack-multiagent",
+    "html": "articles/2026-12-12-threads-muse-slack-multiagent.html",
+    "markdown": "articles/2026/12/2026-12-12-threads-muse-slack-multiagent.md"
+  },
+  {
     "title": "Threads｜Muse 想辦法：受阻時換路與繁中 Humanizer",
     "date": "2026-12-12",
     "source": "Threads",
