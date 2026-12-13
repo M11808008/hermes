@@ -1,0 +1,41 @@
+{
+  "original_url": "https://www.facebook.com/share/r/1D2hbgWzbb/?mibextid=wwXIfr",
+  "resolved_url": "https://www.facebook.com/reel/4640008659620908",
+  "canonical_url": "https://www.facebook.com/santino.yang/videos/%E7%94%A8-muse-%E5%81%9A%E5%BD%B1%E7%89%87%E4%BD%A0%E5%8D%A1%E5%9C%A8%E5%93%AA%E4%B8%80%E9%97%9C%E4%B8%8D%E6%9C%83%E5%AF%AB%E6%8F%90%E7%A4%BA%E8%A9%9E%E7%9C%8B%E5%88%B0%E5%88%A5%E4%BA%BA%E7%9A%84%E5%A5%BD%E7%89%87%E6%8B%86%E4%B8%8D%E5%87%BA%E4%BE%86%E9%95%B7%E7%89%87%E6%8B%8D%E5%88%B0%E4%B8%80%E5%8D%8A%E4%B8%BB%E8%A7%92%E7%AA%81%E7%84%B6%E6%8F%9B%E4%BA%86%E4%B8%80%E5%BC%B5%E8%87%89%E9%80%99%E4%B8%89%E5%80%8B%E5%85%8D%E8%B2%BB%E5%A4%96%E6%8E%9B%E5%89%9B%E5%A5%BD%E4%B8%80%E4%BA%BA%E6%B2%BB%E4%B8%80%E9%97%9C%E7%AC%AC%E4%B8%80%E5%80%8B%E4%BD%A0%E4%B8%9F%E4%B8%80%E5%8F%A5%E6%83%B3%E6%B3%95%E5%AE%83%E6%8B%86%E6%88%90%E5%85%AD%E6%AE%B5%E5%BC%8F%E6%8F%90%E7%A4%BA%E8%A9%9E/4640008659620908/",
+  "author": "楊政翰",
+  "retrieved_at": "2026-12-13T17:09:27.337118+08:00",
+  "full_visible_text": "用 Muse 做影片，你卡在哪一關？\n不會寫提示詞？\n看到別人的好片，拆不出來？\n長片拍到一半，主角突然換了一張臉？\n這三個免費外掛，剛好一人治一關：\n第一個，你丟一句想法，它拆成六段式提示詞，超過十秒還自動接下一段。\n第二個，裡面住了一整組虛擬劇組，導演、編劇、攝影、美術、特效、聲音，六個人陪你拆片。\n第三個，把角色跟比例鎖死，從頭到尾同一張臉。\n（我的光頭也是，從來沒變過。）\n重點是：不用會寫程式。\n三個連結丟給 Muse，叫它自己裝。\n想要連結跟安裝教學？\n留言「skill」，我私訊給你。\n省下你自己翻 GitHub 的一整個晚上，拿去多拍一支片。\n背景音樂：”Le Surfuku“ by Léo Lago（CC BY 3.0）\n#Muse #AI影片 #AI工具 #免費外掛 #github",
+  "video": {
+    "duration_seconds": 57.32,
+    "sampled_seconds": [
+      15,
+      22,
+      25,
+      30,
+      35
+    ],
+    "audio_listened": false,
+    "complete_review": false,
+    "saved": false
+  },
+  "projects_on_video": [
+    "masonmosen/muse-video-prompt-skill",
+    "LuoJiangYong/muse-video-skill",
+    "sonlovinbot-team/Muse-animated-short-film"
+  ],
+  "limitations": [
+    "留言需登入，作者續文未確認；安裝連結需私訊，未取得",
+    "影片僅抽看，未完整觀看或聆聽；無完整逐字稿",
+    "未取得提示詞全文；未安裝、執行或實測",
+    "未公開影片畫面",
+    "GitHub API 授權欄位不等於所有素材授權",
+    "canonical 由公開 HTTP 讀取，與瀏覽器觀察一致"
+  ],
+  "sources": [
+    "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
+    "https://github.com/masonmosen/muse-video-prompt-skill/tree/e184502501b0c2599117d5b6d1540797922c9792",
+    "https://github.com/LuoJiangYong/muse-video-skill/tree/5eca3a098a2bd25d989cdd3ffe614380c724b999",
+    "https://github.com/sonlovinbot-team/Muse-animated-short-film/tree/72561de52eb8e9ee240f5f79d0485e8d584912a8"
+  ],
+  "deployment": "提交前記錄，公開驗證狀態另行查核"
+}
