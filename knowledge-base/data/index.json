@@ -1,5 +1,30 @@
 [
   {
+    "title": "Threads｜Muse 整理 Costco 每週優惠：購物清單案例與查核",
+    "date": "2026-12-13",
+    "source": "Threads",
+    "author": "wowscly",
+    "type": "case-study",
+    "topics": [
+      "AI Agent",
+      "Threads"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.threads.com/share/BAef35WklF",
+      "https://www.threads.com/@wowscly/post/Dg3zr1ymJpE",
+      "https://www.threads.com/@wowscly/post/Dg3zsPcAjdM",
+      "https://muse.ai/",
+      "https://www.costco.com.tw/"
+    ],
+    "excerpt": "作者分享用 Muse 彙整 Costco 特價並生成可篩選購物清單；資料更新、數字和成效是作者個案，並非本次實測。",
+    "slug": "2026-12-13-threads-wowscly-muse-costco-deals",
+    "html": "articles/2026-12-13-threads-wowscly-muse-costco-deals.html",
+    "markdown": "articles/2026/12/2026-12-13-threads-wowscly-muse-costco-deals.md"
+  },
+  {
     "title": "P & H：用 AI 製作互動 HTML 簡報與完整提示詞",
     "date": "2026-12-13",
     "source": "YouTube",
