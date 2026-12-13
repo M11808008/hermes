@@ -1,5 +1,28 @@
 [
   {
+    "title": "P & H：用 AI 製作互動 HTML 簡報與完整提示詞",
+    "date": "2026-12-13",
+    "source": "YouTube",
+    "author": "P & H",
+    "type": "video",
+    "topics": [
+      "AI",
+      "YouTube"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://youtu.be/vWJZGlZZG2g?si=jSCOGTJMkxo31dPV",
+      "https://claude.com/pricing",
+      "https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API"
+    ],
+    "excerpt": "AI 將文件與圖片製成互動 HTML 簡報；保存原片完整提示詞並查核免費額度與安全限制。",
+    "slug": "2026-12-13-youtube-ph-html-ai-presentation",
+    "html": "articles/2026-12-13-youtube-ph-html-ai-presentation.html",
+    "markdown": "articles/2026-12-13-youtube-ph-html-ai-presentation.md"
+  },
+  {
     "title": "GPT-6.3 Astra 運動影片特效案例：社群主張與官方模態查核",
     "date": "2026-12-13",
     "source": "Threads",
