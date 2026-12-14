@@ -1,5 +1,29 @@
 [
   {
+    "title": "Google Authenticator 換手機｜同步、QR 轉移與帳號救援查核",
+    "date": "2026-12-15",
+    "source": "Threads / Google 帳戶說明",
+    "author": "rockyhsu24",
+    "type": "social-post",
+    "topics": [
+      "Threads",
+      "Google"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.threads.com/share/_qCfwap3g",
+      "https://www.threads.com/@rockyhsu24/post/Dg6La9LkzFs",
+      "https://www.rockyhsu.com/google-authenticator-new-phone/",
+      "https://support.google.com/accounts/answer/1066447?hl=zh-Hant"
+    ],
+    "excerpt": "Threads Dg6La9LkzFs 分享 Google Authenticator 換手機時的同步及 QR 匯出；先實測重要帳號再處理舊機，並妥善保管轉移密鑰與備援登入方式。",
+    "slug": "2026-12-15-threads-google-authenticator-phone-transfer",
+    "html": "articles/2026-12-15-threads-google-authenticator-phone-transfer.html",
+    "markdown": "source-articles/2026-12-15-threads-google-authenticator-phone-transfer.md"
+  },
+  {
     "title": "SYNCROOM 日文歌曲與 AI MV：Suno MCP 提示詞及查核",
     "date": "2026-12-15",
     "source": "Threads",
