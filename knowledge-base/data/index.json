@@ -1,5 +1,32 @@
 [
   {
+    "title": "Google Flow Image Extract：Nano Banana 3 透明圖層拆解查核",
+    "date": "2026-12-15",
+    "source": "Threads / Google Flow 官方說明",
+    "author": "k13080215",
+    "type": "social-post",
+    "topics": [
+      "Google",
+      "Gemini",
+      "AI 圖像",
+      "圖層"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.threads.com/share/_g5kjzPUm",
+      "https://www.threads.com/@k13080215/post/Dg6brLkEyse",
+      "https://support.google.com/flow/answer/16729550?hl=en&co=GENIE.Platform%3DDesktop",
+      "https://ai.google.dev/gemini-api/docs/image-generation",
+      "https://labs.google/fx/tools/flow"
+    ],
+    "excerpt": "Threads 作者推薦 Google Flow 的 Image Extract 圖像拆層；Google 官方文件證實最多可分成六個透明 PNG 圖層，並列出訂閱資格與使用配額。",
+    "slug": "2026-12-15-threads-k13080215-flow-image-extract",
+    "html": "articles/2026-12-15-threads-k13080215-flow-image-extract.html",
+    "markdown": "articles/2026/12/2026-12-15-threads-k13080215-flow-image-extract.md"
+  },
+  {
     "title": "OpenCut 開源影片剪輯｜Facebook Reel 介紹與官方現況查核",
     "date": "2026-12-14",
     "source": "Facebook Reel",
