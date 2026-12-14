@@ -1,5 +1,31 @@
 [
   {
+    "title": "SYNCROOM 日文歌曲與 AI MV：Suno MCP 提示詞及查核",
+    "date": "2026-12-15",
+    "source": "Threads",
+    "author": "tmgm_roy",
+    "type": "social-post",
+    "topics": [
+      "Threads",
+      "Suno",
+      "MCP",
+      "AI影音"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.threads.com/share/BAhhgDFLbl",
+      "https://www.threads.com/@tmgm_roy/post/Dg4WatLmC2o",
+      "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
+      "https://help.suno.com/en/articles/9601985-how-do-i-use-suno-for-commercial-purposes"
+    ],
+    "excerpt": "Threads Dg4WatLmC2o 作者分享以 SYNCROOM 為題、結合 Suno MCP 製作日文歌曲和雙語字幕 MV 的提示詞；實際工具、成本與成品未獨立驗證。",
+    "slug": "2026-12-15-threads-tmgm-roy-syncroom-suno-mv",
+    "html": "articles/2026-12-15-threads-tmgm-roy-syncroom-suno-mv.html",
+    "markdown": "source-articles/2026-12-15-threads-tmgm-roy-syncroom-suno-mv.md"
+  },
+  {
     "title": "Prompt Case｜Blender 與 Royal Oak 雙擺輪互動作品及完整可見提示詞",
     "date": "2026-12-15",
     "source": "Threads / Audemars Piguet",
