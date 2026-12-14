@@ -1,0 +1,43 @@
+{
+  "original_url": "https://www.facebook.com/share/r/1FXPkajD9V/",
+  "resolved_url": "https://www.facebook.com/reel/1635109691032008",
+  "canonical_url": "https://www.facebook.com/61575488966149/videos/these-five-free-repos-give-claude-real-jobs-in-your-content-workflow-from-watchi/1635109691032008/",
+  "author": "Eric Socal",
+  "observed_date": "2026-12-14",
+  "visible_post": "These five free repos give Claude real jobs in your content workflow, from watching videos to running your browser.\n\nSave this for your setup and follow for more AI tips.\n\n#claude #claudecode #aitools #contentcreator #agentskills",
+  "video_duration_seconds": 32.17,
+  "visual_samples_seconds": [
+    5,
+    9,
+    17,
+    19,
+    23,
+    24,
+    25,
+    26,
+    30
+  ],
+  "limitations": "留言按鈕觸發登入提示，未登入，因此未取得留言、作者續文或可能的提示詞；可見貼文正文未包含提示詞。未聆聽音訊、未逐字校訂或完整隱私審查，未保存／公開影片影格。抽看不代表全片、完整清單或作者成效已驗證。未安裝、登入、執行專案或連接帳號。",
+  "first_party_repositories": [
+    {
+      "name": "Claude Eyes",
+      "url": "https://github.com/moritzkremb/claude-eyes",
+      "commit": "a5409613b2bfba96147efbebb6c92b400fe305c8"
+    },
+    {
+      "name": "Remotion Agent Skills",
+      "url": "https://github.com/remotion-dev/skills",
+      "commit": "95b307d6c8b2de01548b5c8f8a1e396c18c83bbd"
+    },
+    {
+      "name": "Browser Harness",
+      "url": "https://github.com/browser-use/browser-harness",
+      "commit": "7e378be413d4d16eefd72b7592453b8d5cafea17"
+    },
+    {
+      "name": "YouTube agent skill",
+      "url": "https://github.com/Jakeschincariol/youtube-agent-skill",
+      "commit": "a2feb2104981a375ffd4f87ee04f4f5344ac43c6"
+    }
+  ]
+}

@@ -1,5 +1,27 @@
 [
   {
+    "title": "Eric Socal 的五個內容創作 Agent 專案：影片抽查與安全界線",
+    "date": "2026-12-14",
+    "source": "Facebook Reel / 官方 GitHub",
+    "author": "Eric Socal",
+    "type": "reference",
+    "topics": [],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.facebook.com/share/r/1FXPkajD9V/",
+      "https://github.com/moritzkremb/claude-eyes",
+      "https://github.com/remotion-dev/skills",
+      "https://github.com/browser-use/browser-harness",
+      "https://github.com/Jakeschincariol/youtube-agent-skill"
+    ],
+    "excerpt": "影片介紹五個內容工作流程專案；抽看辨識四個倉庫，Instagram Agent 路徑未確認，未安裝或實測。",
+    "slug": "2026-12-14-facebook-eric-socal-five-agent-repos",
+    "html": "articles/2026-12-14-facebook-eric-socal-five-agent-repos.html",
+    "markdown": "articles/2026/12/2026-12-14-facebook-eric-socal-five-agent-repos.md"
+  },
+  {
     "title": "Muse 18 個用法指令包：情境索引與使用提醒",
     "date": "2026-12-14",
     "source": "使用者提供的 DOCX",
