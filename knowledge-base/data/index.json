@@ -1,5 +1,30 @@
 [
   {
+    "title": "Prompt Case｜Blender 與 Royal Oak 雙擺輪互動作品及完整可見提示詞",
+    "date": "2026-12-15",
+    "source": "Threads / Audemars Piguet",
+    "author": "Prompt Case (@prompt_case)",
+    "type": "social-post",
+    "topics": [
+      "Threads",
+      "Blender",
+      "3D"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.threads.com/share/_y2dFtTvD",
+      "https://www.threads.com/@prompt_case/post/Dg7Wn0qJW1n",
+      "https://royal-oak-15407st.vercel.app/",
+      "https://www.audemarspiguet.com/en/watch-collection/royal-oak/15407ST.OO.1220ST.01"
+    ],
+    "excerpt": "Threads Dg7Wn0qJW1n 作者分享以提示詞製作 Royal Oak 15407ST Blender 模型及互動網頁的案例；提示詞與作品頁可讀，生成過程及交付物未獨立驗證。",
+    "slug": "2026-12-15-threads-prompt-case-royal-oak-blender",
+    "html": "articles/2026-12-15-threads-prompt-case-royal-oak-blender.html",
+    "markdown": "articles/2026/12/2026-12-15-threads-prompt-case-royal-oak-blender.md"
+  },
+  {
     "title": "Google Flow Image Extract：Nano Banana 3 透明圖層拆解查核",
     "date": "2026-12-15",
     "source": "Threads / Google Flow 官方說明",
