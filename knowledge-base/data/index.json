@@ -112,9 +112,11 @@
       "https://www.threads.com/share/BAe4E4guPh",
       "https://www.threads.com/@prompt_case/post/Dg2eR8GJQ1-",
       "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
-      "https://developers.openai.com/api/docs/guides/tools-video-understanding"
+      "https://developers.openai.com/api/docs/guides/tools-video-understanding",
+      "https://www.facebook.com/share/r/1FZt878YsR/",
+      "https://www.facebook.com/reel/2219319392015078"
     ],
-    "excerpt": "作者展示運動影片特效；官方模型輸出文字，個案生成工具與追蹤精度未核實。",
+    "excerpt": "作者展示運動影片特效；官方模型輸出文字，個案生成工具與追蹤精度未核實。 補充 Abby Reel 十種應用、官方能力界線與提示詞未取得。",
     "slug": "2026-12-13-threads-prompt-case-gpt-63-astra-sports-video",
     "html": "articles/2026-12-13-threads-prompt-case-gpt-63-astra-sports-video.html",
     "markdown": "source-articles/2026-12-13-threads-prompt-case-gpt-63-astra-sports-video.md"
