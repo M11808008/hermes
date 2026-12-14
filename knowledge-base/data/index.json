@@ -1,5 +1,29 @@
 [
   {
+    "title": "AI小魔女 Airi 的 Claude Code YouTube 技能 Reel",
+    "date": "2026-12-14",
+    "source": "Facebook Reel / Anthropic 官方文件",
+    "author": "AI小魔女Airi - 數位事業打造",
+    "type": "social-archive",
+    "topics": [
+      "Facebook"
+    ],
+    "use": [
+      "影片創作"
+    ],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.facebook.com/share/r/1DJ6CKEXqz/?mibextid=wwXIfr",
+      "https://www.facebook.com/reel/1677865394050843",
+      "https://code.claude.com/docs/en/skills"
+    ],
+    "excerpt": "作者分享 YouTube 頻道技能的個案；實際專案、授權及費用尚未確認。",
+    "slug": "2026-12-14-airi-youtube-claude-skills-reel",
+    "html": "articles/2026-12-14-airi-youtube-claude-skills-reel.html",
+    "markdown": "articles/2026-12-14-airi-youtube-claude-skills-reel.md"
+  },
+  {
     "title": "Threads｜Muse 空間加入 iPhone 桌面小工具：提示詞與查核",
     "date": "2026-12-13",
     "source": "Threads",
