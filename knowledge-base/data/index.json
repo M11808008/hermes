@@ -1,5 +1,32 @@
 [
   {
+    "title": "曾亮分享 Mac AI 電腦教練：提示詞與查核",
+    "date": "2026-12-15",
+    "source": "Facebook / 曾亮",
+    "author": "曾亮",
+    "type": "case-study",
+    "topics": [
+      "Facebook",
+      "ChatGPT",
+      "AI Agent",
+      "Prompt",
+      "macOS"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.facebook.com/share/v/1DBxDghHSk/?mibextid=wwXIfr",
+      "https://www.facebook.com/iddmail/videos/40735464149402357/",
+      "https://e.pcloud.link/publink/show?code=kZGzI07Zgtah1f4h2jS7qTMGC8zFKpI97aQ5h9hy46dGfBofAo5k",
+      "https://help.openai.com/en/articles/9275200-using-the-chatgpt-macos-app"
+    ],
+    "excerpt": "曾亮分享 Mac AI 教練提示詞；保留文字檔全文，查核 Skydive 身分、官方依據及安裝風險。",
+    "slug": "2026-12-15-facebook-iddmail-skydive-mac-coach",
+    "html": "articles/2026-12-15-facebook-iddmail-skydive-mac-coach.html",
+    "markdown": "source-articles/2026-12-15-facebook-iddmail-skydive-mac-coach.md"
+  },
+  {
     "title": "Threads｜Muse 午夜剪報拼貼風簡報：設計提示詞案例",
     "date": "2026-12-15",
     "source": "Threads / Meta",
