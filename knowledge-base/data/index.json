@@ -1,5 +1,31 @@
 [
   {
+    "title": "Threads｜Muse 午夜剪報拼貼風簡報：設計提示詞案例",
+    "date": "2026-12-15",
+    "source": "Threads / Meta",
+    "author": "adora0214",
+    "type": "case-study",
+    "topics": [
+      "Threads",
+      "Muse",
+      "AI presentation",
+      "Prompt"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.threads.com/share/BAfFyz9mer",
+      "https://www.threads.com/@adora0214/post/Dg887k4kQsy",
+      "https://www.threads.com/@adora0214/post/Dg7n7IxkXY8",
+      "https://muse.ai/"
+    ],
+    "excerpt": "作者展示 Muse 簡報，續文以圖片分享深紅黑白、龐克拼貼與午夜剪報風格提示詞；記錄可核對範圍與限制。",
+    "slug": "2026-12-15-threads-adora-midnight-clippings-ppt",
+    "html": "articles/2026-12-15-threads-adora-midnight-clippings-ppt.html",
+    "markdown": "source-articles/2026-12-15-threads-adora-midnight-clippings-ppt.md"
+  },
+  {
     "title": "Threads｜Muse 影片搭配 Seed Audio 1.5 中文配音：創作者案例與查核",
     "date": "2026-12-15",
     "source": "Threads / ByteDance Seed",
