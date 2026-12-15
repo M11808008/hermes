@@ -1,5 +1,29 @@
 [
   {
+    "title": "Threads｜NB3 Pixel Character Craft：像素角色與動畫精靈圖工作流",
+    "date": "2026-12-15",
+    "source": "Threads / GitHub",
+    "author": "eliolee0925 / cayden970207",
+    "type": "tool",
+    "topics": [
+      "AI Agent",
+      "Threads"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.threads.com/share/_mObzlr4B",
+      "https://www.threads.com/@eliolee0925/post/Dg9mkxLGLUR",
+      "https://github.com/cayden970207/nb3-pixel-character-craft",
+      "https://github.com/cayden970207/nb3-pixel-character-craft/tree/3a37fe5c6fab144d0a0f09b746d99e3a8a242684"
+    ],
+    "excerpt": "NB3 Pixel Character Craft 是結合 Nano Banana 3 與骨架範本、像素萃取和鏡像組裝的開源像素角色精靈圖工作流；Dg9mkxLGLUR 貼文介紹其角色與動作素材。",
+    "slug": "2026-12-15-threads-eliolee-nb3-pixel-character-craft",
+    "html": "articles/2026-12-15-threads-eliolee-nb3-pixel-character-craft.html",
+    "markdown": "source-articles/2026-12-15-threads-eliolee-nb3-pixel-character-craft.md"
+  },
+  {
     "title": "曾亮分享 Mac AI 電腦教練：提示詞與查核",
     "date": "2026-12-15",
     "source": "Facebook / 曾亮",
