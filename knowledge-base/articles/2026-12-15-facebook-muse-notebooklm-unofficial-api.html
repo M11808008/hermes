@@ -1,0 +1,20 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Muse 串接 NotebookLM：非官方 notebooklm-py 與帳號安全</title><link rel="stylesheet" href="../assets/style.css"></head><body><div class="wrap"><div class="layout"><article class="article"><h1>Muse 串接 NotebookLM：非官方 notebooklm-py 與帳號安全</h1><h2>一句話摘要</h2>
+<p>一人公司研究所分享以 Muse 和非官方 notebooklm-py 將來源生成音訊、簡報等內容；帳號工作階段風險高，生成內容仍需核對原始資料。</p>
+<h2>原文與取得範圍</h2>
+<p>原作者「一人公司研究所」，Facebook 顯示 2026-12-11 10:11。查閱日期 2026-12-15；展開原帖全文，作者可見留言指向 GitHub 與 PyPI。未取得完整留言，未見具體提示詞或可重現設定；不可據此補造。以下原文屬作者說法，並非獨立實測：</p>
+<p>🎙️ 把Muse接上NotebookLM，幫你的資料變成一整套系統內容</p>
+<p>NotebookLM 真正的好用的地方在這裡：它以你的資料為準。同一份 PDF、訪談逐字稿、網頁連結丟進去，一次生出播客、簡報、心智圖、測驗、閃卡、講解影片，內容有出處，不會天外飛來一句。</p>
+<p>做法大概是這樣：讓Muse裝一套非官方的 NotebookLM 工具（請看留言區），用自己的 Google 帳號登入授權，之後在Muse對話裡下指令就能跑。</p>
+<p>不過先講二個但書：<br>第一，這是非官方工具，走的是 Google 沒公開的介面，Google 一改就可能掛掉。<br>第二，要用自己的 Google 帳號登入，登入態等同你的 Google 工作階段，別在不熟的機器上跑。</p>
+<p>一人公司可以拿來幹嘛，我想到四個場景：<br>1. 會議變播客：把訪談逐字稿丟進去，生一段摘要音訊，通勤聽完就掌握重點。</p>
+<p>2. 資料變簡報：幾篇 PDF、網頁連結丟進去，自動生簡報大綱，提案不用從零排版。</p>
+<p>3. 長文變心智圖：產品說明、競品資料一次攤開，生張圖快速抓結構，開會討論有圖可指。</p>
+<p>4. 說明變講解片：把使用說明丟進去，生一支短講解片，直接當客服素材或社群內容。</p>
+<p>你會想拿它來生哪一種？留言跟我說。</p>
+<h2>查核與界線</h2>
+<p>- Google 官方公告指出 NotebookLM 更名 Gemini Notebook；原貼文仍使用 NotebookLM 舊稱。官方說明不同方案的功能與配額不同，不能保證各帳戶均有相同額度。<br>- 作者留言所指 notebooklm-py 的專案 README 明確聲稱是非 Google 官方工具，使用未公開 API、可能變動失效；上游審閱 commit f72b808af26004b34bf2e350470bdb48450c4535。README 列出音訊、簡報、心智圖、影片等生成用途，這是專案宣稱，不是本次實測。<br>- 原文稱「不會天外飛來一句」過於絕對：AI 生成內容仍可能錯誤、歪曲或引用不當，應點開來源逐項核對，尤其是數字、法律與醫療資訊。<br>- 專案不是 Muse 原生官方整合證明；登入狀態與 cookie 如外洩可能讓他人操作帳號。勿貼上、傳送或提交 cookie、token；只在可信設備及隔離環境使用，先審查程式、服務條款、資料權限與撤銷方式，不放敏感資料。未安裝、登入、授權、執行或測試，亦未做完整安全稽核。</p>
+<h2>原帖圖片</h2>
+<p>原帖公開壓縮圖片由「一人公司研究所」發布；畫面為示意筆電介面，非功能實測證據，重用授權未確認。已檢視圖片，未見明顯個資或憑證。</p>
+<p><img src="../assets/source-images/2026-12-15-facebook-muse-notebooklm.jpg" alt="原帖示意圖"></p>
+<h2>來源</h2>
+<ul><li><a href="https://www.facebook.com/share/1HeGC3YrmL/?mibextid=wwXIfr" target="_blank" rel="noopener">https://www.facebook.com/share/1HeGC3YrmL/?mibextid=wwXIfr</a></li><li><a href="https://www.facebook.com/photo.php?fbid=122128556397270258&amp;set=a.122106160011270258&amp;type=3&amp;mibextid=wwXIfr&amp;rdid=nTP2yTvYawaJfhN2&amp;share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1HeGC3YrmL%2F%3Fmibextid%3DwwXIfr#" target="_blank" rel="noopener">https://www.facebook.com/photo.php?fbid=122128556397270258&amp;set=a.122106160011270258&amp;type=3&amp;mibextid=wwXIfr&amp;rdid=nTP2yTvYawaJfhN2&amp;share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1HeGC3YrmL%2F%3Fmibextid%3DwwXIfr#</a></li><li><a href="https://github.com/teng-lin/notebooklm-py" target="_blank" rel="noopener">https://github.com/teng-lin/notebooklm-py</a></li><li><a href="https://pypi.org/project/notebooklm-py/" target="_blank" rel="noopener">https://pypi.org/project/notebooklm-py/</a></li><li><a href="https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/" target="_blank" rel="noopener">https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/</a></li><li><a href="https://support.google.com/gemininotebook/answer/16213268?hl=en" target="_blank" rel="noopener">https://support.google.com/gemininotebook/answer/16213268?hl=en</a></li></ul></article><aside class="side"><p><a href="../index.html">← 回首頁</a></p><div class="meta">2026-12-15 · Facebook · social-post</div></aside></div></div></body></html>
