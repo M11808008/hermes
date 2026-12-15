@@ -1,5 +1,30 @@
 [
   {
+    "title": "Threads｜Muse 的 3D 島嶼空間：用設計專案方法打造個人沙盒",
+    "date": "2026-12-15",
+    "source": "Threads",
+    "author": "lanhua_liz",
+    "type": "case-study",
+    "topics": [
+      "AI Agent",
+      "Threads"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.threads.com/share/BAS8ksYy4Y",
+      "https://www.threads.com/@lanhua_liz/post/Dg8Z-edDSOI",
+      "https://www.threads.com/@lanhua_liz/post/Dg-IoQqjRWh",
+      "https://www.threads.com/@lanhua_liz/post/Dg-GHq-jSr4",
+      "https://muse.ai/"
+    ],
+    "excerpt": "作者以 Muse 將個人工具設計成有不同主題島嶼與黑貓的 3D 沙盒，並分享先定義視覺與功能、再分模組反覆修正的方法。",
+    "slug": "2026-12-15-threads-muse-3d-islands-design",
+    "html": "articles/2026-12-15-threads-muse-3d-islands-design.html",
+    "markdown": "source-articles/2026-12-15-threads-muse-3d-islands-design.md"
+  },
+  {
     "title": "Muse 串接 NotebookLM：非官方 notebooklm-py 與帳號安全",
     "date": "2026-12-15",
     "source": "Facebook",
