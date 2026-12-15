@@ -510,9 +510,12 @@
       "https://www.threads.com/share/BAZwnqIx6R",
       "https://www.threads.com/@tmparz/post/Dg174gBk6UJ",
       "https://github.com/rany2/edge-tts",
-      "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-support"
+      "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-support",
+      "https://www.threads.com/share/BA_cDG-ePz",
+      "https://www.threads.com/@taku.archive_/post/Dg7Hwb-kxtV",
+      "https://platform.minimax.io/docs/guides/models-intro"
     ],
-    "excerpt": "作者分享以提示詞建立可搜尋、分類及試聽的配音目錄，數量、口音、授權與實際功能仍需獨立核實。",
+    "excerpt": "作者分享以提示詞建立可搜尋、分類及試聽的配音目錄，數量、口音、授權與實際功能仍需獨立核實。 補充 Taku 的 Muse、MiniMax 語音克隆影片案例（未完整檢視）。",
     "slug": "2026-12-12-threads-muse-voice-catalog",
     "html": "articles/2026-12-12-threads-muse-voice-catalog.html",
     "markdown": "articles/2026/12/2026-12-12-threads-muse-voice-catalog.md"
