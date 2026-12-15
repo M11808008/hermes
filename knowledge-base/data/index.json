@@ -1,5 +1,32 @@
 [
   {
+    "title": "Muse 串接 LINE 與 Google 試算表：發包管控和提醒案例",
+    "date": "2026-12-15",
+    "source": "Threads",
+    "author": "iiiris_chinchin",
+    "type": "social-post",
+    "topics": [
+      "Threads",
+      "AI Agent",
+      "LINE",
+      "工作自動化"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.threads.com/share/BAafNzL4Aq",
+      "https://www.threads.com/@iiiris_chinchin/post/Dg7haAaGZ4v",
+      "https://developers.line.biz/en/docs/messaging-api/receiving-messages/",
+      "https://developers.line.biz/en/docs/messaging-api/sending-messages/",
+      "https://developers.google.com/workspace/sheets/api/guides/values"
+    ],
+    "excerpt": "Threads Dg7haAaGZ4v 作者分享使用 Muse 串 LINE 官方帳號及 Google 雲端，備份訊息、更新發包管控表與排程提醒；實作結果尚未獨立驗證。",
+    "slug": "2026-12-15-threads-muse-line-procurement",
+    "html": "articles/2026-12-15-threads-muse-line-procurement.html",
+    "markdown": "source-articles/2026-12-15-threads-muse-line-procurement.md"
+  },
+  {
     "title": "Google Authenticator 換手機｜同步、QR 轉移與帳號救援查核",
     "date": "2026-12-15",
     "source": "Threads / Google 帳戶說明",
