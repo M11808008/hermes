@@ -1,5 +1,31 @@
 [
   {
+    "title": "Threads｜Muse 影片搭配 Seed Audio 1.5 中文配音：創作者案例與查核",
+    "date": "2026-12-15",
+    "source": "Threads / ByteDance Seed",
+    "author": "Eason Chan (@nick1688a)",
+    "type": "case-study",
+    "topics": [
+      "Threads",
+      "AI video",
+      "AI audio",
+      "Seed Audio 1.5",
+      "Muse"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.threads.com/share/BCSwL1_pXq",
+      "https://www.threads.com/@nick1688a/post/Dg9ttB0GaVr",
+      "https://seed.bytedance.com/en/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production"
+    ],
+    "excerpt": "作者分享先以 Muse 生成影片，再用 Seed Audio 1.5 進行中文配音的案例；自然程度為作者主觀感受，並非獨立測試結論。",
+    "slug": "2026-12-15-threads-nick1688a-muse-seed-audio-dubbing",
+    "html": "articles/2026-12-15-threads-nick1688a-muse-seed-audio-dubbing.html",
+    "markdown": "source-articles/2026-12-15-threads-nick1688a-muse-seed-audio-dubbing.md"
+  },
+  {
     "title": "Threads｜Muse 的 3D 島嶼空間：用設計專案方法打造個人沙盒",
     "date": "2026-12-15",
     "source": "Threads",
