@@ -1,3 +1,15 @@
+---
+title: "Muse 串接 NotebookLM：非官方 notebooklm-py 與帳號安全"
+date: "2026-12-15"
+source: "Facebook"
+author: "一人公司研究所"
+type: "social-post"
+topics: ["Facebook", "AI Agent"]
+importance: "medium"
+status: "archived"
+links: ["https://www.facebook.com/share/1HeGC3YrmL/?mibextid=wwXIfr", "https://www.facebook.com/photo.php?fbid=122128556397270258&set=a.122106160011270258&type=3&mibextid=wwXIfr&rdid=nTP2yTvYawaJfhN2&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1HeGC3YrmL%2F%3Fmibextid%3DwwXIfr#", "https://github.com/teng-lin/notebooklm-py", "https://pypi.org/project/notebooklm-py/", "https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/", "https://support.google.com/gemininotebook/answer/16213268?hl=en"]
+---
+
 # 一句話摘要
 
 一人公司研究所分享以 Muse 和非官方 notebooklm-py 將來源生成音訊、簡報等內容；帳號工作階段風險高，生成內容仍需核對原始資料。
