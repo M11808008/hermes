@@ -1,5 +1,36 @@
 [
   {
+    "title": "Facebook Reel｜AI 搜尋能見度：站長工具與流量追蹤",
+    "date": "2026-12-16",
+    "source": "Facebook / 官方文件",
+    "author": "10xboost AndyLin",
+    "type": "case-study",
+    "topics": [
+      "Facebook",
+      "SEO",
+      "AI 搜尋",
+      "Google",
+      "Analytics"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.facebook.com/share/v/1YyhDNp66D/",
+      "https://www.facebook.com/reel/1154063724265810",
+      "https://x.com/robj3d3/status/2132097496675725350",
+      "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights",
+      "https://blogs.bing.com/webmaster/2026/10/introducing-topics-portfolio-beta-in-ai-performance/",
+      "https://clarity.microsoft.com/blog/branded-non-branded-queries/",
+      "https://support.google.com/analytics/answer/13051316?hl=en",
+      "https://chatgpt.com/business-hub"
+    ],
+    "excerpt": "10xboost AndyLin 整理 AI 搜尋曝光追蹤工具；Google、Bing、Clarity 與 GA4 官方文件支持部分功能，但數據定義、開通條件與各平台涵蓋範圍不同。",
+    "slug": "2026-12-16-facebook-andy-ai-search-visibility",
+    "html": "articles/2026-12-16-facebook-andy-ai-search-visibility.html",
+    "markdown": "source-articles/2026-12-16-facebook-andy-ai-search-visibility.md"
+  },
+  {
     "title": "Threads｜NB3 Pixel Character Craft：像素角色與動畫精靈圖工作流",
     "date": "2026-12-15",
     "source": "Threads / GitHub",
