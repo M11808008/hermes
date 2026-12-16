@@ -545,9 +545,11 @@
       "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
       "https://developers.openai.com/api/docs/guides/tools-video-understanding",
       "https://www.facebook.com/share/r/1FZt878YsR/",
-      "https://www.facebook.com/reel/2219319392015078"
+      "https://www.facebook.com/reel/2219319392015078",
+      "https://www.threads.com/share/_oTXIWITb",
+      "https://www.threads.com/@cheer_cheung_/post/Dg_ssYjAHiu"
     ],
-    "excerpt": "作者展示運動影片特效；官方模型輸出文字，個案生成工具與追蹤精度未核實。 補充 Abby Reel 十種應用、官方能力界線與提示詞未取得。",
+    "excerpt": "作者展示運動影片特效；官方模型輸出文字，個案生成工具與追蹤精度未核實。 補充 Abby Reel 十種應用、官方能力界線與提示詞未取得。 補充 Cheer 動態工作室流程，原始作者尚待查核。",
     "slug": "2026-12-13-threads-prompt-case-gpt-63-astra-sports-video",
     "html": "articles/2026-12-13-threads-prompt-case-gpt-63-astra-sports-video.html",
     "markdown": "source-articles/2026-12-13-threads-prompt-case-gpt-63-astra-sports-video.md"

@@ -9,6 +9,8 @@ links:
   - https://www.threads.com/@prompt_case/post/Dg2eR8GJQ1-
   - https://www.facebook.com/share/r/1FZt878YsR/
   - https://www.facebook.com/reel/2219319392015078
+  - https://www.threads.com/share/_oTXIWITb
+  - https://www.threads.com/@cheer_cheung_/post/Dg_ssYjAHiu
   - https://developers.openai.com/api/docs/models/gpt-6.3-astra
   - https://developers.openai.com/api/docs/guides/tools-video-understanding
 ---
@@ -42,3 +44,14 @@ links:
 [OpenAI 官方模型文件](https://developers.openai.com/api/docs/models/gpt-6.3-astra)列出 GPT-6.3 Astra，API ID 為 gpt-6.3-astra；API 文件列文字、圖片、音訊輸入、文字輸出，影片理解透過工具。這不能證明 Reel 中各案例的實際模型、工作流程、可重現性，亦不能將影片生成歸為模型原生輸出；ChatGPT 與 API 的方案和費用也不能混同。
 
 畫面抽樣不等於完整觀看或逐格安全審查；確認音軌存在，但未人工聆聽或取得可靠逐字稿。影片含人物及第三方畫面，本次未公開鏡像。未登入、留言、安裝、呼叫 API 或實測任何案例。查核日期：2026-12-14。
+
+
+## 2026-12-16 補充：Cheer 動態工作室流程
+
+[使用者分享連結](https://www.threads.com/share/_oTXIWITb)解析至 [@cheer_cheung_ 的 Threads 貼文](https://www.threads.com/@cheer_cheung_/post/Dg_ssYjAHiu)。貼文聲稱 OpenAI 設計主管公開以 GPT 6.3 Astra 製作動態影片的提示詞；發文者為林悅己 Cheer，但這不等於其為所述原作者。此次未能找到可核實的主管姓名、一手發布連結或完整原始英文提示詞，因此不將主管身分或提示詞歸屬當成已證實。
+
+貼文四張圖是中文整理：先準備 Codex、模型設定、ffmpeg 與授權素材；再以分鏡和三組風格靜幀供人選擇，逐鏡分工、渲染與檢查，最後合併、依時間檢視、限次修正並交付不同畫幅。圖中亦提及成本、上限和停下來徵詢的時機。以上為圖片內容摘要，不是經核對的完整逐字提示詞；圖像辨識可能有誤，具體步驟請以原貼文為準。圖文也不能證明這個工作流程確已成功執行。
+
+[OpenAI 模型文件](https://developers.openai.com/api/docs/models/gpt-6.3-astra)列出 GPT-6.3 Astra（API ID：gpt-6.3-astra）；文字輸出及外部工具的區別，見上方官方查核。模型名稱存在不代表已驗證貼文所稱作者、Codex 可用性、定價、影片品質或成本。實際定價、配額、工具與平台功能以使用時官方文件與帳戶設定為準。
+
+查核日期：2026-12-16。搜尋引擎部分阻擋、原始出處未找到；圖片版權及再公開授權未確認，因此僅連回原帖，未公開鏡像。未安裝或設定 Codex、呼叫 API、渲染影片或驗證效果；有成本、素材授權、刪除與發布等動作須事先由使用者確認。
