@@ -1,5 +1,27 @@
 [
   {
+    "title": "Threads｜Muse 我的書架：圖片中的完整書架與閱讀分析提示詞",
+    "date": "2026-12-16",
+    "source": "Threads",
+    "author": "clara.fyc",
+    "type": "case-study",
+    "topics": [
+      "AI Agent",
+      "Threads"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.threads.com/share/Bqpv5tvWGV",
+      "https://www.threads.com/@clara.fyc/post/Dg_pYG7EWkw"
+    ],
+    "excerpt": "clara.fyc 分享用 Muse 建立書架及閱讀分析的案例，並以兩張圖片展示同一份「我的书架」提示詞。",
+    "slug": "2026-12-16-threads-clara-muse-bookshelf",
+    "html": "articles/2026-12-16-threads-clara-muse-bookshelf.html",
+    "markdown": "source-articles/2026-12-16-threads-clara-muse-bookshelf.md"
+  },
+  {
     "title": "Facebook Reel｜AI 搜尋能見度：站長工具與流量追蹤",
     "date": "2026-12-16",
     "source": "Facebook / 官方文件",
