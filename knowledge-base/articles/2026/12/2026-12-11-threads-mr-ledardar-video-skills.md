@@ -1,6 +1,7 @@
 # 三款影片技能：mr.ledardar 的另一則推薦（2026-12-11）
 
 原始分享：https://www.threads.com/share/BBoLyp-LI3
+2026-12-16 新分享（同一主帖）：https://www.threads.com/share/BAYpZ2E-Nt
 固定網址：https://www.threads.com/@mr.ledardar/post/DgyphjgDfOS
 作者續文：https://www.threads.com/@mr.ledardar/post/Dgyph_PDTb8 、 https://www.threads.com/@mr.ledardar/post/DgypikrjZDI
 
