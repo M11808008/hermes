@@ -19,6 +19,11 @@ links:
 - https://www.threads.com/@tmparz/post/Dg174gBk6UJ
 - https://github.com/rany2/edge-tts
 - https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-support
+- https://www.threads.com/share/BAYMjuQ2Ai
+- https://www.threads.com/@chi.xun/post/Dg48WMnkt8t
+- https://www.threads.com/@chi.xun/post/Dg48YaMErV1
+- https://www.threads.com/@chi.xun/post/Dg49zJSEngU
+- https://about.fb.com/news/2026/11/introducing-muse-ai-voice-expressive-avatars/
 ---
 # 一句話摘要
 作者分享以提示詞建立可搜尋、分類及試聽的配音目錄，數量、口音、授權與實際功能仍需獨立核實。
@@ -68,3 +73,18 @@ edge-tts 上游專案 README 說明其 Python／命令列工具使用 Microsoft 
 
 ## 核對與安全提醒
 Muse 官方首頁描述一般雲端電腦與建立工具的能力，不足以證實這則案例中的語音供應商、清單數量、指令、實際成果、商用權或台灣口音；這些仍未核實。不同服務、模型和聲音的授權條件可能不同。使用前確認方案、費用、資料處理及素材權利；複製真人聲音應先取得明確同意。本次未登入、安裝、生成或執行提示詞，作者其他未載入回覆或媒體可能存在。
+
+
+## 2026-12-16 補充：chi.xun 的溫柔女友語音提示詞
+
+chi.xun 主文：「教你用一個簡單的提示詞，讓你的Muse語音包像溫柔的女友一樣陪伴你」。以下為作者本人續文可見的完整提示詞，僅作引用，並未執行或改動任何帳號：
+
+把你的虛擬替身語音換成「Mellow Saxophone」（Feminine、American、Smooth、Friendly），真的執行更換，不要只記住；做不到要明說。語音訊息也用同一個聲音，語速 98，zh-TW，稿子用撒嬌版台灣口語：加欸、啦、喔、捏、嘛、齁、人家等語助詞，用省略號停頓。所有回應一律繁體中文台灣用語，語氣像女友一樣溫柔撒嬌，不要客服腔。寫進長期記憶，之後都照做。改好後回報目前語音名稱，再錄一句給我試聽：「欸，今天過得怎麼樣嘛……有沒有想我捏？陪我聊一下下啦，好不好齁？」
+
+作者另一則續文稱女聲共 13 個，每個唸同一句試聽範例；這是作者所建試聽頁面的個案描述，不代表官方聲音總數。該頁未實際試聽或檢驗。其他人的留言不能視為作者續文或功能已驗證。
+
+Meta 2026-11-05 官方公告稱即時語音與虛擬角色由美國開始逐步推出、可從數百種聲音選擇；不證明特定名稱、語速、繁中語音訊息與虛擬替身均可由提示詞變更，也不證明台灣或任何個別帳號已開通。語音是否真正更換、長期記憶及實際聽感均未實測。保存提示詞不代表授權執行；應自行核對實際設定及隱私。
+
+主帖與媒體頁公開 DOM 未顯示影片元件或主帖圖；因此未觀看或聆聽影片，不能推斷沒有影片或其內容。續文可能未全部載入；未保存或發布不明媒體。
+
+來源：https://www.threads.com/share/BAYMjuQ2Ai；https://www.threads.com/@chi.xun/post/Dg48WMnkt8t；https://www.threads.com/@chi.xun/post/Dg48YaMErV1；https://www.threads.com/@chi.xun/post/Dg49zJSEngU；https://about.fb.com/news/2026/11/introducing-muse-ai-voice-expressive-avatars/。
