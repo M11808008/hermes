@@ -1,5 +1,29 @@
 [
   {
+    "title": "Threads｜Irodori-TTS 日語語音合成與 Muse 串接說法查核",
+    "date": "2026-12-18",
+    "source": "Threads",
+    "author": "firecat_studio",
+    "type": "social-post",
+    "topics": [
+      "Threads"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.threads.com/share/GpNzNFib6",
+      "https://www.threads.com/@firecat_studio/post/DhCQ_x5CU1L",
+      "https://github.com/Aratako/Irodori-TTS",
+      "https://huggingface.co/Aratako/Irodori-TTS-v5-Small",
+      "https://github.com/Aratako/Irodori-TTS/blob/main/docs/inference.md"
+    ],
+    "excerpt": "日語為主，繁中與 Muse 串接未獲官方證實；模型卡另列明確同意與反誤導限制。",
+    "slug": "2026-12-18-threads-irodori-tts",
+    "html": "articles/2026-12-18-threads-irodori-tts.html",
+    "markdown": "source-articles/2026-12-18-threads-irodori-tts.md"
+  },
+  {
     "title": "Threads｜Apple One 每月 195 元優惠查核：先確認方案與權益",
     "date": "2026-12-17",
     "source": "Threads",
