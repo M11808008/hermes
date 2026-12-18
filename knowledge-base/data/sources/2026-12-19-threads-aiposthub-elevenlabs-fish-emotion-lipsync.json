@@ -1,0 +1,27 @@
+{
+  "checked_at": "2026-12-19T02:27:20.910807+08:00",
+  "share": "https://www.threads.com/share/Gnwc6eN3s",
+  "canonical": "https://www.threads.com/@aiposthub/post/DhGWw3YmHp_",
+  "official_sources": [
+    "https://elevenlabs.io/docs/creative-platform/voices/voice-cloning",
+    "https://elevenlabs.io/docs/best-practices/prompting/eleven-v3",
+    "https://elevenlabs.io/pricing",
+    "https://docs.fish.audio/features/voice-cloning",
+    "https://docs.fish.audio/developer-guide/core-features/emotions",
+    "https://docs.fish.audio/developer-guide/models-pricing/models/s3-pro",
+    "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits"
+  ],
+  "author_claim": "ElevenLabs and Fish Audio clone own voice with emotion tags and reference audio plus body prompts for precise lip sync",
+  "limitations": [
+    "Threads login wall; only public main post metadata",
+    "no replies, post images or video obtained or viewed",
+    "og:image is account avatar, not tutorial image; no asset saved",
+    "lip sync tool and performance unknown",
+    "no sign-up trial audio upload generation or cloning"
+  ],
+  "related": [
+    "2026-09-06-facebook-s-ai-lab-claude-fish-audio-voice-clone",
+    "2026-07-29-threads-daizicheng8-fish-audio-s21-pro-voice-api",
+    "2026-09-13-substack-meta-muse-agent-cloud-computer"
+  ]
+}
