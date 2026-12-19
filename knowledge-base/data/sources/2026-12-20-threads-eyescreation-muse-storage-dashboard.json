@@ -1,0 +1,15 @@
+{
+  "checked_at": "2026-12-20T00:13:03+08:00",
+  "share": "https://www.threads.com/share/F_nnMi6WH",
+  "main": "https://www.threads.com/@eyescreation.tw/post/DhIVi_1ExvQ",
+  "related_official": "https://ai.meta.com/muse/",
+  "author_claims": "Muse 免費 150 GB、檔案存放及用量中控台；完整指令放在第一則留言。",
+  "limitations": [
+    "登入遮罩限制更多回覆，未取得作者所說第一則留言的完整提示詞",
+    "原帖未明確連結產品官網，無法僅憑名稱確認與 Meta Muse 為同一產品",
+    "所查官方頁未證實 150 GB、保存期限、token 額度或重置規則，亦未證實中控台可讀真實帳戶數據",
+    "原帖畫面含帳戶用量資訊，不轉載圖片",
+    "未登入、猜測或執行提示詞，亦未實測中控台"
+  ],
+  "dedup": "以貼文 ID、分享 ID、作者帳號查詢本次歸檔庫及公開索引，未見匹配；不涵蓋未索引內容。"
+}
