@@ -1,5 +1,28 @@
 [
   {
+    "title": "Facebook｜家長以 Claude 協助經營三個 YouTube 頻道：經驗與查核",
+    "date": "2026-12-20",
+    "source": "Facebook",
+    "author": "朱小信",
+    "type": "social-post",
+    "topics": [
+      "Facebook"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.facebook.com/share/p/1A4rhhWBrD/?mibextid=wwXIfr",
+      "https://www.facebook.com/groups/1317626560441303/permalink/1473629791507645/",
+      "https://support.google.com/youtube/answer/1311392?hl=zh-Hant",
+      "https://developers.google.com/youtube/v3/determine_quota_cost"
+    ],
+    "excerpt": "公開社團作者自述 Claude 輔助經營三個頻道；收益、產量未獨立證實，另核對 YouTube 營利政策與 API 配額。",
+    "slug": "2026-12-20-facebook-claude-three-youtube-channels",
+    "html": "articles/2026-12-20-facebook-claude-three-youtube-channels.html",
+    "markdown": "source-articles/2026-12-20-facebook-claude-three-youtube-channels.md"
+  },
+  {
     "title": "Facebook｜Muse 照片主播氣象播報：公開貼文與查核限制",
     "date": "2026-12-20",
     "source": "Facebook",
