@@ -15,9 +15,12 @@
       "https://www.threads.com/share/FpKjBNIhs",
       "https://www.threads.com/@gauravkhulway/post/DhI5E85DoV9",
       "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
-      "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/blob/main/GETTING_STARTED.md"
+      "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/blob/main/GETTING_STARTED.md",
+      "https://www.threads.com/share/M3B6Hu5HQ",
+      "https://www.threads.com/@paultkchan/post/DhG0gzfE-Zc",
+      "https://github.com/meta-models/muse-inference"
     ],
-    "excerpt": "查核 30B 開放權重、32GB 量化條件、Apache 2.0 與本地 API；未下載或實測。",
+    "excerpt": "查核 Qwen 評測、muse-inference、1M 與 24/32GB 限制；未下載或實測。",
     "slug": "2026-12-20-threads-gauravkhulway-muse-glimmer-1-5",
     "html": "articles/2026-12-20-threads-gauravkhulway-muse-glimmer-1-5.html",
     "markdown": "source-articles/2026-12-20-threads-gauravkhulway-muse-glimmer-1-5.md"
