@@ -1,5 +1,30 @@
 [
   {
+    "title": "胡嘉璽分享 ego lite：供 AI Agent 使用的瀏覽器",
+    "date": "2026-12-20",
+    "source": "Facebook",
+    "author": "胡嘉璽",
+    "type": "social-post",
+    "topics": [
+      "AI Agent",
+      "瀏覽器自動化",
+      "資安"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.facebook.com/share/p/19LHbAs2Z3/?mibextid=wwXIfr",
+      "https://www.facebook.com/story.php?story_fbid=122198394068977113&id=61579313407097",
+      "https://github.com/citrolabs/ego-lite",
+      "https://lite.ego.app/document/"
+    ],
+    "excerpt": "整理 ego lite 背景 Space、瀏覽器自動化與登入資料風險，核對官方資訊；未安裝、登入或實測。",
+    "slug": "2026-12-20-facebook-hu-jiaxi-ego-lite",
+    "html": "articles/2026-12-20-facebook-hu-jiaxi-ego-lite.html",
+    "markdown": "source-articles/2026-12-20-facebook-hu-jiaxi-ego-lite.md"
+  },
+  {
     "title": "Threads｜Claude 接 Higgsfield 生成 Muse Video 2：官方連接器、費用與隱私查核",
     "date": "2026-12-20",
     "source": "Threads",
