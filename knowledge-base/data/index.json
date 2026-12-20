@@ -1,5 +1,34 @@
 [
   {
+    "title": "Threads｜Google GNM Head：參數化 3D 人頭與商用授權查核",
+    "date": "2026-12-21",
+    "source": "Threads",
+    "author": "easyanythinghk / Google",
+    "type": "social-post",
+    "topics": [
+      "3D",
+      "Google",
+      "開源",
+      "數位人",
+      "Threads"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.threads.com/@easyanythinghk/post/DhKbWnfAJQy",
+      "https://www.threads.com/share/GDrO95J5-",
+      "https://github.com/google/GNM",
+      "https://huggingface.co/google/gnm-v4",
+      "https://arxiv.org/abs/2607.23687",
+      "https://google.github.io/GNM/"
+    ],
+    "excerpt": "查核 Google 參數化 3D 人頭、原帖可見性、論文、程式與模型權重商用授權；未安裝或執行模型。",
+    "slug": "2026-12-21-threads-google-gnm-head",
+    "html": "articles/2026-12-21-threads-google-gnm-head.html",
+    "markdown": "source-articles/2026-12-21-threads-google-gnm-head.md"
+  },
+  {
     "title": "Facebook｜Muse 雲端辦公室：多代理協作構想與查核限制",
     "date": "2026-12-21",
     "source": "Facebook",
