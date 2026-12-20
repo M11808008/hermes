@@ -1,5 +1,27 @@
 [
   {
+    "title": "Threads｜Meta Muse Realtime Voice API：語音、價格與背景工具查核",
+    "date": "2026-12-20",
+    "source": "Threads",
+    "author": "dragoncloud_bay",
+    "type": "social-post",
+    "topics": [
+      "Threads"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.threads.com/share/F_LLpJ_6h",
+      "https://www.threads.com/@dragoncloud_bay/post/DhJZ8HaD1Xj",
+      "https://ai.meta.com/muse/"
+    ],
+    "excerpt": "作者稱 200 多聲音、11 語言及約每分鐘 2 美分；官方 API 規格、中文與地區未能核實。",
+    "slug": "2026-12-20-threads-dragoncloud-meta-realtime-voice",
+    "html": "articles/2026-12-20-threads-dragoncloud-meta-realtime-voice.html",
+    "markdown": "source-articles/2026-12-20-threads-dragoncloud-meta-realtime-voice.md"
+  },
+  {
     "title": "Threads｜Meta Muse Glimmer 1.5 30B：32GB 本地運行與授權查核",
     "date": "2026-12-20",
     "source": "Threads",
