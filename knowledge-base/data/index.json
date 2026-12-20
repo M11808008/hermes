@@ -23701,9 +23701,11 @@
       "https://x.com/Av1dlive/status/2070507527213871594",
       "https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f",
       "https://github.com/Ar9av/obsidian-wiki",
-      "https://github.com/ekadetov/llm-wiki"
+      "https://github.com/ekadetov/llm-wiki",
+      "https://www.youtube.com/watch?v=FGy-J626Rnc",
+      "https://youtu.be/FGy-J626Rnc?si=EF-So1pei8hleIHj"
     ],
-    "excerpt": "LLM Wiki 的核心是：raw sources 保留原始資料、wiki pages 存放 AI 編輯後的知識條目、CLAUDE.md / AGENTS.md 定義維護規則，讓個人知識不再停留在一次性聊天，而能長期累積。",
+    "excerpt": "LLM Wiki 的核心是：raw sources 保留原始資料、wiki pages 存放 AI 編輯後的知識條目、CLAUDE.md / AGENTS.md 定義維護規則，讓個人知識不再停留在一次性聊天，而能長期累積。 補充令狐 Codex + Obsidian 影片 FGy-J626Rnc。",
     "slug": "2026-06-25-karpathy-llm-wiki-obsidian-claude-code-second-brain",
     "html": "articles/2026-06-25-karpathy-llm-wiki-obsidian-claude-code-second-brain.html",
     "markdown": "articles/2026/06/2026-06-25-karpathy-llm-wiki-obsidian-claude-code-second-brain.md"
