@@ -1,5 +1,30 @@
 [
   {
+    "title": "Threads｜Claude 接 Higgsfield 生成 Muse Video 2：官方連接器、費用與隱私查核",
+    "date": "2026-12-20",
+    "source": "Threads",
+    "author": "gptsavyy",
+    "type": "social-post",
+    "topics": [
+      "Threads"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.threads.com/share/DtEL-yQYr",
+      "https://www.threads.com/@gptsavyy/post/DhKCyeiidO7",
+      "https://higgsfield.ai/mcp?tab=claude",
+      "https://higgsfield.ai/meta-muse/video-2",
+      "https://higgsfield.ai/pricing.md",
+      "https://higgsfield.ai/privacy-policy"
+    ],
+    "excerpt": "官方公布 Claude MCP 端點；核對 Muse Video 2、MCP 不適用免費或無限生成及隱私風險，未登入實測。",
+    "slug": "2026-12-20-threads-gptsavyy-claude-higgsfield-muse-video-2",
+    "html": "articles/2026-12-20-threads-gptsavyy-claude-higgsfield-muse-video-2.html",
+    "markdown": "source-articles/2026-12-20-threads-gptsavyy-claude-higgsfield-muse-video-2.md"
+  },
+  {
     "title": "Threads｜路易吉洋樓 2 HD：LM2 Recomp 原生 PC 版功能、限制與風險",
     "date": "2026-12-20",
     "source": "Threads",
