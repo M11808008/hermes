@@ -1,5 +1,28 @@
 [
   {
+    "title": "Facebook｜Muse 照片主播氣象播報：公開貼文與查核限制",
+    "date": "2026-12-20",
+    "source": "Facebook",
+    "author": "吳駿毅",
+    "type": "social-post",
+    "topics": [
+      "Facebook"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.facebook.com/share/p/16VmJzAoomK/?mibextid=wwXIfr",
+      "https://www.facebook.com/groups/muse.ai.taiwan/permalink/2086929468669035/",
+      "https://muse.ai/",
+      "https://opendata.cwa.gov.tw/"
+    ],
+    "excerpt": "公開社團照片主播氣象程式的原帖、指令與官方查核；圖片未轉載，影片與功能未驗證。",
+    "slug": "2026-12-20-facebook-muse-photo-weather-broadcast",
+    "html": "articles/2026-12-20-facebook-muse-photo-weather-broadcast.html",
+    "markdown": "source-articles/2026-12-20-facebook-muse-photo-weather-broadcast.md"
+  },
+  {
     "title": "胡嘉璽分享 ego lite：供 AI Agent 使用的瀏覽器",
     "date": "2026-12-20",
     "source": "Facebook",
