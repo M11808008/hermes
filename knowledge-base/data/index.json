@@ -12559,13 +12559,14 @@
     "importance": "medium",
     "status": "archived",
     "links": [
+      "https://blake.com.tw/blog/post/yipin-qiao-chu-2612",
       "https://blake.com.tw/blog/post/yipin-qiao-chu",
-      "https://blake.com.tw/blog/post/yipin-qiao-chu"
+      "https://www.google.com/maps/search/一品巧廚+士林"
     ],
-    "excerpt": "《一品巧廚》是天母德行東路上一間外觀低調、像家庭餐館的江浙料理小館，重點收藏菜色是排骨菜飯與砂鍋獅子頭，適合放進天母／芝山站美食口袋名單。",
+    "excerpt": "2026-12-20 食記：排骨菜飯、砂鍋獅子頭等八道菜，價格及營業資訊須以店家現況為準。",
     "slug": "2026-08-13-blake-yipin-qiao-chu-tianmu-jiangzhe-food",
     "html": "articles/2026-08-13-blake-yipin-qiao-chu-tianmu-jiangzhe-food.html",
-    "markdown": "articles/2026/08/2026-08-13-blake-yipin-qiao-chu-tianmu-jiangzhe-food.md"
+    "markdown": "source-articles/2026-08-13-blake-yipin-qiao-chu-tianmu-jiangzhe-food.md"
   },
   {
     "title": "數位時代｜Gemini 學習地圖：39 篇 Notebooks、Spark、Workspace 實測教學",
