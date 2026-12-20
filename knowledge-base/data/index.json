@@ -1,5 +1,28 @@
 [
   {
+    "title": "Threads｜Google Flow 第三方 CLI：42 工具、帳戶安全與免費額度查核",
+    "date": "2026-12-20",
+    "source": "Threads",
+    "author": "prompt_case",
+    "type": "social-post",
+    "topics": [
+      "Threads"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.threads.com/share/ERgSP7731",
+      "https://www.threads.com/@prompt_case/post/DhCQiiJDdtO",
+      "https://github.com/Toolsai/Google-Flow-CLI",
+      "https://support.google.com/flow/answer/16526234?hl=en"
+    ],
+    "excerpt": "第三方工具宣稱支援 42 款 Flow 工具；檢視非官方身份、帳戶風險、API 與點數限制。",
+    "slug": "2026-12-20-threads-prompt-case-google-flow-cli",
+    "html": "articles/2026-12-20-threads-prompt-case-google-flow-cli.html",
+    "markdown": "source-articles/2026-12-20-threads-prompt-case-google-flow-cli.md"
+  },
+  {
     "title": "Threads｜Muse 儲存空間與用量中控台：作者說法及查核限制",
     "date": "2026-12-20",
     "source": "Threads",
