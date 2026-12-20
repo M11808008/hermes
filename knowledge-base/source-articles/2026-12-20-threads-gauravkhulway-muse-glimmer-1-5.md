@@ -6,7 +6,7 @@ author: gauravkhulway
 type: social-post
 topics: [Threads]
 original-url: https://www.threads.com/share/FpKjBNIhs
-links: [https://www.threads.com/@gauravkhulway/post/DhI5E85DoV9, https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B, https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/blob/main/GETTING_STARTED.md, https://www.threads.com/share/M3B6Hu5HQ, https://www.threads.com/@paultkchan/post/DhG0gzfE-Zc, https://github.com/meta-models/muse-inference]
+links: [https://www.threads.com/@gauravkhulway/post/DhI5E85DoV9, https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B, https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/blob/main/GETTING_STARTED.md, https://www.threads.com/share/M3B6Hu5HQ, https://www.threads.com/@paultkchan/post/DhG0gzfE-Zc, https://github.com/meta-models/muse-inference, https://www.threads.com/share/BrRZFD7Fcc, https://www.threads.com/@paultkchan/post/DhJpzfWI4d9, https://ollama.com/library/muse-glimmer-1.5, https://github.com/ollama/ollama/releases/tag/v0.40.25]
 ---
 
 ## 原帖與查核範圍
@@ -46,6 +46,18 @@ links: [https://www.threads.com/@gauravkhulway/post/DhI5E85DoV9, https://hugging
 [官方引擎 README](https://github.com/meta-models/muse-inference)說明可提供本地 HTTP API、工具呼叫和 coding agent 整合，包括 OpenCode；但 agent 必須先安裝，三行快速啟動也預設環境和相容硬體已備妥，並包含下載權重，並非無條件一鍵即用。README 要求 Apple Silicon 的 macOS 26.2 以上，或有 NVIDIA／受 ROCm 10.0 支援 AMD GPU 的 Linux，以及 Python 3.11 以上，Linux GPU 驅動還有其他條件。模型卡描述推測解碼與可選 DFlash-2 drafter；是否啟用及能否加速依版本、模型與工作負載而定，不能保證加速幅度。
 
 模型本身接受圖片與影片不代表所有引擎預設都開啟：官方 README 說 Apple Silicon 和 CUDA 的預設 checkpoint 僅文字，圖片須選 text-vision 變體；影片範例使用支援影片的 Glimmer 1.5 MLX artifact。工具鏈、版本與影像限制應以官方文件為準。模型卡的 1M+ 是模型宣稱的上下文能力，不代表所有引擎、量化或 24GB／32GB 硬體可用完整 1M；KV cache、視覺 token、併發都會增加記憶體占用。「至少 24GB VRAM 或 32GB 統一記憶體才跑得順」並非官方普遍最低門檻或流暢保證，實際需要依配置與速度目標量測。
+
+## 補充：paultkchan 的 Ollama 與官方引擎比較（2026-12-20）
+
+[分享連結](https://www.threads.com/share/BrRZFD7Fcc)導向 [paultkchan 測試貼文](https://www.threads.com/@paultkchan/post/DhJpzfWI4d9)。同一模型主題已存在，故補充而非新建重複條目。作者表示在 M4 Max 上比較：coding 任務 Ollama 生成速度快約 25–40%，低推理約 100、高推理近 80 tok/s；另一個 SVG 任務 Ollama 輸出 token 多約兩三成，可能反而延長總耗時。作者稱高推理圖細節較豐富，Ollama 載入後約 21–22 GB、比官方引擎多約 4 GB。這些均是單一作者、特定設定的觀察與主觀評價，非獨立重現或普遍保證；文章未充分交代全部測試設定、樣本及統計，不能外推。高 tok/s 不等於更短等待時間，也不能單以一張圖評估品質。
+
+![paultkchan 原帖比較 Ollama 的 medium 與 high SVG 結果及設定](../assets/images/threads-DhJpzfWI4d9.jpg)
+
+上圖是該帖公開圖片，非官方引擎對照圖；版權屬原權利人。圖上標示 Ollama 的 muse-glimmer-1.5，medium 為 4,758 completion tokens、總耗時 67.546 秒，high 為 10,758 tokens、171.788 秒；兩者 max_tokens 分別 6,000 和 12,000，且 prompt cache 分別為 0 與 149 tokens。圖示均為完成的 SVG；兩種設定、輸出長度及快取不同，不構成受控品質實驗。圖註說 Ollama usage 未另列 reasoning tokens；這是該次畫面所見，不應泛化為所有版本永遠沒有此功能。
+
+[Meta 官方模型卡](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B)確認模型名稱 Muse Glimmer 1.5 30B；[Ollama 官方模型頁](https://ollama.com/library/muse-glimmer-1.5)的識別名稱是 muse-glimmer-1.5；[Meta 官方引擎](https://github.com/meta-models/muse-inference)名稱是 muse-inference；[Ollama v0.40.25 發行頁](https://github.com/ollama/ollama/releases/tag/v0.40.25)確認該版本存在，並不能證明作者確實使用了該版本或效能結果正確。MLX runner 與版本屬作者測試敘述，本次未執行驗證。記憶體占用、tokens/s 和品質會受量化、推理設定、快取、工作負載及引擎版本影響。
+
+未登入頁面可讀到主帖及一則其他用戶回覆，另顯示相關舊帖；登入遮罩限制瀏覽，無法確認是否還有未顯示的作者續文或其他圖片，因此不宣稱完整讀遍整串。未下載模型、未安裝或執行模型。
 
 ## 查重與安全邊界
 
