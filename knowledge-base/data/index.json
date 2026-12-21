@@ -1,5 +1,30 @@
 [
   {
+    "title": "LINE → Orca → Muse：AI Factory 實作、Webhook 與資料安全查核",
+    "date": "2026-12-21",
+    "source": "Facebook / TaylorShiehUSI",
+    "author": "貼文作者未確認",
+    "type": "resource",
+    "topics": [
+      "AI Agent",
+      "LINE",
+      "MCP",
+      "隱私",
+      "自動化"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.facebook.com/groups/aigctw/permalink/3515980151919205/",
+      "https://github.com/TaylorShiehUSI/ai-factory-line-orca-thsr"
+    ],
+    "excerpt": "查核貼文可見範圍、作者的 LINE／GAS／Muse 資料流與 webhook 驗簽、Drive 分享及隱私；未安裝或串接。",
+    "slug": "2026-12-21-facebook-line-orca-muse-mcp",
+    "html": "articles/2026-12-21-facebook-line-orca-muse-mcp.html",
+    "markdown": "source-articles/2026-12-21-facebook-line-orca-muse-mcp.md"
+  },
+  {
     "title": "Muse.AI SNS PrivateAssistant：LINE／WeChat 訊息助理的權限與隱私",
     "date": "2026-12-21",
     "source": "Morris Lu / TigerAI",
