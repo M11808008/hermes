@@ -1,5 +1,30 @@
 [
   {
+    "title": "亨利溫 Claude 照片影片整理工具：公開資訊與檔案安全",
+    "date": "2026-12-22",
+    "source": "Facebook",
+    "author": "亨利溫",
+    "type": "resource",
+    "topics": [
+      "Claude",
+      "照片整理",
+      "隱私",
+      "檔案安全"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.facebook.com/share/r/19H79bniC3/?mibextid=wwXIfr",
+      "https://www.facebook.com/henry.wenzh/videos/1771780317844065/",
+      "https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data"
+    ],
+    "excerpt": "作者宣稱用 Claude 分類照片影片，完整教學須透過 LINE 領取；未看完整影片，資料流與檔案權限未確認。",
+    "slug": "2026-12-22-henry-wen-claude-photo-video-organizer",
+    "html": "articles/2026-12-22-henry-wen-claude-photo-video-organizer.html",
+    "markdown": "source-articles/2026-12-22-henry-wen-claude-photo-video-organizer.md"
+  },
+  {
     "title": "Muse Spaces 3D Agent 房子：視覺管理與同步限制",
     "date": "2026-12-21",
     "source": "Threads",
