@@ -1,5 +1,38 @@
 [
   {
+    "title": "Muse AI Generator 圖像與影片提示詞庫：使用、授權與隱私",
+    "date": "2026-12-21",
+    "source": "Muse AI Generator",
+    "author": "Muse AI Generator",
+    "type": "resource",
+    "topics": [
+      "AI",
+      "提示詞",
+      "圖像生成",
+      "影片生成"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.museaigen.com/zh/gallery",
+      "https://github.com/museaigen/awesome-muse-prompts",
+      "https://github.com/museaigen/awesome-muse-prompts/blob/main/LICENSE",
+      "https://www.museaigen.com/zh/pricing",
+      "https://www.museaigen.com/zh/privacy",
+      "https://www.museaigen.com/zh/gallery/chaka-salt-lake-fpv-red-train-chase",
+      "https://x.com/DenboLeahy39518/status/2133460939139891622",
+      "https://www.museaigen.com/zh/gallery/swiss-snowy-night-drive-pov",
+      "https://x.com/sandmrk/status/2132688464944795998",
+      "https://www.museaigen.com/zh/gallery/evening-bedroom-japanese-ccd-retro-portrait",
+      "https://x.com/zuohao144/status/2132565940298764450/history"
+    ],
+    "excerpt": "第三方提示詞庫免登入可查案例；收錄三則完整提示詞，核對來源、MIT、價格與隱私。",
+    "slug": "2026-12-21-museaigen-prompt-gallery",
+    "html": "articles/2026-12-21-museaigen-prompt-gallery.html",
+    "markdown": "source-articles/2026-12-21-museaigen-prompt-gallery.md"
+  },
+  {
     "title": "Las Vegas Strip 免費停車：Threads 原帖與 Treasure Island 官方條件",
     "date": "2026-12-21",
     "source": "Threads / ldchi.yolo",
