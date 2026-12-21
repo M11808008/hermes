@@ -1,5 +1,31 @@
 [
   {
+    "title": "Muse.AI SNS PrivateAssistant：LINE／WeChat 訊息助理的權限與隱私",
+    "date": "2026-12-21",
+    "source": "Morris Lu / TigerAI",
+    "author": "Morris Lu / TigerAI",
+    "type": "resource",
+    "topics": [
+      "AI",
+      "LINE",
+      "WeChat",
+      "隱私",
+      "自動化"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://morrislu-taipei.github.io/Muse.AI-SNS-PrivateAssistant/",
+      "https://github.com/MorrisLu-Taipei/Muse.AI-SNS-PrivateAssistant",
+      "https://github.com/MorrisLu-Taipei/Muse.AI-SNS-PrivateAssistant/blob/62d4add6b7584613de250f47e1e9f97883516d64/LICENSE"
+    ],
+    "excerpt": "靜態閱讀公開文件與部分原始碼：Windows UI 自動化、四級權限、雲端分析、保存矛盾與自訂授權；未安裝或連接帳號。",
+    "slug": "2026-12-21-muse-sns-privateassistant",
+    "html": "articles/2026-12-21-muse-sns-privateassistant.html",
+    "markdown": "source-articles/2026-12-21-muse-sns-privateassistant.md"
+  },
+  {
     "title": "Muse AI Generator 圖像與影片提示詞庫：使用、授權與隱私",
     "date": "2026-12-21",
     "source": "Muse AI Generator",
