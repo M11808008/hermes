@@ -6,7 +6,7 @@ author: gauravkhulway
 type: social-post
 topics: [Threads]
 original-url: https://www.threads.com/share/FpKjBNIhs
-links: [https://www.threads.com/@gauravkhulway/post/DhI5E85DoV9, https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B, https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/blob/main/GETTING_STARTED.md, https://www.threads.com/share/M3B6Hu5HQ, https://www.threads.com/@paultkchan/post/DhG0gzfE-Zc, https://github.com/meta-models/muse-inference, https://www.threads.com/share/BrRZFD7Fcc, https://www.threads.com/@paultkchan/post/DhJpzfWI4d9, https://ollama.com/library/muse-glimmer-1.5, https://github.com/ollama/ollama/releases/tag/v0.40.25]
+links: [https://www.threads.com/@gauravkhulway/post/DhI5E85DoV9, https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B, https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/blob/main/GETTING_STARTED.md, https://www.threads.com/share/M3B6Hu5HQ, https://www.threads.com/@paultkchan/post/DhG0gzfE-Zc, https://github.com/meta-models/muse-inference, https://www.threads.com/share/BrRZFD7Fcc, https://www.threads.com/@paultkchan/post/DhJpzfWI4d9, https://ollama.com/library/muse-glimmer-1.5, https://github.com/ollama/ollama/releases/tag/v0.40.25, https://www.threads.com/share/FZ2-q55d4, https://www.threads.com/@lazy_automation_bot/post/DhMEOFdj9aD, https://www.youtube.com/watch?v=Dq2AO0RrYPc, https://huggingface.co/Qwen/Qwen4-35B-A3B, https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF, https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF]
 ---
 
 ## 原帖與查核範圍
@@ -58,6 +58,26 @@ links: [https://www.threads.com/@gauravkhulway/post/DhI5E85DoV9, https://hugging
 [Meta 官方模型卡](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B)確認模型名稱 Muse Glimmer 1.5 30B；[Ollama 官方模型頁](https://ollama.com/library/muse-glimmer-1.5)的識別名稱是 muse-glimmer-1.5；[Meta 官方引擎](https://github.com/meta-models/muse-inference)名稱是 muse-inference；[Ollama v0.40.25 發行頁](https://github.com/ollama/ollama/releases/tag/v0.40.25)確認該版本存在，並不能證明作者確實使用了該版本或效能結果正確。MLX runner 與版本屬作者測試敘述，本次未執行驗證。記憶體占用、tokens/s 和品質會受量化、推理設定、快取、工作負載及引擎版本影響。
 
 未登入頁面可讀到主帖及一則其他用戶回覆，另顯示相關舊帖；登入遮罩限制瀏覽，無法確認是否還有未顯示的作者續文或其他圖片，因此不宣稱完整讀遍整串。未下載模型、未安裝或執行模型。
+
+## 補充：WorldofAI 比較 Qwen4（2026-12-21）
+
+[分享連結](https://www.threads.com/share/FZ2-q55d4)導向 [lazy_automation_bot 貼文](https://www.threads.com/@lazy_automation_bot/post/DhMEOFdj9aD)，引用 [WorldofAI 的 25 分鐘影片](https://www.youtube.com/watch?v=Dq2AO0RrYPc)。貼文聲稱 Glimmer 在各種 AI 和 coding 評測更準確可靠、Qwen 較快、Glimmer 檔案更小且能在單張消費級 GPU 流暢執行；這是貼文概括，不是普遍結論。同主題已存在，故補入而非另建條目。
+
+![WorldofAI 原影片縮圖，Muse Glimmer 與 Qwen 比較](../assets/images/youtube-Dq2AO0RrYPc.jpg)
+
+圖為影片公開縮圖，非測試數據，版權屬原權利人。影片說明揭露 Firecrawl 贊助與推廣內容；作者使用 RTX 4090、64 GB RAM 和 llama.cpp，Glimmer 為 UD-Q4_K_XL，Qwen 為 UD-IQ4_XS 並將 n-gram 表映射至 CPU 記憶體。作者表示 Qwen 在基準短解碼約快 2.7 倍，數字為三次短解碼中位數；兩種量化和記憶體配置並不相同，不能當所有硬體、長上下文、總完成時間或品質的結論。說明稱部分未完成作品增加輸出額度重跑，也以兩者 UD-IQ4_XS、top-k 20 重複 planner 測試；未獨立重跑。影片章節涵蓋網頁生成、排程、工具、長上下文與程式修復，單一影片的示例不能證明全面更可靠。生成速度高不保證整體任務完成較快。
+
+### 官方模型架構與授權
+
+[Meta 模型卡](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B)列 Glimmer 約 29.6B（含視覺編碼器）、dense causal Transformer；[Qwen 官方模型卡](https://huggingface.co/Qwen/Qwen4-35B-A3B)列 35B、每 token 啟用 3B 的 MoE，另有 20B n-gram embedding 與 2B MTP，256 experts、每次 8 個 routed 加 1 個 shared。不能以啟用 3B 當作全部權重或記憶體大小。兩份模型卡均標 Apache 2.0；散布仍須遵守授權、版權與 NOTICE 等條件，並分別查閱適用政策，不能直接推論所有第三方量化檔或服務授權一致。
+
+### 容量與 benchmark 的邊界
+
+依第三方 Unsloth 模型庫檔案中繼資料：[Glimmer UD-Q4_K_XL](https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF)主檔約 15.69 GB；[Qwen UD-IQ4_XS](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF)兩片合計約 32.04 GB（十進位）。這是影片所列不同量化格式的主權重檔案大小比較，不是同量化公平比較，也不是 VRAM 峰值；是否另需視覺投影器、drafter、KV cache、暫存、CPU offload 視設定而定，12GB 或 24GB 單卡能否跑、速度是否流暢不能一概保證。Qwen n-gram 放 CPU 的配置更不能稱全部放入單張 GPU。
+
+Meta 模型卡特定 xhigh 評測中 DeepSWE v1.1 為 Glimmer 74.1、Qwen 63.0；AA-Omniscience v1.1 則分別 -5.9、2.0，Qwen 較高，故「各項均勝」不成立。這是 Meta 所報數據，評測流程、框架、量化、提示和任務不同均可能影響結果，並非獨立重現或所有場景的品質保證。
+
+未登入 Threads 時可取得公開主帖摘要，但無法保證讀到完整串文。YouTube 頁面可取得標題、時長、說明及測試註記，英文自動字幕軌存在，但字幕端點回傳空內容，因此沒有聲稱逐字核對完整影片。未下載、安裝或執行模型。
 
 ## 查重與安全邊界
 

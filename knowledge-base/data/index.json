@@ -262,9 +262,15 @@
       "https://www.threads.com/share/BrRZFD7Fcc",
       "https://www.threads.com/@paultkchan/post/DhJpzfWI4d9",
       "https://ollama.com/library/muse-glimmer-1.5",
-      "https://github.com/ollama/ollama/releases/tag/v0.40.25"
+      "https://github.com/ollama/ollama/releases/tag/v0.40.25",
+      "https://www.threads.com/share/FZ2-q55d4",
+      "https://www.threads.com/@lazy_automation_bot/post/DhMEOFdj9aD",
+      "https://www.youtube.com/watch?v=Dq2AO0RrYPc",
+      "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
+      "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
     ],
-    "excerpt": "補充 Ollama 與官方引擎的作者測試，查核模型版本與效能限制；未實測。",
+    "excerpt": "補充 WorldofAI 與 Qwen4 比較：架構、授權、量化檔案及測試限制。",
     "slug": "2026-12-20-threads-gauravkhulway-muse-glimmer-1-5",
     "html": "articles/2026-12-20-threads-gauravkhulway-muse-glimmer-1-5.html",
     "markdown": "source-articles/2026-12-20-threads-gauravkhulway-muse-glimmer-1-5.md"
