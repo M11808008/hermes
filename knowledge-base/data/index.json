@@ -1,5 +1,31 @@
 [
   {
+    "title": "Muse Spaces 3D Agent 房子：視覺管理與同步限制",
+    "date": "2026-12-21",
+    "source": "Threads",
+    "author": "chaos_yi",
+    "type": "inspiration",
+    "topics": [
+      "AI",
+      "Agent",
+      "Muse",
+      "視覺化"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.threads.com/share/FV5Y6HcRM",
+      "https://www.threads.com/@chaos_yi/post/DhMdrzFj9tE",
+      "https://about.fb.com/news/2026/11/introducing-spaces-customize-muse-app/",
+      "https://muse.ai/privacy"
+    ],
+    "excerpt": "作者以 Three.js 場景呈現副對話 Agent；可見續文提供搭建方向，未公開完整提示詞或原始碼。",
+    "slug": "2026-12-21-threads-chaos-muse-agent-house",
+    "html": "articles/2026-12-21-threads-chaos-muse-agent-house.html",
+    "markdown": "source-articles/2026-12-21-threads-chaos-muse-agent-house.md"
+  },
+  {
     "title": "LINE → Orca → Muse：AI Factory 實作、Webhook 與資料安全查核",
     "date": "2026-12-21",
     "source": "Facebook / TaylorShiehUSI",
