@@ -512,9 +512,14 @@
       "https://www.youtube.com/watch?v=Dq2AO0RrYPc",
       "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
-      "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
+      "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "https://www.threads.com/share/EOqDvRqzU",
+      "https://www.threads.com/@la.zy9080/post/DhP-uPcj2kE",
+      "https://www.youtube.com/watch?v=pa_dnCWw1IA",
+      "https://gaojilingjuli.top/posts/windows-muse-glimmer-1-5-30b-locmodel-3d-a3507df4/",
+      "https://locmodel.com/"
     ],
-    "excerpt": "補充 WorldofAI 與 Qwen4 比較：架構、授權、量化檔案及測試限制。",
+    "excerpt": "補充 Windows LocModel 社群模型、3D 案例、硬體與安全查核。",
     "slug": "2026-12-20-threads-gauravkhulway-muse-glimmer-1-5",
     "html": "articles/2026-12-20-threads-gauravkhulway-muse-glimmer-1-5.html",
     "markdown": "source-articles/2026-12-20-threads-gauravkhulway-muse-glimmer-1-5.md"

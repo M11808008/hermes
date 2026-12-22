@@ -6,7 +6,7 @@ author: gauravkhulway
 type: social-post
 topics: [Threads]
 original-url: https://www.threads.com/share/FpKjBNIhs
-links: [https://www.threads.com/@gauravkhulway/post/DhI5E85DoV9, https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B, https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/blob/main/GETTING_STARTED.md, https://www.threads.com/share/M3B6Hu5HQ, https://www.threads.com/@paultkchan/post/DhG0gzfE-Zc, https://github.com/meta-models/muse-inference, https://www.threads.com/share/BrRZFD7Fcc, https://www.threads.com/@paultkchan/post/DhJpzfWI4d9, https://ollama.com/library/muse-glimmer-1.5, https://github.com/ollama/ollama/releases/tag/v0.40.25, https://www.threads.com/share/FZ2-q55d4, https://www.threads.com/@lazy_automation_bot/post/DhMEOFdj9aD, https://www.youtube.com/watch?v=Dq2AO0RrYPc, https://huggingface.co/Qwen/Qwen4-35B-A3B, https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF, https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF]
+links: [https://www.threads.com/@gauravkhulway/post/DhI5E85DoV9, https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B, https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/blob/main/GETTING_STARTED.md, https://www.threads.com/share/M3B6Hu5HQ, https://www.threads.com/@paultkchan/post/DhG0gzfE-Zc, https://github.com/meta-models/muse-inference, https://www.threads.com/share/BrRZFD7Fcc, https://www.threads.com/@paultkchan/post/DhJpzfWI4d9, https://ollama.com/library/muse-glimmer-1.5, https://github.com/ollama/ollama/releases/tag/v0.40.25, https://www.threads.com/share/FZ2-q55d4, https://www.threads.com/@lazy_automation_bot/post/DhMEOFdj9aD, https://www.youtube.com/watch?v=Dq2AO0RrYPc, https://huggingface.co/Qwen/Qwen4-35B-A3B, https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF, https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF, https://www.threads.com/share/EOqDvRqzU, https://www.threads.com/@la.zy9080/post/DhP-uPcj2kE, https://www.youtube.com/watch?v=pa_dnCWw1IA, https://gaojilingjuli.top/posts/windows-muse-glimmer-1-5-30b-locmodel-3d-a3507df4/, https://locmodel.com/]
 ---
 
 ## 原帖與查核範圍
@@ -78,6 +78,22 @@ links: [https://www.threads.com/@gauravkhulway/post/DhI5E85DoV9, https://hugging
 Meta 模型卡特定 xhigh 評測中 DeepSWE v1.1 為 Glimmer 74.1、Qwen 63.0；AA-Omniscience v1.1 則分別 -5.9、2.0，Qwen 較高，故「各項均勝」不成立。這是 Meta 所報數據，評測流程、框架、量化、提示和任務不同均可能影響結果，並非獨立重現或所有場景的品質保證。
 
 未登入 Threads 時可取得公開主帖摘要，但無法保證讀到完整串文。YouTube 頁面可取得標題、時長、說明及測試註記，英文自動字幕軌存在，但字幕端點回傳空內容，因此沒有聲稱逐字核對完整影片。未下載、安裝或執行模型。
+
+## 補充：Windows、LocModel 與社群修改版（2026-12-23）
+
+[分享連結](https://www.threads.com/share/EOqDvRqzU)指向 [la.zy9080 貼文](https://www.threads.com/@la.zy9080/post/DhP-uPcj2kE)，引用「搞机零距离」[影片](https://www.youtube.com/watch?v=pa_dnCWw1IA)（影片 ID：pa_dnCWw1IA，10 分 19 秒）。其標題提及 Windows、本機 LocModel、社群修改模型和 3D 互動網頁；這是同一模型家族的衍生案例，補在既有專題而不另建。
+
+![搞机零距离影片公開縮圖](../assets/images/youtube-pa_dnCWw1IA.jpg)
+
+縮圖為原影片公開圖片，版權屬原權利人，不是實測證據。YouTube 描述指向[作者文章](https://gaojilingjuli.top/posts/windows-muse-glimmer-1-5-30b-locmodel-3d-a3507df4/)，並包含 VPS 推廣連結；章節列出深海研究站、雨夜便利店與四缸引擎三個生成案例，均是作者展示，未獨立測試，不能推廣為品質或效能保證。
+
+**模型與工具要分開看。** [Meta 官方模型卡](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B)提供原版 1.5 30B；作者文章明言演示的是社群修改版，且明載完整 Hugging Face 倉庫名稱與網址「待補充」，因此無法核實其發布者、確切權重、修改方法、授權或完整性，不能把影片標題中的形容視為官方版本或安全性證明。[LocModel 網站](https://locmodel.com/)自述是本機模型管理介面，支援 Windows 並使用 llama.cpp 後端；它是第三方軟體，不是 Meta 官方推理引擎。產品的本地運行與隱私均屬廠商說法，不等於下載、更新、插件、模型、瀏覽器及所有流量必然離線；沒有審計程式或網路行為。
+
+**硬體數字是作者自述，不是最低門檻。** 作者文章列 Windows、RTX 2080 Ti、22 GB 顯存、19 GB 可用記憶體，Q4_K_M 檔案 16.94 GB。顯示卡型號及 22 GB 組合需更多證據釐清，無法確認是改裝卡、多卡、辨識或轉述問題；不可據此推算標準規格。檔案大小不等於執行所需峰值 VRAM，還取決於 KV cache、上下文、引擎與 CPU 卸載等；文章未提供可獨立重現之完整量測。原版官方指南的 BF16 約 59.6 GB，官方量化加視覺投影器約 17.4 GB 是磁碟檔大小，亦不等同社群檔案或執行峰值。
+
+**授權與安全。** 官方模型卡標 Apache 2.0，散布與修改須查 LICENSE、NOTICE 及適用政策；不能自動推定身分未明的衍生模型或 LocModel 的授權一致。優先核對官方來源、簽章與發布者；模型、執行程式、更新和第三方鏡像均有供應鏈風險。涉及本機 Agent、生成程式碼與網頁時，先審核程式碼，在隔離環境以最小權限測試，不要直接給予敏感資料、系統權限或開放網路；本節不提供移除防護的方法。
+
+**查核限制。** Threads 未登入時僅可見公開標題摘要，無法確認完整串文。YouTube 頁面確認影片 ID、標題、作者、時長、描述與章節；顯示中文及英文自動字幕軌，但實際請求均回傳空內容，未能逐字核對影片。文章與影片作者敘述未獨立重跑；未下載、安裝或執行任何模型或未知軟體。
 
 ## 查重與安全邊界
 
