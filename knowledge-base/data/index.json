@@ -1,5 +1,33 @@
 [
   {
+    "title": "Pi Roam 多人自架 Agent：開源授權、雲端流量與分享風險",
+    "date": "2026-12-23",
+    "source": "Threads / Earendil",
+    "author": "daypost_xiao",
+    "type": "resource",
+    "topics": [
+      "AI Agent",
+      "開源",
+      "隱私"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.threads.com/share/FdWzqhD5w",
+      "https://www.threads.com/@daypost_xiao/post/DhQS3dsj9Nb",
+      "https://pi.dev/roam",
+      "https://github.com/earendil-works/pi/tree/main/apps/roam",
+      "https://github.com/earendil-works/pi/blob/main/LICENSE",
+      "https://docs.earendil.com/pi/latest/roam",
+      "https://github.com/earendil-works/pi/blob/main/SECURITY.md"
+    ],
+    "excerpt": "核對 MIT、Alpha、版本、雲端模型與 Radius 計費、邀請權限及工具執行風險；未安裝或連接帳號。",
+    "slug": "2026-12-23-threads-pi-roam-agent",
+    "html": "articles/2026-12-23-threads-pi-roam-agent.html",
+    "markdown": "source-articles/2026-12-23-threads-pi-roam-agent.md"
+  },
+  {
     "title": "GPT 黑白時尚雜誌人像：臉部照片與完整提示詞",
     "date": "2026-12-23",
     "source": "Threads / GPT",
