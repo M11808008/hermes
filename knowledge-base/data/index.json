@@ -1,5 +1,34 @@
 [
   {
+    "title": "iPhone 捷徑 4–8：會員條碼、記帳與遠端尋機的條件和風險",
+    "date": "2026-12-22",
+    "source": "Threads / 大衛的觀察日記 / Apple",
+    "author": "cloudsea35 / David / Apple",
+    "type": "note",
+    "topics": [
+      "iOS",
+      "自動化",
+      "隱私",
+      "捷徑"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.threads.com/share/GpJpwYYW3",
+      "https://www.threads.com/@cloudsea35/post/DhPEhlRFE0g",
+      "https://wp.me/pdkGWf-3AW",
+      "https://support.apple.com/zh-tw/guide/shortcuts/apd65c67538a/ios",
+      "https://support.apple.com/zh-tw/guide/shortcuts/apdd711f9dff/ios",
+      "https://support.apple.com/zh-tw/guide/shortcuts/apde31e9638b/ios",
+      "https://support.apple.com/zh-tw/guide/shortcuts/apd602971e63/ios"
+    ],
+    "excerpt": "整理 Threads 與原始文章的五類捷徑，對照 Apple 官方觸發器，釐清付款、AI 建立與遠端拍照的限制。",
+    "slug": "2026-12-22-threads-cloudsea-iphone-shortcuts",
+    "html": "articles/2026-12-22-threads-cloudsea-iphone-shortcuts.html",
+    "markdown": "source-articles/2026-12-22-threads-cloudsea-iphone-shortcuts.md"
+  },
+  {
     "title": "Threads｜Muse iPhone 計時器與權限：個案、官方功能及安全界線",
     "date": "2026-12-22",
     "source": "Threads / Apple App Store",
