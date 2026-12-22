@@ -1,5 +1,30 @@
 [
   {
+    "title": "Muse Network 官方發表：個人代理跨帳號協作與隱私界線",
+    "date": "2026-12-22",
+    "source": "Threads / Muse Blog",
+    "author": "Muse / Tarek Sheasha",
+    "type": "news",
+    "topics": [
+      "AI",
+      "Agent",
+      "Muse",
+      "隱私"
+    ],
+    "use": [],
+    "importance": "high",
+    "status": "archived",
+    "links": [
+      "https://www.threads.com/share/IVbS8jfMt",
+      "https://www.threads.com/@muse/post/DhOGnqVJEZr",
+      "https://muse.ai/blog/how-we-built-muse-network"
+    ],
+    "excerpt": "Meta 宣布逐步推出 Muse Network，連結雙方代理協調事務；整理官方資格、分享規則、安全設計與可用性限制。",
+    "slug": "2026-12-22-muse-network-official-launch",
+    "html": "articles/2026-12-22-muse-network-official-launch.html",
+    "markdown": "source-articles/2026-12-22-muse-network-official-launch.md"
+  },
+  {
     "title": "亨利溫 Claude 照片影片整理工具：公開資訊與檔案安全",
     "date": "2026-12-22",
     "source": "Facebook",
