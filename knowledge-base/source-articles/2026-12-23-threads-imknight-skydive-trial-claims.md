@@ -4,7 +4,14 @@ date: 2026-12-23
 source: Threads / Knight Tan
 author: Knight Tan（@imknight）
 type: social-post
-topics: [AI Agent, ChatGPT, 電腦操作, 方案查核, 安全]
+topics:
+  - AI Agent
+  - ChatGPT
+  - 電腦操作
+  - 方案查核
+  - 安全
+original-url: https://www.threads.com/share/EGUdqhwx1
+canonical-url: https://www.threads.com/@imknight/post/DhLFVQGj-oI
 status: archived
 ---
 
