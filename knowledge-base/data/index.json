@@ -1,5 +1,34 @@
 [
   {
+    "title": "Nor Canvas｜Muse Video 2 提示詞庫：三個完整案例、來源與權利查核",
+    "date": "2026-12-23",
+    "source": "Nor Canvas / GitHub",
+    "author": "xianyu110",
+    "type": "resource",
+    "topics": [
+      "AI影片",
+      "提示詞",
+      "授權",
+      "隱私"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://norcanvas.com/prompts/category/muse-video-2",
+      "https://github.com/xianyu110/awesome-muse-video-2-prompts",
+      "https://norcanvas.com/pricing",
+      "https://norcanvas.com/privacy-policy",
+      "https://norcanvas.com/prompts/muse-video-2-020fa55faf",
+      "https://norcanvas.com/prompts/muse-video-2-022c4fbc84",
+      "https://norcanvas.com/prompts/muse-video-2-0357bda4e8"
+    ],
+    "excerpt": "實看田野、翡翠洞窟與冷光車庫完整提示詞及縮圖；區分第三方彙編、模型身分、權利及付費隱私。",
+    "slug": "2026-12-23-norcanvas-muse-video-2-prompts",
+    "html": "articles/2026-12-23-norcanvas-muse-video-2-prompts.html",
+    "markdown": "source-articles/2026-12-23-norcanvas-muse-video-2-prompts.md"
+  },
+  {
     "title": "Pi Roam 多人自架 Agent：開源授權、雲端流量與分享風險",
     "date": "2026-12-23",
     "source": "Threads / Earendil",
