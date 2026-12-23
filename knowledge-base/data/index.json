@@ -1043,6 +1043,29 @@
     "markdown": "source-articles/2026-12-18-threads-irodori-tts.md"
   },
   {
+    "title": "Threads｜Saxo LineBridge Windows LINE 橋接、限制與安全查核",
+    "date": "2026-12-18",
+    "source": "Threads",
+    "author": "chiachengh",
+    "type": "social-post",
+    "topics": [
+      "Threads"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.threads.com/share/BsVyz3d9N3",
+      "https://www.threads.com/@chiachengh/post/DhDIOZlE1Ja",
+      "https://github.com/Saxo0213/LineBridge",
+      "https://developers.line.biz/en/docs/messaging-api/overview/"
+    ],
+    "excerpt": "Windows LINE 無障礙介面的非官方 MCP 橋接：讀送訊息、權限與隱私風險；僅靜態查核，未安裝實測。",
+    "slug": "2026-12-18-threads-saxo-linebridge",
+    "html": "articles/2026-12-18-threads-saxo-linebridge.html",
+    "markdown": "articles/2026/12/2026-12-18-threads-saxo-linebridge.md"
+  },
+  {
     "title": "Threads｜Apple One 每月 195 元優惠查核：先確認方案與權益",
     "date": "2026-12-17",
     "source": "Threads",
