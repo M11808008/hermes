@@ -1,0 +1,11 @@
+{
+  "collected_at": "2026-12-23",
+  "share_url": "https://www.threads.com/share/GEr7psKcG",
+  "canonical_url": "https://www.threads.com/@prompt_case/post/DhRk94eDSce",
+  "author": "prompt_case",
+  "visible_post_text": "玩 Muse 新手把這個網站存起來，根本是 AI 界的萬能工具箱！\n\n開源倉庫 Awesome Muse Skills 目前一共收錄了 3,461 個 Skills（901 個原創、2,560 個精選開源匯入），涵蓋 31 大分類，從生活日常、職場效率、行銷創作、文件處理到寫程式與 AI 研發全包，完全免費而且有做過安全掃描。\n\n新手進去不用慌，先看入門：getting-started-with-muse-skills，5 分鐘搞懂 Skill 怎麼玩。\n\n使用方式連電腦小白都能上手，打開線上搜尋目錄，複製想要的SKILL URL，貼進 Muse 對話框請它安裝就完工了。以後就算換去用 Claude Code、Codex，同一套檔案照樣通用。\n\n網站連結放留言區，建議先收藏起來慢慢挖。",
+  "author_comment_url": "https://github.com/aicodedecode/awesome-muse-skills",
+  "repository_snapshot": "https://github.com/aicodedecode/awesome-muse-skills/tree/89322dd",
+  "limitations": "可見主文與作者留言；未完整讀取留言或觀看附帶影片。未安裝、執行、稽核。配圖為自製示意。",
+  "related_archive": "https://m11808008.github.io/hermes/knowledge-base/articles/2026-12-08-threads-josec-muse-video-skills.html"
+}

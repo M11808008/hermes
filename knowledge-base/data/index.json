@@ -1,5 +1,31 @@
 [
   {
+    "title": "Awesome Muse Skills 社群技能目錄：Threads 推薦與安全查核",
+    "date": "2026-12-23",
+    "source": "Threads",
+    "author": "prompt_case",
+    "type": "social-post",
+    "topics": [
+      "Meta Muse",
+      "AI Agent",
+      "GitHub"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.threads.com/share/GEr7psKcG",
+      "https://www.threads.com/@prompt_case/post/DhRk94eDSce",
+      "https://github.com/aicodedecode/awesome-muse-skills",
+      "https://aicodedecode.github.io/awesome-muse-skills/",
+      "https://m11808008.github.io/hermes/knowledge-base/articles/2026-12-08-threads-josec-muse-video-skills.html"
+    ],
+    "excerpt": "Threads 推薦社群技能目錄，數量隨版本變化；安全掃描是專案自述，安裝前應審查技能與權限。 ![自製示意圖，非原帖圖片](../assets/source-images/2026-12-23-awesome-muse-skills-diagram.svg \"自製示意圖，非原帖圖片\")",
+    "slug": "2026-12-23-threads-promptcase-awesome-muse-skills",
+    "html": "articles/2026-12-23-threads-promptcase-awesome-muse-skills.html",
+    "markdown": "articles/2026/12/2026-12-23-threads-promptcase-awesome-muse-skills.md"
+  },
+  {
     "title": "Threads｜Skydive 試用與方案傳聞：原帖內容及待查事項",
     "date": "2026-12-23",
     "source": "Threads / Knight Tan",
