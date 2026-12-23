@@ -1,5 +1,57 @@
 [
   {
+    "title": "酉吳｜Google Antigravity 行動版：原帖與官方文件查核",
+    "date": "2026-12-23",
+    "source": "Threads / Google Antigravity",
+    "author": "shane.htc",
+    "type": "tutorial",
+    "topics": [
+      "AI代理",
+      "Google",
+      "行動應用",
+      "遠端控制"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.threads.com/@shane.htc/post/DhPiJNIkk1U",
+      "https://www.threads.com/share/DuvLBELg0",
+      "https://antigravity.google/docs/mobile/overview/",
+      "https://antigravity.google/docs/faq/"
+    ],
+    "excerpt": "核對 Threads 原帖與官方行動版文件：雲端代理、遠端控制、裝置與地區限制，以及語音輸入與即時語音差異。",
+    "slug": "2026-12-23-threads-shane-google-antigravity-mobile",
+    "html": "articles/2026-12-23-threads-shane-google-antigravity-mobile.html",
+    "markdown": "source-articles/2026-12-23-threads-shane-google-antigravity-mobile.md"
+  },
+  {
+    "title": "Micky Yang｜坐在立體中文字上的人像：提示詞與小樣本比較",
+    "date": "2026-12-23",
+    "source": "Threads",
+    "author": "Micky Yang",
+    "type": "tutorial",
+    "topics": [
+      "AI影像",
+      "提示詞",
+      "人像",
+      "文字"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.threads.com/share/N-GtSuF4L",
+      "https://www.threads.com/@yangmicky/post/DhQRgjJk0Cm",
+      "https://flow.google.com/about",
+      "https://developers.openai.com/codex/"
+    ],
+    "excerpt": "整理原帖完整提示詞、Codex 與 Google Flow 的個人測試、錯字補救及肖像隱私。",
+    "slug": "2026-12-23-threads-yangmicky-3d-character-portrait",
+    "html": "articles/2026-12-23-threads-yangmicky-3d-character-portrait.html",
+    "markdown": "source-articles/2026-12-23-threads-yangmicky-3d-character-portrait.md"
+  },
+  {
     "title": "Threads 經營六圖查核｜回覆、推薦與 Meta 官方數據",
     "date": "2026-12-22",
     "source": "Threads / Meta",
