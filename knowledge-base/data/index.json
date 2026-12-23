@@ -1,5 +1,26 @@
 [
   {
+    "title": "Threads｜Hermes 手機 App：官方來源、遠端連線與費用邊界",
+    "date": "2026-12-23",
+    "source": "Threads / Elvis Huang",
+    "author": "Elvis Huang（@elvisy.t.huang）",
+    "type": "social-post",
+    "topics": [
+      "Hermes Agent"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.threads.com/share/F-hRoI5PP",
+      "https://www.threads.com/@elvisy.t.huang/post/DhC6f5jEz73"
+    ],
+    "excerpt": "Threads 作者介紹 Hermes 手機 App；官方文件和商店可確認產品存在，但模型位置、遠端網路及費用須按實際設定區分，不能一概說成全程本地或完全免費。",
+    "slug": "2026-12-23-threads-elvis-hermes-mobile-factcheck",
+    "html": "articles/2026-12-23-threads-elvis-hermes-mobile-factcheck.html",
+    "markdown": "source-articles/2026-12-23-threads-elvis-hermes-mobile-factcheck.md"
+  },
+  {
     "title": "Threads｜Muse 共用工作空間：可見提示詞與權限界線",
     "date": "2026-12-23",
     "source": "Threads",
