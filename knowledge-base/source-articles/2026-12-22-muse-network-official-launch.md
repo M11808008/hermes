@@ -4,7 +4,11 @@ date: 2026-12-22
 source: Threads / Muse Blog
 author: Muse / Tarek Sheasha
 type: news
-topics: AI, Agent, Muse, 隱私
+topics:
+  - AI
+  - Agent
+  - Muse
+  - 隱私
 ---
 
 ![Muse 官方文章首圖：兩個 Muse 在書桌前合作](../assets/muse-network-official-hero.jpg)
