@@ -98,6 +98,31 @@
     "html": "articles/2026-12-24-facebook-muse-momo-console.html"
   },
   {
+    "title": "Meta 帳號安全：陌生串聯貼文與官方文件查核",
+    "date": "2026-12-08",
+    "source": "Threads",
+    "author": "feathered.days",
+    "type": "social-post",
+    "topics": [
+      "Meta",
+      "帳號安全"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.threads.com/share/BAKXKztqI3",
+      "https://www.threads.com/@feathered.days/post/DgoNbDNEiGA",
+      "https://www.facebook.com/help/213446087365127",
+      "https://www.facebook.com/help/148233965247823",
+      "https://www.facebook.com/hacked"
+    ],
+    "excerpt": "## 貼文與查核範圍 @feathered.days 的公開貼文提醒檢查陌生登入裝置及串聯帳號，並稱有網友遭陌生帳號串聯、花數小時取回控制權。這是作者轉述，個案與成因未獨立證實，不能推論所有帳號均遭入侵。貼文提及五張圖卡；本次查閱公開文字與官方文件，未重新檢視圖卡，亦不使用或發布圖片。留言與可能的續文未完整取得。 ##",
+    "slug": "2026-12-08-threads-feathered-meta-security-check",
+    "html": "articles/2026-12-08-threads-feathered-meta-security-check.html",
+    "markdown": "articles/2026/12/2026-12-08-threads-feathered-meta-security-check.md"
+  },
+  {
     "title": "Threads｜Muse AI 短片 skill：照片、Google Flow 與費用界線",
     "date": "2026-11-14",
     "source": "Threads",

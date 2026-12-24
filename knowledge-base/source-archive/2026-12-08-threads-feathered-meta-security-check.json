@@ -1,0 +1,16 @@
+{
+  "canonical_url": "https://www.threads.com/@feathered.days/post/DgoNbDNEiGA",
+  "original_url": "https://www.threads.com/share/BAKXKztqI3",
+  "official_sources": [
+    "https://www.facebook.com/help/213446087365127",
+    "https://www.facebook.com/help/148233965247823",
+    "https://www.facebook.com/hacked"
+  ],
+  "checked_at": "2026-12-24",
+  "limitations": [
+    "貼文僅依可見公開文字；本次未重看圖卡及未完整取得留言",
+    "未登入或實測帳號、設定或復原流程",
+    "復原入口 HTTP 200 不等於完成流程"
+  ],
+  "images_published": false
+}
