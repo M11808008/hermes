@@ -1,5 +1,30 @@
 [
   {
+    "title": "Threads｜藍眼睛實驗室：Muse 的 GitHub Skills 清單與審查提示詞",
+    "date": "2026-12-25",
+    "source": "https://www.threads.com/share/BpcXABy2QA",
+    "author": "藍眼睛實驗室（blueeyes.lab）",
+    "type": "article",
+    "topics": [
+      "AI學習雷達",
+      "Agent Skills",
+      "AI安全"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.threads.com/@blueeyes.lab/post/DhUazSXknB4",
+      "https://www.threads.com/share/BpcXABy2QA",
+      "https://www.threads.com/@blueeyes.lab/post/DhUazSXknB4",
+      "https://agentskills.io/home"
+    ],
+    "excerpt": "作者分享 31 個 GitHub 專案和技能審查提示詞；六圖已核對，功能與安全性未實測。來源貼文 ID：DhUazSXknB4。",
+    "slug": "threads-blueeyes-muse-skills-DhUazSXknB4",
+    "html": "articles/threads-blueeyes-muse-skills-DhUazSXknB4.html",
+    "markdown": "articles/2026/12/threads-blueeyes-muse-skills-DhUazSXknB4.md"
+  },
+  {
     "title": "Threads｜Hermes Agent v1.1：影片、跨機器與雲端移轉查核",
     "date": "2026-12-24",
     "source": "Threads",
