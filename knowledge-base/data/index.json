@@ -1,5 +1,29 @@
 [
   {
+    "title": "Threads｜SHINO 分享日語語音 Skill 與 irodori-cpu 查核",
+    "date": "2026-12-13",
+    "source": "Threads",
+    "author": "tokami1919",
+    "type": "social-post",
+    "topics": [
+      "AI Agent",
+      "Meta Muse"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.threads.com/share/GkZ79oVyL",
+      "https://www.threads.com/@tokami1919/post/Dg3FOVJExZB",
+      "https://github.com/shino369/kyoten-skills/blob/main/skills/creative/japanese-tts/SKILL.md",
+      "https://github.com/nyosegawa/irodori-cpu"
+    ],
+    "excerpt": "SHINO 分享日語語音 Skill 與 CPU 執行環境；授權、硬體與 Muse 串接需分別查核。貼文 ID：Dg3FOVJExZB。",
+    "slug": "threads-shino-japanese-tts-Dg3FOVJExZB",
+    "html": "articles/threads-shino-japanese-tts-Dg3FOVJExZB.html",
+    "markdown": "source-articles/threads-shino-japanese-tts-Dg3FOVJExZB.md"
+  },
+  {
     "title": "Threads｜Muse 自動收集用法的學習空間：作者案例與查核",
     "date": "2026-12-12",
     "source": "Threads",
