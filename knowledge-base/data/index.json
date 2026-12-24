@@ -1,5 +1,30 @@
 [
   {
+    "title": "Facebook｜MOMO CONSOLE：Muse 空間總覽與安全邊界",
+    "date": "2026-12-24",
+    "source": "Facebook",
+    "author": "林俊銘",
+    "type": "social-post",
+    "topics": [
+      "Facebook",
+      "Muse",
+      "Spaces",
+      "隱私安全"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.facebook.com/groups/1031031590084493/posts/1588413057679674/",
+      "https://www.facebook.com/groups/1031031590084493/posts/1588413057679674/?comment_id=1588416607679319",
+      "https://about.fb.com/news/2026/11/introducing-spaces-customize-muse-app/",
+      "https://muse.ai/privacy"
+    ],
+    "excerpt": "林俊銘的 MOMO 空間分類主控台構想；提示詞為未逐字核對的手工轉錄，功能與安全性未實測。",
+    "slug": "2026-12-24-facebook-muse-momo-console",
+    "html": "articles/2026-12-24-facebook-muse-momo-console.html"
+  },
+  {
     "title": "Threads｜Muse AI 短片 skill：照片、Google Flow 與費用界線",
     "date": "2026-11-14",
     "source": "Threads",
