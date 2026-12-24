@@ -558,9 +558,11 @@
     "status": "archived",
     "links": [
       "https://www.facebook.com/groups/aigctw/permalink/3515980151919205/",
-      "https://github.com/TaylorShiehUSI/ai-factory-line-orca-thsr"
+      "https://github.com/TaylorShiehUSI/ai-factory-line-orca-thsr",
+      "https://www.facebook.com/share/p/1BF3FtBtL9/",
+      "https://www.facebook.com/permalink.php?story_fbid=pfbid02sQTr8tyzpgihWMfn1NLT6aDEjEAk5YGkBXPUVZmEaPbggUM8QsBdPMv8mBkhPBwil&id=61579313407097"
     ],
-    "excerpt": "查核貼文可見範圍、作者的 LINE／GAS／Muse 資料流與 webhook 驗簽、Drive 分享及隱私；未安裝或串接。",
+    "excerpt": "查核貼文可見範圍、作者的 LINE／GAS／Muse 資料流與 webhook 驗簽、Drive 分享及隱私；未安裝或串接。 補充胡嘉璽的 Orca Cloud／LINE 群組自動化與官方限制。",
     "slug": "2026-12-21-facebook-line-orca-muse-mcp",
     "html": "articles/2026-12-21-facebook-line-orca-muse-mcp.html",
     "markdown": "source-articles/2026-12-21-facebook-line-orca-muse-mcp.md"
