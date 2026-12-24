@@ -9,6 +9,19 @@ topics:
   - Agent
   - Muse
   - 隱私
+links:
+  - https://www.threads.com/share/IVbS8jfMt
+  - https://www.threads.com/@muse/post/DhOGnqVJEZr
+  - https://muse.ai/blog/how-we-built-muse-network
+  - https://www.threads.com/share/Fpz0JR0mX
+  - https://www.threads.com/@ryan4559/post/DhPyAdQicMy
+  - https://www.facebook.com/help/943858526073065/
+  - https://www.threads.com/share/EIeV0Iv3C
+  - https://www.threads.com/@createaware/post/DhSCqW4oJmO
+  - https://www.threads.com/@createaware/post/DhSCr3oIMBi
+  - https://www.threads.com/share/H6lD0jFsO
+  - https://www.threads.com/@takosun2014/post/DhSyd5fGTmE
+summary: Meta 宣布逐步推出 Muse Network，連結雙方代理協調事務；整理官方資格、分享規則、安全設計與可用性限制。 另收錄 createaware 團隊連結提示詞與安全界線。
 ---
 
 ![Muse 官方文章首圖：兩個 Muse 在書桌前合作](../assets/muse-network-official-hero.jpg)
