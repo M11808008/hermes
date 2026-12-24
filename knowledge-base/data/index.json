@@ -1,5 +1,31 @@
 [
   {
+    "title": "Threads｜Hermes Agent v1.1：影片、跨機器與雲端移轉查核",
+    "date": "2026-12-24",
+    "source": "Threads",
+    "author": "AI郵報 (@aiposthub)",
+    "type": "social-post",
+    "topics": [
+      "Threads",
+      "Hermes Agent"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.threads.com/share/D3_WypxgC",
+      "https://www.threads.com/@aiposthub/post/DhVUfOqEXKP",
+      "https://www.threads.com/@aiposthub/post/DhVVgaIFBt5",
+      "https://www.threads.com/@aiposthub/post/DhVVg_QlNfw",
+      "https://x.com/NousResearch/status/2135839714569867529",
+      "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.0"
+    ],
+    "excerpt": "AI郵報分享 Hermes Agent 的影片展示，提及影片、跨機器、語音、插件與雲端移轉。官方 v1.1.0 發行說明確有相關功能，實際可用性、費用與效能仍依環境而異。來源貼文 ID：DhVUfOqEXKP。",
+    "slug": "2026-12-24-threads-aiposthub-hermes-v110-marquee",
+    "html": "articles/2026-12-24-threads-aiposthub-hermes-v110-marquee.html",
+    "markdown": "articles/2026/12/2026-12-24-threads-aiposthub-hermes-v110-marquee.md"
+  },
+  {
     "title": "Threads｜Claude 與 Facebook Reels：八個內容規劃提示詞與變現限制",
     "date": "2026-12-24",
     "source": "Threads",
