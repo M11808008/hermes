@@ -1,5 +1,30 @@
 [
   {
+    "title": "Threads｜Antigravity Glass Studio：毛玻璃、櫻花雨與帳號切換的第三方改造",
+    "date": "2026-12-24",
+    "source": "Threads",
+    "author": "mircopico",
+    "type": "article",
+    "topics": [
+      "Antigravity",
+      "AI工具"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.threads.com/share/BtJfPP77yF",
+      "https://www.threads.com/@mircopico/post/DhSWZ3ujMqv",
+      "https://www.threads.com/@mircopico/post/DhSWjUiDGxz",
+      "https://github.com/mabyes1/antigravity-glass-studio",
+      "https://antigravity.google/changelog"
+    ],
+    "excerpt": "Threads 作者分享非官方 Antigravity Glass Studio，以動態毛玻璃、櫻花雨與 token 水晶等視覺效果改造介面；其續文提供 GitHub 專案。DhSWZ3ujMqv",
+    "slug": "2026-12-24-threads-mircopico-antigravity-glass-studio",
+    "html": "articles/2026-12-24-threads-mircopico-antigravity-glass-studio.html",
+    "markdown": "articles/2026/12/2026-12-24-threads-mircopico-antigravity-glass-studio.md"
+  },
+  {
     "title": "Threads｜muse-talk：角色表情與多語語音聊天空間",
     "date": "2026-12-24",
     "source": "Threads",
