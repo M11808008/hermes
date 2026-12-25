@@ -23,5 +23,13 @@
     "主文網址由可見 href 還原；Threads 部分回覆可能未載入。",
     "無獨立上傳圖；GitHub 預覽圖未鏡像。",
     "未安裝或執行專案，未測試互動搜尋。"
+  ],
+  "additional_shared_urls": [
+    {
+      "url": "https://www.threads.com/share/ECbWfQyMY",
+      "canonical_url": "https://www.threads.com/@cai.chengkai/post/Dg1chkskg36",
+      "checked_at": "2026-12-25",
+      "media_note": "主帖未見獨立上傳圖片；頭像與留言圖片不作原帖圖。"
+    }
   ]
 }

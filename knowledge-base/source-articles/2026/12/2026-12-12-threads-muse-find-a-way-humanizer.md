@@ -33,6 +33,7 @@ Humanizer-zh-TW 倉庫查核 commit 51d4c48f9469ac35d30d9aae35bb82690c9593f9：R
 ## 來源
 
 原始分享：https://www.threads.com/share/BAZz5gq86H
+本次分享（同一主帖）：https://www.threads.com/share/ECbWfQyMY
 主帖：https://www.threads.com/@cai.chengkai/post/Dg1chkskg36
 作者續文：https://www.threads.com/@cai.chengkai/post/Dg1dit2EkBX
 作者說明：https://www.threads.com/@cai.chengkai/post/Dg2DrCKEsYN
