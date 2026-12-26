@@ -18,6 +18,10 @@ links:
 summary: 舊平板搭配 Tailscale 與無線偵錯的社群構想；區分作者實測、官方支援及敏感資料與帳號風險。
 ---
 
+![PowerBelt 騎士電堂 Threads 原帖封面插畫](../assets/source-images/2026-12-26-threads-powerbelt-muse-android-wireless-adb-cover.jpg)
+
+原帖封面圖來源：[PowerBelt 騎士電堂（@powerbelt_01）Threads 原帖](https://www.threads.com/@powerbelt_01/post/DhZkrNgjMx0)。
+
 ## 原帖主張與商業揭露
 
 [PowerBelt 騎士電堂原帖](https://www.threads.com/@powerbelt_01/post/DhZkrNgjMx0)稱將閒置 Android 平板交給 Muse，透過 Tailscale 與無線偵錯配對，讓助理開 App、截圖與回報，出門也能連；作者表示密碼碰不到、關閉偵錯會斷線。圖文輪播的替代文字包括準備裝置、開發者選項、六位配對碼、連線和安全邊界，也提到平板拍攝蝦皮賣家中心登入畫面的實測彩蛋；畫面不等於驗證所有操作或安全主張。原帖推廣 NT$990 機車手機架，明確揭露 Coupang 商品分潤。登入遮罩限制完整檢視，輪播標題可見但細節未完全核實；未下載影片或音樂。
