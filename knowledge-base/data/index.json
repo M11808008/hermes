@@ -1,5 +1,29 @@
 [
   {
+    "title": "Threads｜Muse LINE 藍圖：唯讀訊息介面、Seed 同步與隱私",
+    "date": "2026-12-27",
+    "source": "Threads",
+    "author": "chars",
+    "type": "social-post",
+    "topics": [
+      "Muse",
+      "LINE",
+      "Spaces",
+      "隱私安全"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.threads.com/@imchars/post/DhZ6zkJo5Ps",
+      "https://github.com/chars-muse/muse-space-blueprints/tree/main/muse-line",
+      "https://github.com/chars-muse/muse-space-blueprints/tree/1a2082394032b00a40c2a05f11475624da672af7/muse-line"
+    ],
+    "excerpt": "LINE 風格的 Muse 網路摘要唯讀介面：核對五分鐘 Seed、零推理條件、蓄水池設計與隱私，不是 LINE 接入。",
+    "slug": "2026-12-27-threads-imchars-muse-line-blueprint",
+    "html": "articles/2026-12-27-threads-imchars-muse-line-blueprint.html"
+  },
+  {
     "title": "Threads｜Muse 連 M2CRM 與 Meta 廣告：策略構想、權限與人工審批",
     "date": "2026-12-27",
     "source": "Threads",
