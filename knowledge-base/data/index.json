@@ -1,5 +1,30 @@
 [
   {
+    "title": "Threads｜Muse Custom Connectors 社群連接器提示詞目錄",
+    "date": "2026-12-26",
+    "source": "Threads",
+    "author": "jaimin_brahmbhatt_",
+    "type": "social-post",
+    "topics": [
+      "AI",
+      "MCP",
+      "Muse",
+      "自動化"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.threads.com/@jaimin_brahmbhatt_/post/DhYeTl0hip9",
+      "https://muse-custom-connectors.vercel.app/",
+      "https://github.com/JaiminBrahmbhatt/muse-custom-connectors"
+    ],
+    "excerpt": "原帖稱 23 個社群連接器，查核時網站列 39 個；完整收錄五個設定提示詞、第三方歸屬與風險。",
+    "slug": "2026-12-26-threads-jaimin-muse-custom-connectors",
+    "html": "articles/2026-12-26-threads-jaimin-muse-custom-connectors.html",
+    "markdown": "source-articles/2026-12-26-threads-jaimin-muse-custom-connectors.md"
+  },
+  {
     "title": "Threads｜潘潘的膠片風人像手機桌布提示詞",
     "date": "2026-12-26",
     "source": "Threads",
