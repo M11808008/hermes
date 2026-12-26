@@ -1,5 +1,26 @@
 [
   {
+    "title": "Threads｜舊 Echo 作為 Home Assistant 語音衛星：支援範圍與風險",
+    "date": "2026-12-27",
+    "source": "Threads",
+    "author": "mr_spyboy",
+    "type": "social-post",
+    "topics": [
+      "智慧家庭",
+      "Home Assistant",
+      "隱私安全"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.threads.com/@mr_spyboy/post/DhZiusPGDgU"
+    ],
+    "excerpt": "查核 echo-dot-assist 支援機型、韌體限制、裝置損壞風險，以及語音管線是否真正本地處理。",
+    "slug": "2026-12-27-threads-mr-spyboy-echo-dot-assist",
+    "html": "articles/2026-12-27-threads-mr-spyboy-echo-dot-assist.html"
+  },
+  {
     "title": "Threads｜手機遠端本地模型：Tailscale、Open WebUI、oMLX 與桌面代理的權限邊界",
     "date": "2026-12-26",
     "source": "Threads",
