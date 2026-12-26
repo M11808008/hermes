@@ -1,5 +1,30 @@
 [
   {
+    "title": "Threads｜Alvin 的 Muse 安全開局：專用郵件、批准與技能審查",
+    "date": "2026-12-26",
+    "source": "Threads",
+    "author": "alvin.buildlog",
+    "type": "social-post",
+    "topics": [
+      "AI Agent",
+      "Muse",
+      "Agent Skills",
+      "AI安全"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.threads.com/@alvin.buildlog/post/DhY36hfj6p-",
+      "https://muse.ai/blog/security-and-safety-for-ai-agents-our-approach-with-muse",
+      "https://agentskills.io/specification"
+    ],
+    "excerpt": "Alvin 分享專用郵件、批准與技能審查；對照官方批准機制並檢視安全邊界。",
+    "slug": "2026-12-26-threads-alvin-muse-safe-start",
+    "html": "articles/2026-12-26-threads-alvin-muse-safe-start.html",
+    "markdown": "source-articles/2026-12-26-threads-alvin-muse-safe-start.md"
+  },
+  {
     "title": "Threads｜Muse 個人動態素材庫：編號、互動預覽與評分循環",
     "date": "2026-12-26",
     "source": "Threads",
