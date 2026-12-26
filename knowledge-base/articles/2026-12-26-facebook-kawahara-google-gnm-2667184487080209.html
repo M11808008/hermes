@@ -1,0 +1,19 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Facebook｜KawaharaAgent：Google GNM 參數化 3D 人臉與商用授權</title><link rel="stylesheet" href="../assets/style.css"></head><body><div class="wrap"><article><h1>Facebook｜KawaharaAgent：Google GNM 參數化 3D 人臉與商用授權</h1>
+<h2>使用者提供的貼文文字與來源範圍</h2>
+<p>KawaharaAgent：「改幾組參數，3D 人臉就換一張臉。Google 把 GNM 開源了：臉皮、眼球、牙齒、舌頭在同一個模型裡，商業用途也可以（Apache 2.0）。注意：它不是打字生影片的 AI，要會 Python。資料來源：Google GNM 官方 GitHub 與官網。部分畫面為示意。」</p>
+<p>原始連結：<a href="https://www.facebook.com/reel/2667184487080209" target="_blank" rel="noopener">https://www.facebook.com/reel/2667184487080209</a>。上述文字由使用者提供；Facebook 未登入時僅顯示登入對話框，無法獨立核對貼文全文、發佈日期或影片、畫面及聲音，未下載影片或音樂。2026-12-26 是歸檔查核日而非貼文日期。</p>
+<figure><img src="../assets/source-images/2026-12-26-facebook-kawahara-google-gnm-2667184487080209.png" alt="Google GNM 官方 GitHub 專案示意圖" loading="lazy" referrerpolicy="no-referrer"><figcaption>Google GNM 官方 GitHub 專案示意圖</figcaption></figure>
+<p>圖片取自 <a href="https://github.com/google/GNM/blob/main/assets/readme/gnm_logo.png" target="_blank" rel="noopener">Google GNM 官方 GitHub README 圖片</a>，並非 Reel 畫面；歸屬原權利人，使用時仍應核對素材與適用權利。專案採 Apache 2.0，不能據此推論 Reel 或其他第三方素材具有相同授權。</p>
+<h2>官方查核：模型能做什麼</h2>
+<p>Google 的 GNM Head 是參數化、統計式 3D 頭部幾何模型；官方文件確認同一模型整合臉部皮膚、眼球、上下牙齒與牙齦及舌頭，身分、表情、姿態可分別調整。改變身分參數可改變臉部幾何，但不是輸入文字就產生影片，也不保證自動提供完整擬真角色或貼圖。官方提供 Python 套件與 notebook；現行完整生態系安裝文件要求 Python 3.12 以上，實際整合通常需要程式與 3D 工作流知識。官方也列出瀏覽器互動展示，因此「一定要會 Python 才能看或試」不宜一概而論。</p>
+<p>目前官方生態系另有 GNM Head Prediction，可從 RGB 圖片或單目影片推估、擬合 3D 人頭；GNM Body 則為預覽版本。這些不是文字生影片功能，也不表示 Reel 發佈時已有這些更新。</p>
+<h2>商用與授權</h2>
+<p>Google 官方 README 和根目錄 LICENSE 明示 Apache License 2.0，官方 google/gnm-v4 模型卡亦明示權重可供商業與研究用途，故貼文商用主張有官方依據；不是無條件放棄所有權利。重分發時須遵守適用條件，包括提供授權、保留相關版權聲明和 NOTICE（如有）、標示修改。第三方依賴、圖片、輸入素材、人物肖像與隱私權須各別確認；不構成法律意見。</p>
+<h2>相關資料及查核限制</h2>
+<ul>
+<li><a href="https://www.facebook.com/reel/2667184487080209" target="_blank" rel="noopener">原始 Facebook Reel</a></li>
+<li><a href="https://github.com/google/GNM" target="_blank" rel="noopener">Google GNM GitHub</a>、<a href="https://github.com/google/GNM/blob/main/LICENSE" target="_blank" rel="noopener">官方授權</a>、<a href="https://github.com/google/GNM/blob/main/gnm/shape/README_HEAD.md" target="_blank" rel="noopener">GNM Head 文件</a></li>
+<li><a href="https://google.github.io/GNM/" target="_blank" rel="noopener">官方專案網站</a>、<a href="https://huggingface.co/google/gnm-v4" target="_blank" rel="noopener">Google 官方 GNM v4 模型卡</a></li>
+<li>[既有 Threads GNM 歸檔](../articles/2026-12-21-threads-google-gnm-head.html)</li>
+</ul>
+<p>2026-12-26 查核官方文件、網站、模型卡與授權；未安裝或執行模型，未實測效果。</p></article><div class="footer"><a href="../index.html">← 回知識庫首頁</a> · Luarn-Pin Knowledge Base</div></div></body></html>

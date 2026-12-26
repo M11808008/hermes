@@ -1,5 +1,33 @@
 [
   {
+    "title": "Facebook｜KawaharaAgent：Google GNM 參數化 3D 人臉與商用授權",
+    "date": "2026-12-26",
+    "source": "Facebook",
+    "author": "KawaharaAgent",
+    "type": "social-post",
+    "topics": [
+      "Google",
+      "3D",
+      "開源",
+      "Facebook"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.facebook.com/reel/2667184487080209",
+      "https://github.com/google/GNM",
+      "https://github.com/google/GNM/blob/main/gnm/shape/README_HEAD.md",
+      "https://google.github.io/GNM/",
+      "https://huggingface.co/google/gnm-v4",
+      "https://github.com/google/GNM/blob/main/LICENSE"
+    ],
+    "excerpt": "使用者提供 KawaharaAgent Reel 文字；查核 Google GNM Head 幾何模型與 Apache 2.0 商用條件。2667184487080209",
+    "slug": "2026-12-26-facebook-kawahara-google-gnm-2667184487080209",
+    "html": "articles/2026-12-26-facebook-kawahara-google-gnm-2667184487080209.html",
+    "markdown": "source-articles/2026/12/2026-12-26-facebook-kawahara-google-gnm-2667184487080209.md"
+  },
+  {
     "title": "萬華阿福切仔麵：李易分享炒飯與炸排骨",
     "date": "2026-12-25",
     "source": "Facebook",
