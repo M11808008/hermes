@@ -1,5 +1,28 @@
 [
   {
+    "title": "Threads｜Muse 個人動態素材庫：編號、互動預覽與評分循環",
+    "date": "2026-12-26",
+    "source": "Threads",
+    "author": "dingyun.studio",
+    "type": "social-post",
+    "topics": [
+      "AI",
+      "Muse",
+      "動態設計",
+      "提示詞"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.threads.com/@dingyun.studio/post/DhYVex1l2qa"
+    ],
+    "excerpt": "定沄分享以 Muse 建立動態素材庫與實際提示詞；拆解模板編號、可互動預覽、評分及批次產生，區分展示、要求與實測。",
+    "slug": "2026-12-26-threads-dingyun-muse-motion-library",
+    "html": "articles/2026-12-26-threads-dingyun-muse-motion-library.html",
+    "markdown": "source-articles/2026-12-26-threads-dingyun-muse-motion-library.md"
+  },
+  {
     "title": "Threads｜舊 Android 平板作 Muse 助理裝置：無線 ADB 與安全邊界",
     "date": "2026-12-26",
     "source": "Threads",
