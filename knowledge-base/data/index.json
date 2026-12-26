@@ -1,5 +1,30 @@
 [
   {
+    "title": "Threads｜舊 Android 化身 Muse 桌面螢幕？構想與安全查核",
+    "date": "2026-12-26",
+    "source": "Threads",
+    "author": "ammolitelife",
+    "type": "social-post",
+    "topics": [
+      "AI Agent",
+      "Meta Muse",
+      "Android"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.threads.com/@ammolitelife/post/DhZJNkUjuug",
+      "https://muse.ai/",
+      "https://muse.ai/join",
+      "https://muse.ai/blog"
+    ],
+    "excerpt": "舊 Android 作 Muse 桌面螢幕是作者提案；SDK 配對與自動連線未經官方文件或實測證實，另核對憑證、充電和隱私風險。",
+    "slug": "threads-ammolitelife-muse-old-android-DhZJNkUjuug",
+    "html": "articles/threads-ammolitelife-muse-old-android-DhZJNkUjuug.html",
+    "markdown": "source-articles/threads-ammolitelife-muse-old-android-DhZJNkUjuug.md"
+  },
+  {
     "title": "Threads｜okie：Muse 接 LINE 群組，自架流程與計費邊界",
     "date": "2026-12-26",
     "source": "Threads",
