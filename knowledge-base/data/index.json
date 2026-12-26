@@ -1,5 +1,32 @@
 [
   {
+    "title": "Threads｜手機遠端本地模型：Tailscale、Open WebUI、oMLX 與桌面代理的權限邊界",
+    "date": "2026-12-26",
+    "source": "Threads",
+    "author": "mrprodmanager",
+    "type": "social-post",
+    "topics": [
+      "AI Agent",
+      "MCP",
+      "本地模型",
+      "隱私安全"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.threads.com/@mrprodmanager/post/DhZ8yB1FhLF",
+      "https://tailscale.com/docs/concepts/what-is-tailscale",
+      "https://github.com/open-webui/open-webui",
+      "https://github.com/jundot/omlx",
+      "https://github.com/citrolabs/ego-lite",
+      "https://github.com/CursorTouch/MacOS-MCP"
+    ],
+    "excerpt": "手機透過 Tailscale、Open WebUI 與 oMLX 連接本地模型的構想：查核工具相容性、桌面權限與資料外傳風險。",
+    "slug": "2026-12-26-threads-mrprodmanager-local-ai-chain",
+    "html": "articles/2026-12-26-threads-mrprodmanager-local-ai-chain.html"
+  },
+  {
     "title": "Threads｜AgentTalk：跨平台 AI 代理協調與隱私查核",
     "date": "2026-12-27",
     "source": "Threads",
