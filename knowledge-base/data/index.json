@@ -1,5 +1,31 @@
 [
   {
+    "title": "Threads｜Muse 連 M2CRM 與 Meta 廣告：策略構想、權限與人工審批",
+    "date": "2026-12-27",
+    "source": "Threads",
+    "author": "matrixec.hunter",
+    "type": "social-post",
+    "topics": [
+      "Muse",
+      "CRM",
+      "Meta廣告",
+      "AI安全"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.threads.com/@matrixec.hunter/post/DhZZYf6I-Bp",
+      "https://www.facebook.com/business/news/meta-ads-ai-connectors",
+      "https://developers.facebook.com/documentation/ads-commerce/marketing-api/get-started/authorization",
+      "https://muse.ai/blog/security-and-safety-for-ai-agents-our-approach-with-muse"
+    ],
+    "excerpt": "作者展示 M2CRM 示範店與 Muse 的廣告規劃，區分畫面聲稱、官方能力和未驗證事項；個資、寫入及預算須人工把關。",
+    "slug": "2026-12-27-threads-matrixec-m2crm-muse-meta-ads",
+    "html": "articles/2026-12-27-threads-matrixec-m2crm-muse-meta-ads.html",
+    "markdown": "source-articles/2026-12-27-threads-matrixec-m2crm-muse-meta-ads.md"
+  },
+  {
     "title": "Threads｜Alvin 的 Muse 安全開局：專用郵件、批准與技能審查",
     "date": "2026-12-26",
     "source": "Threads",
