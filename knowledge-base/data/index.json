@@ -1,5 +1,27 @@
 [
   {
+    "title": "Threads｜okie：Muse 接 LINE 群組，自架流程與計費邊界",
+    "date": "2026-12-26",
+    "source": "Threads",
+    "author": "okie.chat",
+    "type": "social-post",
+    "topics": [
+      "Threads"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.threads.com/@okie.chat/post/DhW3yUNjjFL",
+      "https://developers.line.biz/en/docs/messaging-api/pricing/",
+      "https://developers.line.biz/en/reference/messaging-api/#send-reply-message"
+    ],
+    "excerpt": "okie 分享 Muse 接 LINE 群組自架與代管，查核 LINE 計費及回覆時效。DhW3yUNjjFL",
+    "slug": "2026-12-26-threads-okie-muse-line-DhW3yUNjjFL",
+    "html": "articles/2026-12-26-threads-okie-muse-line-DhW3yUNjjFL.html",
+    "markdown": "source-articles/2026/12/2026-12-26-threads-okie-muse-line-DhW3yUNjjFL.md"
+  },
+  {
     "title": "Facebook｜KawaharaAgent：Google GNM 參數化 3D 人臉與商用授權",
     "date": "2026-12-26",
     "source": "Facebook",
