@@ -15,7 +15,7 @@ links:
 
 # 關登元的聲音克隆實驗（部分歸檔）
 
-整理日期：2026-12-27，非貼文發表日期。來源：[Facebook Reel](https://www.facebook.com/reel/1721845146220243)；[使用者提供的分享連結](https://www.facebook.com/share/v/1ChA8Vsr7h/)（尚未獨立確認重導關係）。
+整理日期：2026-12-27，非貼文發表日期。來源：[Facebook Reel](https://www.facebook.com/reel/1721845146220243)；[使用者提供的分享連結](https://www.facebook.com/share/v/1ChA8Vsr7h/)（瀏覽器已確認重導至上述 Reel）。
 
 ## 作者在貼文中的說明
 
