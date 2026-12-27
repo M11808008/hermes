@@ -1,0 +1,11 @@
+{
+  "original_url": "https://www.facebook.com/share/r/1G8tumvcUK/",
+  "resolved_url": "https://www.facebook.com/reel/4584143625233294",
+  "canonical_url": "https://www.facebook.com/61572483106401/videos/%E8%A6%8B%E8%AD%89%E5%A5%87%E7%95%B0%E9%BB%9E%E4%BE%86%E8%87%A8%E6%88%91%E7%94%A8skydiveopus56%E9%80%A3%E7%B5%90-higgsfield-ai-mcp-%E7%9B%B4%E6%8E%A5%E5%89%B5%E9%80%A0%E5%9F%8E%E5%B8%82%E5%A4%A7%E6%99%AF%E6%89%8B%E5%AE%8C%E5%85%A8%E6%B2%92%E7%A2%B0%E9%81%8E%E4%BB%BB%E4%BD%95%E4%B8%80%E6%AC%A1%E9%9B%BB%E8%85%A6%E9%81%8B%E8%A1%8C%E9%80%9F%E5%BA%A6%E6%98%AF%E5%8F%B2%E4%B8%8A%E6%9C%80%E5%BF%AB%E8%B6%85%E7%B4%9A%E6%89%AF%E7%95%99%E8%A8%80%E7%99%BC%E7%98%8B%E5%8E%BB/4584143625233294/",
+  "author": "Oference 莊 ｜旅居生活的藝術",
+  "observations": "公開 metadata 與部分影片畫面；約 45 秒顯示 Claude 連接 Higgsfield MCP，後段受登入遮罩阻擋；未完整觀看或轉錄。",
+  "thumbnail": {"status": "本機已取得並檢視；因桌面細小資訊無法排除敏感內容，不公開", "mime": "image/jpeg", "width": 720, "height": 1280, "sha256": "20de3dde8c4af96c523c8c901c902c27f0bdada62ee3985f3ef2dd540e2b73e0", "license": "重用授權未確認"},
+  "music": "未下載",
+  "official_sources": ["https://higgsfield.ai/mcp", "https://www.anthropic.com/claude/opus"],
+  "verification": "部署前，本機資料；公開驗證待完成"
+}
