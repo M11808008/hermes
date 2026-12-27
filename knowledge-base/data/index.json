@@ -1,5 +1,26 @@
 [
   {
+    "title": "Facebook｜關登元的聲音克隆實驗（部分歸檔）",
+    "date": "2026-12-27",
+    "source": "Facebook",
+    "author": "關登元",
+    "type": "social-post",
+    "topics": [
+      "語音 AI",
+      "Facebook"
+    ],
+    "use": [],
+    "importance": "medium",
+    "status": "archived",
+    "links": [
+      "https://www.facebook.com/reel/1721845146220243",
+      "https://www.facebook.com/share/v/1ChA8Vsr7h/"
+    ],
+    "excerpt": "作者自述聲音克隆及情緒標註；影片未完整觀看，模型和兩套系統名稱未核實。",
+    "slug": "2026-12-27-facebook-guan-voice-cloning-partial",
+    "html": "articles/2026-12-27-facebook-guan-voice-cloning-partial.html"
+  },
+  {
     "title": "Threads｜舊 Echo 作為 Home Assistant 語音衛星：支援範圍與風險",
     "date": "2026-12-27",
     "source": "Threads",
